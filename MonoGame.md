@@ -1,4 +1,3 @@
-## MonoGame
 
 MonoGame is a free OpenGL implementation of the XNA 4.0 Framework. It is built upon the excellent range of Mono compilers and is compatible with MonoTouch (iOS), MonoDroid (Android), MonoMac (Mac OS X) & now Mono for Windows.
 
@@ -16,6 +15,7 @@ Once 3D support is stable we can then release MonoGame 3.0 :).
 This section explains how to integrate your main Game class in various supported platforms. [[HowToUse]]
 
 ### Do you like to contribute?
+In this section you can find the current MonoGame tasks list and a list of books or articles that can help you better understand the MonoGame structure project. [[DoYouLikeToContribute]]
 
 ### Main contributors
 * jalfx ( who started the project and named it XNATouch, in 2010. In 2011 it become MonoGame )
