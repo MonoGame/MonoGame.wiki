@@ -2,37 +2,33 @@
 This section explains how to integrate your main Game class in various supported platforms.
 
 ### Template for IOS system (with Monotouch)
+
 ```C#
-#region Using Statements
-using System;
 using MonoTouch.Foundation;
 using MonoTouch.UIKit;
 using Microsoft.Xna;
-using Microsoft.Xna.Framework.Media;
-#endregion
+using Microsoft.Xna.Samples;
+using Microsoft.Xna.Samples.Draw2D;
 
-namespace YourNamespace
+namespace Microsoft.Xna.Samples.Draw2D
 {
-    [Register("AppDelegate")]
-    class Program : UIApplicationDelegate
-    {
-        public override void FinishedLaunching(UIApplication app)
-        {
-            // Fun begins..
-            using (Game1 game = new Game1())
-            {
-                game.Run();
-            }
-        }
+	[Register ("AppDelegate")]
+	class Program : UIApplicationDelegate 
+	{
+		private Game1 game;
 
-        /// <summary>
-        /// The main entry point for the application.
-        /// </summary>
-        static void Main(string[] args)
-        {
-            UIApplication.Main(args, null, "AppDelegate");
-        }
-    }    
+		public override void FinishedLaunching (UIApplication app)
+		{
+			// Fun begins..
+			game = new Game1();
+			game.Run();
+		}
+
+		static void Main (string [] args)
+		{
+			UIApplication.Main (args,null,"AppDelegate");
+		}
+	}
 }
 ```
 
