@@ -34,3 +34,70 @@ namespace YourNamespace
     }    
 }
 ```
+
+Template for Android system (with Monodroid)
+
+```C#
+using Android.App;
+using Android.OS;
+
+namespace Microsoft.Xna.Samples.Draw2D
+{
+    [Activity(Label = "Draw2D", MainLauncher = true, Icon = "@drawable/icon")]
+    public class Activity1 : Activity
+    {
+        protected override void OnCreate(Bundle bundle)
+        {
+            base.OnCreate(bundle);
+
+            var g = new Game1(this);
+            SetContentView(g.Window);
+            g.Run();
+        }
+    }
+}
+```
+
+Template for MacOSX (with MonoMac)
+
+```C#
+using MonoMac.AppKit;
+using MonoMac.Foundation;
+
+namespace Microsoft.Xna.Samples.Draw2D
+{
+	class Program
+	{
+		static void Main (string[] args)
+		{
+			NSApplication.Init ();
+
+			using (var p = new NSAutoreleasePool ()) {
+				NSApplication.SharedApplication.Delegate = new AppDelegate ();
+
+				// Set our Application Icon
+				NSImage appIcon = NSImage.ImageNamed ("monogameicon.png");
+				NSApplication.SharedApplication.ApplicationIconImage = appIcon;
+
+				NSApplication.Main (args);
+			}
+		}
+	}
+
+	class AppDelegate : NSApplicationDelegate
+	{
+		private Game1 game;
+
+		public override void FinishedLaunching (MonoMac.Foundation.NSObject notification)
+		{
+			game = new Game1 ();
+			game.Run ();
+		}
+
+		public override bool ApplicationShouldTerminateAfterLastWindowClosed (NSApplication sender)
+		{
+			return true;
+		}
+	}	
+}
+```
