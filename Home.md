@@ -13,6 +13,7 @@ Once we are happy that 2D is the best it can be...add 3D support. There is alrea
 Once 3D support is stable we can then release MonoGame 3.0 :).
 
 ### How to use
+This section explains how to integrate your main Game class in various supported platforms. [[HowToUse]]
 
 ### Do you like to contribute?
 
