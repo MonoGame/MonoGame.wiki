@@ -1,6 +1,7 @@
 ## How To Use
+This section explains how to integrate your main Game class in various supported platforms.
 
-### Template for IOS system (with monotouch)
+### Template for IOS system (with Monotouch)
 ```C#
 #region Using Statements
 using System;
@@ -35,7 +36,7 @@ namespace YourNamespace
 }
 ```
 
-Template for Android system (with Monodroid)
+### Template for Android system (with Monodroid)
 
 ```C#
 using Android.App;
@@ -58,7 +59,7 @@ namespace Microsoft.Xna.Samples.Draw2D
 }
 ```
 
-Template for MacOSX (with MonoMac)
+### Template for MacOSX (with MonoMac)
 
 ```C#
 using MonoMac.AppKit;
