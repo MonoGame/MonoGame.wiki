@@ -1,22 +1,23 @@
-Current list task
-* **Name:** Additive Blend
+### Current list task
 
-  **Description**
+* Additive Blend
 
-  **Who's working in it**
+* * Description
 
-  * * CartBlanche
-  * * jfernandezrodriguez
+* *Who's working in it
+* * * CartBlanche
+* * * jfernandezrodriguez
 
-* **Name:** Scissor feature
-  **Description**
-  **Who's working in it**
-  jfernandezrodriguez
+*  Scissor feature
+* * Description
+* * Who's working in it
+* * * jfernandezrodriguez
 
-* **Name:** RenderTarget2D feature (migrate to OpenGLES2.0)
-  **Description**
-  **Who's working in it**
-  Jorgemagic
+* RenderTarget2D feature (is necesary migrate to OpenGLES2.0)
+* * Description
+* * * Is necesary to migrate to OpenGLES2.0
+* * Who's working in it
+* * * Jorgemagic
 
 
 
