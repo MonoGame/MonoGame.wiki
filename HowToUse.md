@@ -1,4 +1,4 @@
-## How To Use
+
 This section explains how to integrate your main Game class in various supported platforms.
 
 ### Template for IOS system (with Monotouch)
