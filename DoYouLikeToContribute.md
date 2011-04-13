@@ -1,10 +1,10 @@
 ### Current list task
 
-* Additive Blend
-  * Description
-  * Who's working in it
-    * CartBlanche
-    * jfernandezrodriguez
+* **Additive Blend**
+  * _Description_
+  * _Who's working in it_
+    CartBlanche,
+    jfernandezrodriguez
 
 *  Scissor feature
 * * Description
