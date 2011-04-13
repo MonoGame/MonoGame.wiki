@@ -17,17 +17,18 @@ Once 3D support is stable we can then release MonoGame 3.0 :).
 ## Do you like to contribute?
 
 ## Main contributors
-jalfx ( who started the project and named it XNATouch, in 2010. In 2011 it become MonoGame )
-kangaroo
-kjpou1
-jorgemagic
-kelthar
-taskbit
-DanielAdolfsson
-slygamer
-jdindia
-jordoh
-CartBlanche
+* jalfx ( who started the project and named it XNATouch, in 2010. In 2011 it become MonoGame )
+* kangaroo
+* kjpou1
+* jorgemagic
+* jfernandezrodriguez [[https://github.com/jfernandezrodriguez]]
+* kelthar
+* taskbit
+* DanielAdolfsson
+* slygamer
+* jdindia
+* jordoh
+* CartBlanche
 _Note. If you have contributed and are not listed above, please let us know_
 
 ## Sponsors
