@@ -1,3 +1,22 @@
+Current list task
+* **Name:** Additive Blend
+  **Description**
+  **Who's working in it**
+  CartBlanche
+  jfernandezrodriguez
+
+* **Name:** Scissor feature
+  **Description**
+  **Who's working in it**
+  jfernandezrodriguez
+
+* **Name:** RenderTarget2D feature (migrate to OpenGLES2.0)
+  **Description**
+  **Who's working in it**
+  Jorgemagic
+
+
+
 ### List Books and Articles recommended
 * [OpenGL(R)ES 2.0 Programming Guide](http://www.amazon.com/gp/product/0321502795/)
 
