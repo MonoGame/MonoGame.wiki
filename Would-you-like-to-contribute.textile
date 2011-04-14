@@ -1,4 +1,4 @@
-h3. Current list task
+h3. Current Task List 
 
 | **Task Name**  | **Description**                        | **Who's working on it**          |
 | AdditiveBlend  |                                        | CartBlanche, jfernandezrodriguez |
