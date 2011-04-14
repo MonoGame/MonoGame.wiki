@@ -14,6 +14,7 @@ Once 3D support is stable we can then release MonoGame 3.0 :).
 
 ### Tutorials
 This section provides step-by-step instruction on how to get MonoGame running on various platforms.  If you're new, start here:
+
 * [[Tutorials]]
 
 ### Do you like to contribute?
