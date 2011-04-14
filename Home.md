@@ -4,6 +4,11 @@ MonoGame is a free OpenGL implementation of the XNA 4.0 Framework. It is built u
 
 Our goal is to allow XNA developers on Windows & Windows Phone 7 to port of their games to the iOS / Android / Mac OS X / Windows and visa versa, with minimal hassle.
 
+### Tutorials
+This section provides step-by-step instruction on how to get MonoGame running on various platforms.  If you're new, start here:
+
+* [[Tutorials]]
+
 ### Current RoadMap
 
 Fix last 2 drawing bugs (Additive Blending and GL.Scissor ). Once these are fixed and Mac OS version is stable we will release 1.6.
@@ -11,11 +16,6 @@ Add OpenGL ES 2.0 support so we can use 2048x2048 textures and then have shader 
 Once ES 2.0 with fallback to ES 1.1 is working and appears to be stable we will release MonoGame 2.0.
 Once we are happy that 2D is the best it can be...add 3D support. There is already some VertexBuffer code, and DrawPrimitives added by kelthar, but it needs to be fleshed out.
 Once 3D support is stable we can then release MonoGame 3.0 :).
-
-### Tutorials
-This section provides step-by-step instruction on how to get MonoGame running on various platforms.  If you're new, start here:
-
-* [[Tutorials]]
 
 ### Do you like to contribute?
 In this section you can find the current MonoGame tasks list and a list of books or articles that can help you better understand the MonoGame structure project. [[DoYouLikeToContribute]]
