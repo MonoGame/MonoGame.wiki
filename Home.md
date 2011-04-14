@@ -17,8 +17,8 @@ This section provides step-by-step instruction on how to get MonoGame running on
 Once we are happy that 2D is the best it can be...add 3D support. There is already some VertexBuffer code, and DrawPrimitives added by kelthar, but it needs to be fleshed out.
 * Once 3D support is stable we can then release MonoGame 3.0 :).
 
-### Would you like to contribute?
-In this section you will find the current MonoGame tasks list and a list of books or articles that can help you better understand the MonoGame project structure. [[Would You Like To Contribute]]
+### [[Would you like to contribute]]?
+In this section you will find the current MonoGame tasks list and a list of books or articles that can help you better understand the MonoGame project structure.
 
 ### Main contributors
 * jalfx ( who started the project and named it XNATouch, in 2010. In 2011 it become MonoGame )
