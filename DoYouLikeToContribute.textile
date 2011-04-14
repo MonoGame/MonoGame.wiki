@@ -1,13 +1,13 @@
 h3. Current list task
 
-| **Task Name**  | **Description**                        | **Who's working in it**          |
+| **Task Name**  | **Description**                        | **Who's working on it**          |
 | AdditiveBlend  |                                        | CartBlanche, jfernandezrodriguez |
 | Scissor feature|                                        | jfernandezrodriguez              |
-| RenderTarget2D | Is necesary to migrate to OpenGL-ES2.0 | Jorgemagic                       |
+| RenderTarget2D | Necesary to migrate to OpenGL-ES2.0 | Jorgemagic                       |
 
 
 
-h3. List Books and Articles recommended
+h3. Recommended Books and Articles 
 
 "OpenGL(R)ES 2.0 Programming Guide":http://www.amazon.com/gp/product/0321502795/
 
