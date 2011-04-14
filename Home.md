@@ -12,8 +12,9 @@ Once ES 2.0 with fallback to ES 1.1 is working and appears to be stable we will 
 Once we are happy that 2D is the best it can be...add 3D support. There is already some VertexBuffer code, and DrawPrimitives added by kelthar, but it needs to be fleshed out.
 Once 3D support is stable we can then release MonoGame 3.0 :).
 
-### How to use
-This section explains how to integrate your main Game class in various supported platforms. [[HowToUse]]
+### Tutorials
+This section provides step-by-step instruction on how to get MonoGame running on various platforms.  If you're new, start here:
+* [[Tutorials]]
 
 ### Do you like to contribute?
 In this section you can find the current MonoGame tasks list and a list of books or articles that can help you better understand the MonoGame structure project. [[DoYouLikeToContribute]]
