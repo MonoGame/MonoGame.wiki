@@ -21,7 +21,7 @@ Once we are happy that 2D is the best it can be...add 3D support. There is alrea
 In this section you will find the current MonoGame tasks list and a list of books or articles that can help you better understand the MonoGame project structure.
 
 ### Main contributors
-* jalfx ( who started the project and named it XNATouch, in 2010. In 2011 it become MonoGame )
+* [jalf](https://github.com/jalf)x ( who started the project and named it XNATouch, in 2010. In 2011 it become MonoGame )
 * [Kangaroo](https://github.com/kangaroo)
 * [Kjpou1](https://github.com/kjpou1)
 * [Jorgemagic](https://github.com/Jorgemagic)
