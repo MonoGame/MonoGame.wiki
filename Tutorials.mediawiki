@@ -4,5 +4,6 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 
 == Tutorials ==
 
+# [[Tutorials:Prerequisites|Installing Prerequisites]]
 # [[Tutorials:Setting up git|Setting up git]]
 # [[Tutorials:Creating a Game class|Creating a Game class]]
