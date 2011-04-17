@@ -2,6 +2,8 @@
 
 This page lists the requirements for creating a MonoGame project.  These steps were created while installing on a Windows 7 machine so they may differ if you are using a different OS.
 
+== Download and install ==
+
 # Install Mono: [http://www.mono-project.com/Main_Page http://www.mono-project.com/Main_Page]
 ## Click the "Download" link
 ## Select your operating system under "Long-term Supported Version"
@@ -9,6 +11,13 @@ This page lists the requirements for creating a MonoGame project.  These steps w
 # Install OpenTK: [http://www.opentk.com/ http://www.opentk.com/]
 # Install MonoDevelop: [http://monodevelop.com/ http://monodevelop.com/]
 ## The website for MonoDevelop will mention that you need GTK.  If you installed Mono, you will have GTK
-# Install mysisgit (this must be done before installing TortoiseGit on Windows): [http://code.google.com/p/msysgit/]
-## You will want to download the "Net installer" or "Full installer" for mysisgit.  For example, "msysGit-fullinstall-1.7.4-preview20110204.exe"
+# Install msysgit (this must be done before installing TortoiseGit on Windows): [http://code.google.com/p/msysgit/]
+## You will want to download the "Net installer" or "Full installer" for msysgit.  For example, "msysGit-fullinstall-1.7.4-preview20110204.exe"
 # Install TortoiseGit: [http://code.google.com/p/tortoisegit/ http://code.google.com/p/tortoisegit/]
+
+== Prepare TortoiseGit ==
+
+# Right-click on the desktop or any explorer window and select "TortoiseGit->Settings"
+# You may get a popup that says "MSysGit(http://code.google.com/p/msysgit) have not installed Correctly...".  If so, click "Yes"
+# Verify the "General" category is selected
+# Browse to find the "Git.exe Path:".  It should be in C:\msysgit\bin
