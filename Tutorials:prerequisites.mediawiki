@@ -16,6 +16,7 @@ This page lists the requirements for creating a MonoGame project.  These steps w
 # Install TortoiseGit: [http://code.google.com/p/tortoisegit/ http://code.google.com/p/tortoisegit/]
 
 == Prepare TortoiseGit ==
+
 # Right-click on the desktop or any explorer window and select "TortoiseGit->Settings"
 # You may get a popup that says "MSysGit(http://code.google.com/p/msysgit) have not installed Correctly...".  If so, click "Yes"
 # Verify the "General" category is selected
