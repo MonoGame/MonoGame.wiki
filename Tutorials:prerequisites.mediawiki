@@ -9,5 +9,5 @@ This page lists the requirements for creating a MonoGame project.  These steps w
 # Install OpenTK: [http://www.opentk.com/ http://www.opentk.com/]
 # Install MonoDevelop: [http://monodevelop.com/ http://monodevelop.com/]
 ## The website for MonoDevelop will mention that you need GTK.  If you installed Mono, you will have GTK
-# Install mysisgit (this must be done before installing TortoiseGit): [http://code.google.com/p/msysgit/]
+# Install mysisgit (this must be done before installing TortoiseGit on Windows): [http://code.google.com/p/msysgit/]
 # Install TortoiseGit: [http://code.google.com/p/tortoisegit/ http://code.google.com/p/tortoisegit/]
