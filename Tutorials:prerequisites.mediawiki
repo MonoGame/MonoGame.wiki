@@ -33,4 +33,4 @@ The next step is to "Clone" MonoGame.  If you've used Subversion before (or Tort
 
 The MonoGame source will begin to download to your computer.
 
-[[Tutorials]]
+[[Tutorials|Tutorials Page]]
