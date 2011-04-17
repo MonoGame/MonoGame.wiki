@@ -21,3 +21,15 @@ This page lists the requirements for creating a MonoGame project.  These steps w
 # You may get a popup that says "MSysGit(http://code.google.com/p/msysgit) have not installed Correctly...".  If so, click "Yes"
 # Verify the "General" category is selected
 # Browse to find the "Git.exe Path:".  It should be in C:\msysgit\bin.  If you repeat the steps above to open the Settings dialog from the desktop or an explorer window, you should no longer see the popup.
+
+== Cloning MonoGame ==
+
+The next step is to "Clone" MonoGame.  If you've used Subversion before (or TortoiseSVN) then this is similar to doing a "SVN Checkout"
+
+# Create an empty folder
+# Right-click on the folder
+# Select "Git Clone..."
+# Enter the URL from the front page, which should be https://github.com/mono/MonoGame.git
+# Leave every thing else as-is in the "Git clone" dialog that appears
+
+The MonoGame source will begin to download to your computer.
