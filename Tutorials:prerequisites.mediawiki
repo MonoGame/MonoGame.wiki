@@ -3,7 +3,6 @@
 This page lists the requirements for creating a MonoGame project.  These steps were created while installing on a Windows 7 machine so they may differ if you are using a different OS.
 
 == Download and install ==
-
 # Install Mono: [http://www.mono-project.com/Main_Page http://www.mono-project.com/Main_Page]
 ## Click the "Download" link
 ## Select your operating system under "Long-term Supported Version"
@@ -16,7 +15,6 @@ This page lists the requirements for creating a MonoGame project.  These steps w
 # Install TortoiseGit: [http://code.google.com/p/tortoisegit/ http://code.google.com/p/tortoisegit/]
 
 == Prepare TortoiseGit ==
-
 # Right-click on the desktop or any explorer window and select "TortoiseGit->Settings"
 # You may get a popup that says "MSysGit(http://code.google.com/p/msysgit) have not installed Correctly...".  If so, click "Yes"
 # Verify the "General" category is selected
@@ -25,7 +23,6 @@ This page lists the requirements for creating a MonoGame project.  These steps w
 == Cloning MonoGame ==
 
 The next step is to "Clone" MonoGame.  If you've used Subversion before (or TortoiseSVN) then this is similar to doing a "SVN Checkout"
-
 # Create an empty folder
 # Right-click on the folder
 # Select "Git Clone..."
