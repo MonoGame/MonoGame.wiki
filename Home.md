@@ -33,6 +33,7 @@ In this section you will find the current MonoGame tasks list and a list of book
 * [jdindia](https://github.com/jdindia)
 * [jordoh](https://github.com/jordoh)
 * [vchelaru](https://github.com/vchelaru)
+* [cschwarz](https://github.com/cschwarz)
 * [CartBlanche](https://github.com/CartBlanche)
 
 _Note. If you have contributed and are not listed above, please let us know_
