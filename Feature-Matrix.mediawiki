@@ -1,0 +1,6 @@
+|| Platform || 2D || 3D || Audio || Gamepad || Gamer services || Networking || Content pipeline ||
+| Windows | x | | x | | | x | |
+| MacOS X | x | | x | | | x | |
+| iOS devices | x | | x | x | x | x | |
+| Android | x | | x | | | x | |
+| Linux | | | | | | | |
