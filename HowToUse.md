@@ -1,6 +1,6 @@
 This section explains how to integrate your main Game class in various supported platforms.
 
-### Template for IOS system (with Monotouch)
+### Template for IOS system (with MonoTouch)
 
 ```C#
 using MonoTouch.Foundation;
@@ -31,7 +31,7 @@ namespace Microsoft.Xna.Samples.Draw2D
 }
 ```
 
-### Template for Android system (with Monodroid)
+### Template for Android system (with Mono for Android)
 
 ```C#
 using Android.App;
