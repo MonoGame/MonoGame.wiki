@@ -30,6 +30,7 @@
 
 [Chicken Story](http://itunes.apple.com/app/chicken-story/id463085314?mt=8)
 
+[Go!Speed!Go!](http://itunes.apple.com/ca/app/go!speed!go!/id443142431)
 ## Android App Store
 
 ## Mac OS App Store
