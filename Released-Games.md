@@ -32,7 +32,7 @@
 
 [Go!Speed!Go!](http://itunes.apple.com/ca/app/go!speed!go!/id443142431)
 
-[Suicide Kings](itunes.apple.com/us/app/suicide-kings/id457688490?mt=8&uo=4)
+[Suicide Kings](http://itunes.apple.com/us/app/suicide-kings/id457688490?mt=8&uo=4)
 ## Android App Store
 
 ## Mac OS App Store
