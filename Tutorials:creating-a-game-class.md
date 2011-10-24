@@ -36,17 +36,19 @@ namespace Microsoft.Xna.Samples.Draw2D
 ```C#
 using Android.App;
 using Android.OS;
+using Microsoft.Xna.Framework;
 
 namespace Microsoft.Xna.Samples.Draw2D
 {
     [Activity(Label = "Draw2D", MainLauncher = true, Icon = "@drawable/icon")]
-    public class Activity1 : Activity
+    public class Activity1 : AndroidGameActivity
     {
         protected override void OnCreate(Bundle bundle)
         {
             base.OnCreate(bundle);
-
-            var g = new Game1(this);
+            
+            Game1.Activity = this;
+            var g = new Game1();
             SetContentView(g.Window);
             g.Run();
         }
