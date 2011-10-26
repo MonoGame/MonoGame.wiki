@@ -36,11 +36,11 @@
 
 [Arrrgh!](http://itunes.apple.com/us/app/arrrgh/id447177341?mt=8)
 
-[Martian Miner]http://itunes.apple.com/us/app/martian-miner/id469310199?ls=1&mt=8)
+[Martian Miner](http://itunes.apple.com/us/app/martian-miner/id469310199?ls=1&mt=8)
 
-[Monster Stacks]http://itunes.apple.com/app/monster-stacks/id474006444?mt=8)
+[Monster Stacks](http://itunes.apple.com/app/monster-stacks/id474006444?mt=8)
 
-[Chicken Story Plus]http://itunes.apple.com/app/chicken-story-plus/id474635095?mt=8)
+[Chicken Story Plus](http://itunes.apple.com/app/chicken-story-plus/id474635095?mt=8)
 
 
 ## Android App Store
