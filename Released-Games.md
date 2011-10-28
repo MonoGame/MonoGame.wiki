@@ -42,6 +42,7 @@
 
 [Chicken Story Plus](http://itunes.apple.com/app/chicken-story-plus/id474635095?mt=8)
 
+[Words Master](http://itunes.apple.com/us/app/wordsmaster/id471654843?mt=8)
 
 ## Android App Store
 
