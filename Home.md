@@ -11,11 +11,9 @@ This section provides step-by-step instruction on how to get MonoGame running on
 
 ### Current RoadMap
 
-* Fix last 2 drawing bugs (Additive Blending and GL.Scissor ). Once these are fixed and Mac OS version is stable we will release 1.6.
+* Release a bug fix/optimized release of MonoGame 2.x
 * Add OpenGL ES 2.0 support so we can use 2048x2048 textures and then have shader support. If ES 2.0 is not found on the device it will fall back to ES 1.1, hence 1.1 working properly before moving onto ES 2.0 support.
-* Once ES 2.0 with fallback to ES 1.1 is working and appears to be stable we will release MonoGame 2.0.
-Once we are happy that 2D is the best it can be...add 3D support. There is already some VertexBuffer code, and DrawPrimitives added by kelthar, but it needs to be fleshed out.
-* Once 3D support is stable we can then release MonoGame 3.0 :).
+* Once we are happy that 2D is the best it can be we will add 3D support as part of MonoGame 3.0. There is already some VertexBuffer code, and DrawPrimitives added by kelthar, but it needs to be fleshed out.
 
 ### [[Would you like to contribute]]?
 In this section you will find the current MonoGame tasks list and a list of books or articles that can help you better understand the MonoGame project structure.
