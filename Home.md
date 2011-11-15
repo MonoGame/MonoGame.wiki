@@ -34,7 +34,7 @@ In this section you will find the current MonoGame tasks list and a list of book
 * [jordoh](https://github.com/jordoh)
 * [vchelaru](https://github.com/vchelaru)
 * [cschwarz](https://github.com/cschwarz)
-* [CartBlanche](https://github.com/CartBlanche)
+* [CartBlanche](https://github.com/CartBlanche) ( current project co-ordinator )
 * [dellis1972](https://github.com/dellis1972)
 
 _Note. If you have contributed and are not listed above, please let us know_
