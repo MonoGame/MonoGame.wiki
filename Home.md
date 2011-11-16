@@ -1,8 +1,8 @@
 ### Welcome to MonoGame Project
 
-MonoGame is a free OpenGL implementation of the XNA 4.0 Framework. It is built upon the excellent range of Mono compilers and is compatible with MonoTouch (iOS), MonoDroid (Android), MonoMac (Mac OS X) & now Mono for Windows.
+MonoGame is a free OpenGL implementation of the XNA 4.0 Framework. It is built upon the excellent range of Mono compilers and is compatible with MonoTouch (iOS), MonoDroid (Android), MonoMac (Mac OS X), Mono for Windows and Mono for Linux.
 
-Our goal is to allow XNA developers on Windows & Windows Phone 7 to port of their games to the iOS / Android / Mac OS X / Windows and visa versa, with minimal hassle.
+Our goal is to allow XNA developers on Windows & Windows Phone 7 to port of their games to the iOS / Android / Mac OS X / Windows / Linux and visa versa, with minimal hassle.
 
 ### Tutorials
 This section provides step-by-step instruction on how to get MonoGame running on various platforms.  If you're new, start here:
@@ -19,7 +19,7 @@ This section provides step-by-step instruction on how to get MonoGame running on
 In this section you will find the current MonoGame tasks list and a list of books or articles that can help you better understand the MonoGame project structure.
 
 ### Main contributors
-* [jalf](https://github.com/jalf)x ( who started the project and named it XNATouch, in 2010. In 2011 it become MonoGame )
+* [jalf](https://github.com/jalf)x - Started the project in 2010 and named it XNATouch. In 2011, it was renamed MonoGame.
 * [Kangaroo](https://github.com/kangaroo)
 * [Kjpou1](https://github.com/kjpou1)
 * [Jorgemagic](https://github.com/Jorgemagic)
@@ -32,8 +32,9 @@ In this section you will find the current MonoGame tasks list and a list of book
 * [jordoh](https://github.com/jordoh)
 * [vchelaru](https://github.com/vchelaru)
 * [cschwarz](https://github.com/cschwarz)
-* [CartBlanche](https://github.com/CartBlanche) ( current project co-ordinator )
+* [CartBlanche](https://github.com/CartBlanche) - Current project coordinator
 * [dellis1972](https://github.com/dellis1972)
+* [andreesteve](https://github.com/andreesteve) - Linux port
 
 _Note. If you have contributed and are not listed above, please let us know_
 
