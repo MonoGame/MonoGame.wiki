@@ -44,6 +44,8 @@
 
 [Words Master](http://itunes.apple.com/us/app/wordsmaster/id471654843?mt=8)
 
+[Broken Wing PLUS](http://itunes.apple.com/app/broken-wing-plus/id482451028?mt=8)
+
 ## Android App Store
 
 ## Mac OS App Store
