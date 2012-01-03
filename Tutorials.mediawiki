@@ -9,4 +9,4 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 # [[Tutorials:Creating a Game class|Creating a Game class]]
 # [[Tutorials:Full guide to porting Windows XNA game to MacOS|Full guide to porting Windows XNA game to MacOS]]
 # [[Tutorials:Making use of the new Gamepad functionality on Winows Linux OSX|Making use of the new Gamepad functionality on Winows/Linux/OSX]]
-# [[Tutorials:Android Development Series]]
+# [[Tutorials:Android Development Series|Android Development Series]]
