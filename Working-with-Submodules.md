@@ -1,17 +1,36 @@
 ## Retrieving
 
-To get everything:
+Git does not automatically retrieve the repositories linked to by
+submodules.  This is actually a good thing, since submodules might be
+quite large and you may not need the data a particular submodule holds.
 
+Retrieving submodules is straightforward:
+
+For everything (from the MonoGame root):
 ```bash
 git submodule init
 git submodule update
 ```
 
-To get a specific submodule:
-
+For a specific submodule (from the MonoGame root):
 ```bash
 git submodule init Tests
 git submodule update Tests
+```
+
+```git submodule init``` should only be needed once (after the inital
+checkout of the core repository).   ```git submodule update``` should be
+run any time the latest data from a submodule is desired (git status
+will show out-of-date submodules as modified).
+
+### When things go wrong
+Very occasionally, the foreign repository that a submodule points to may
+be changed.  In these cases, it is possible for ```git submodule update```
+to fail with a terrifying error message.  If this happens, try:
+
+```bash
+git submodule sync
+git submdoule update
 ```
 
 ## For committers
