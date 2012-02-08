@@ -1,5 +1,9 @@
 ## Retrieving
 
+*If this guide doesn't satisfy your curiosity fully, try the
+[man page](http://schacon.github.com/git/git-submodule.html) for git
+submodule.*
+
 Git does not automatically retrieve the repositories linked to by
 submodules.  This is actually a good thing, since submodules might be
 quite large and you may not need the data a particular submodule holds.
