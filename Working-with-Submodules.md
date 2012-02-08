@@ -44,16 +44,16 @@ head, which you should not make commits to.
 
 If you want to commit to a submodule, there are a few steps.
 
-1. Clone the repository represented by the submodule to your own GitHub
+1. Fork the repository represented by the submodule to your own GitHub
    account.  (Inspect .gitmodules in the MonoGame repository root for
-   information on what to clone.)
+   information on what to fork.)
 2. Add your GitHub repository as a remote for the submodule.
 3. Check out master (or create a feature branch and check that out)
    within the submodule.
 4. Make your changes, if you have not already done so.
 5. Commit your changes.
-6. Push your changes to your cloned repository on GitHub.
-7. Submit a pull request from your clone to the original repository.
+6. Push your changes to your forked repository on GitHub.
+7. Submit a pull request from your fork to the original repository.
 
 For example (from the MonoGame root):
 ```bash
