@@ -59,10 +59,15 @@ cd Samples
 git remote add your_remote_name git@github.com...(your writeable repo url)
 git remote update
 
+# 3 A feature branch is created, but this is only a matter of style.  You
+#   could just as easily check out master.
 git checkout -b feature_branch
+# 4
+# Make some changes here, then add them.
 git add -A
+# 5
 git commit -m "Your lovely commit message here"
-
+# 6
 git push your_remote_name feature_branch
 ```
 
@@ -74,13 +79,16 @@ new commits.
 2. In the parent repository root, add the updated submodule directory.
 3. Commit this change as you would commit any other change to the core
    repository.
-4. Submit a pull request.
+4. Push your changes, as usual.
+5. Submit a pull request.
 
 For example (again, from the MonoGame root):
 
 ```bash
 # 1
 cd Samples
+# 'master' here would be whatever branch your pull request was against
+# in part 1, step 7.
 git checkout master
 git pull origin master
 ```
@@ -93,6 +101,8 @@ be used to verify this.
 # 2
 cd ..
 git add Samples
+# 3
 git commit -m "Updates the Samples submodule with my fancy changes"
+# 4 'develop' here could be a feature branch you've created.
 git push origin develop
 ```
