@@ -18,10 +18,10 @@ git submodule init Tests
 git submodule update Tests
 ```
 
-```git submodule init``` should only be needed once (after the inital
-checkout of the core repository).   ```git submodule update``` should be
-run any time the latest data from a submodule is desired (git status
-will show out-of-date submodules as modified).
+Calling ```git submodule init``` should only be needed once (after the
+inital checkout of the core repository).   ```git submodule update```
+should be run any time the latest data from a submodule is desired
+(```git status``` will show out-of-date submodules as modified).
 
 ### When things go wrong
 Very occasionally, the foreign repository that a submodule points to may
