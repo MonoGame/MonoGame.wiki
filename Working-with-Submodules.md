@@ -42,8 +42,9 @@ git submdoule update
 Be aware that ```submodule update``` will often check out a detached
 head, which you should not make commits to.
 
-If you want to commit to a submodule, there are a few steps.
+If you want to commit to a submodule, there are a few steps:
 
+### Committing, Part 1
 1. Fork the repository represented by the submodule to your own GitHub
    account.  (Inspect .gitmodules in the MonoGame repository root for
    information on what to fork.)
@@ -54,6 +55,7 @@ If you want to commit to a submodule, there are a few steps.
 5. Commit your changes.
 6. Push your changes to your forked repository on GitHub.
 7. Submit a pull request from your fork to the original repository.
+8. Continue with Part 2
 
 For example (from the MonoGame root):
 ```bash
@@ -75,6 +77,7 @@ git commit -m "Your lovely commit message here"
 git push your_remote_name feature_branch
 ```
 
+### Committing, Part 2
 After your pull request has been accepted, the submodule reference in
 the parent repository (MonoGame in this case) must be updated with the
 new commits.
