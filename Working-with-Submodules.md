@@ -95,15 +95,16 @@ cd Samples
 # in part 1, step 7.
 git checkout master
 git pull origin master
+cd ..
 ```
 
 At this stage, the Samples directory should refer to the commit that
 resulted from your pull request in part 1, step 7.  ```git diff``` can
 be used to verify this.
 
+Finally (from the MonoGame root):
 ```bash
 # 2
-cd ..
 git add Samples
 # 3
 git commit -m "Updates the Samples submodule with my fancy changes"
