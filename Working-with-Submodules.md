@@ -34,7 +34,7 @@ to fail with a terrifying error message.  If this happens, try:
 
 ```bash
 git submodule sync
-git submdoule update
+git submodule update
 ```
 
 ## For committers
