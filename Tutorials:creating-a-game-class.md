@@ -40,7 +40,10 @@ using Microsoft.Xna.Framework;
 
 namespace Microsoft.Xna.Samples.Draw2D
 {
-    [Activity(Label = "Draw2D", MainLauncher = true, Icon = "@drawable/icon")]
+    [Activity(Label = "Draw2D", 
+            MainLauncher = true, 
+            Icon ="@drawable/icon",
+            ConfigurationChanges=ConfigChanges.Orientation|ConfigChanges.Keyboard|ConfigChanges.KeyboardHidden))]
     public class Activity1 : AndroidGameActivity
     {
         protected override void OnCreate(Bundle bundle)
