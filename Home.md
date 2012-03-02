@@ -9,16 +9,19 @@ This section provides step-by-step instruction on how to get MonoGame running on
 
 * [[Tutorials]]
 
+### Would you like to contribute?
+
+The following link will take to you a page which outlines some of the things you will need to know about when contributing to MonoGame.
+
+* [[Contributing to MonoGame]]
+
 ### Current RoadMap
 
 * Release a bug fix/optimized release of MonoGame 2.x
 * Add OpenGL ES 2.0 support so we can use 2048x2048 textures and then have shader support. If ES 2.0 is not found on the device it will fall back to ES 1.1, hence 1.1 working properly before moving onto ES 2.0 support.
 * Once we are happy that 2D is the best it can be we will add 3D support as part of MonoGame 3.0. There is already some VertexBuffer code, and DrawPrimitives added by kelthar, but it needs to be fleshed out.
 
-### [[Would you like to contribute]]?
-In this section you will find the current MonoGame tasks list and a list of books or articles that can help you better understand the MonoGame project structure.
 
-* [[Contributing to MonoGame]]
 
 ### Main contributors
 * [jalf](https://github.com/jalf)x - Started the project in 2010 and named it XNATouch. In 2011, it was renamed MonoGame.
