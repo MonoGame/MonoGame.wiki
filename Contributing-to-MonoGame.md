@@ -1,0 +1,1 @@
+This page will outline some things you need to know as a MonoGame Contributor
