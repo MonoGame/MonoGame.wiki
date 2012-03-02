@@ -18,6 +18,8 @@ This section provides step-by-step instruction on how to get MonoGame running on
 ### [[Would you like to contribute]]?
 In this section you will find the current MonoGame tasks list and a list of books or articles that can help you better understand the MonoGame project structure.
 
+* [[Contributors]]
+
 ### Main contributors
 * [jalf](https://github.com/jalf)x - Started the project in 2010 and named it XNATouch. In 2011, it was renamed MonoGame.
 * [Kangaroo](https://github.com/kangaroo)
