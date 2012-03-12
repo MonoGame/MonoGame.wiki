@@ -4,7 +4,7 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 
 == Tutorials ==
 
-# [[Tutorials:Prerequisites|Installing Prerequisites]]
+# [[Tutorials:Prerequisites|Installing Prerequisites on Windows]]
 # [[Tutorials:Installing Prerequisites on MacOS for MonoMac Project|Installing Prerequisites on MacOS for MonoMac Project]]
 # [[Tutorials:Creating a Game class|Creating a Game class]]
 # [[Tutorials:Full guide to porting Windows XNA game to MacOS|Full guide to porting Windows XNA game to MacOS]]
