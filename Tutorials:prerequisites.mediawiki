@@ -38,8 +38,8 @@ The MonoGame source will begin to download to your computer.
 == Building on Windows ==
 
 Now that you have cloned MonoGame, you can open the MonoGame.Framework.Windows.sln in MonoDevelop. You may find that you cannot Build because OpenTK could not be found. To rectify: 
-# Click Project -> Edit References
-# Click the tab .Net Assembly
-# Find OpenTK.dll (Likely in OpenTK/1.0/Binaries/OpenTK/Release/OpenTK.dll)
+# Click "Project" -> "Edit References"
+# Click the tab ".Net Assembly"
+# Find OpenTK.dll (Likely in "OpenTK/1.0/Binaries/OpenTK/Release/OpenTK.dll")
 
 [[Tutorials|Back to Tutorials Page]]
