@@ -10,8 +10,9 @@ This page lists the requirements for creating a MonoGame project.  These steps w
 ## Select your operating system under "Long-term Supported Version"
 ## Select the specific download.  On Windows, select "Mono for Windows, Gtk#, and XSP"
 # Install OpenTK: [http://www.opentk.com/ http://www.opentk.com/]
-# Install MonoDevelop: [http://monodevelop.com/ http://monodevelop.com/]
+# Install MonoDevelop 2.8+: [http://monodevelop.com/ http://monodevelop.com/]
 ## The website for MonoDevelop will mention that you need GTK.  If you installed Mono, you will have GTK
+## If you are installing the Windows binary confirm that you have .NET 4.0 and GTK# for .NET 2.12.10 mentioned here: [http://monodevelop.com/Download]
 # Install msysgit (this must be done before installing TortoiseGit on Windows): [http://code.google.com/p/msysgit/]
 ## You will want to download the "Net installer" or "Full installer" for msysgit.  For example, "msysGit-fullinstall-1.7.4-preview20110204.exe"
 # Install TortoiseGit: [http://code.google.com/p/tortoisegit/ http://code.google.com/p/tortoisegit/]
