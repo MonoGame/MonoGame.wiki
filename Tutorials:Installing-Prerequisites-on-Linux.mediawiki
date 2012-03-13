@@ -11,7 +11,6 @@ Install the following packages using your pkg manager:
 # mesa-common-dev (OpenTk needs this to create a window)
 
 Get OpenTk http://www.opentk.com/
-# Download OpenTk
 
 == Cloning MonoGame ==
 
