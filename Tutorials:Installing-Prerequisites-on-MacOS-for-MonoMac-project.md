@@ -30,5 +30,4 @@ MonoFramework-MDK-2.10.6_1.macos10.xamarin.x86.dmg
 
 6. Download the MonoGame framework that you will eventually add to your project:
 <br/>-Go to https://github.com/mono/MonoGame 
-<br/>-All the way on the right it says "Current Branch:" make sure it says "master", if not, there is a dropdown box that should allow you to choose that. 
 <br/>-There is a "Zip" button near the top, click on this and download it and unzip it
