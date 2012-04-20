@@ -18,7 +18,7 @@ This is where the build bot comes in.
 
 MGBOT sits in the [#MonoGame IRC channel](https://github.com/mono/MonoGame/wiki/FAQs#wiki-Where_is_the_IRC_channel) and performs builds and executes unit tests for all the current platforms on demand.  You can use it to test any fork, branch, or pull request.
 
-To build and text a branch you would enter following command into the IRC chat window:
+To build and test a branch you would enter following command into the IRC chat window:
 
 `mgbot test @<username/organization> <branch>`
 
