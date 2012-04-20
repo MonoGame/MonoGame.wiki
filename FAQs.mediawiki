@@ -13,6 +13,10 @@ You will need to purchase a license of MonoTouch for iOS or Android, depending w
 
 The quickest way to start is to download CartBlanche's samples: [https://github.com/CartBlanche/MonoGame-Samples https://github.com/CartBlanche/MonoGame-Samples]
 
+== Where is the IRC channel? ==
+
+The official MonoGame IRC channel is #MonoGame on irc.gnome.org.
+
 == How can I take advantage of iOS 4 Multitasking ? ==
 
 Your Program class has to extend MonoGameProgram instead of UIApplicationDelegate. Assign MonoGameGame variable to your Game class.
