@@ -16,6 +16,6 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 
 === JMA Web Technologies Tutortials ===
 # [http://www.jmawebtechnologies.com/company-blog/april-2012/porting-an-xna-windows-phone-game-to-android XNA to Android]
-# [http://www.jmawebtechnologies.com/company-blog/april-2012/porting-an-xna-game-to-ios-(iphone,-ipad) iOS to Android]
+# [http://www.jmawebtechnologies.com/company-blog/april-2012/porting-an-xna-game-to-ios-(iphone,-ipad) XNA to iOS]
 # [http://www.jmawebtechnologies.com/company-blog/april-2012/gamecenter-integration-leaderboards-and-achievemen iOS MonoGame Game Center Leaderboard and Achievement Integration]
 # [http://www.jmawebtechnologies.com/company-blog/april-2012/in-app-purchase-monogame-ios iOS In App Purchase]
