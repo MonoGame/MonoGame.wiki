@@ -19,9 +19,9 @@ For this method you will have your normal MonoGame/iOS solution for your game as
 
 After this is done, open the new, dummy.csproj in a text editor and add a new PropertyGroup with it's Configuration set to "IOS" as well as it's output path. It should look something like this.
 
-    <PropertyGroup Condition="'$(Configuration)|$(Platform)' == '**IOS**|x86'">
+    <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'IOS|x86'">
     <DebugSymbols>true</DebugSymbols>
-    <OutputPath>bin\**IOS**\</OutputPath>
+    <OutputPath>bin\IOS\</OutputPath>
     <DefineConstants>DEBUG;TRACE;WINDOWS</DefineConstants> ... etc etc
 
 Make sure that your solution has set the dummy project to use this new build configuration. Open your Configuration Manager in Visual Studio and make sure that the dummy project's configuration is set to "IOS". I found it easy to create a build configuration for the solution itself in the configuration manager, but you may choose not to.
