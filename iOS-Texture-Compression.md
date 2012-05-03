@@ -15,7 +15,7 @@ Open the MonoGame.ContentPipeline/ContentProcessors/MonoGameContentProcessors.sl
 ## Create a project for building iOS Content
 There are other ways to do this, but we found that creating a separate "dummy" project was quickest and easiest. 
 
-For this method you will have your normal MonoGame/iOS solution for your game as well as a second solution solely for building iOS-appropriate content. I copied the original .sln for our game and replaced the actual MyXNAGame.csproj with a new C# project for a library. Add a content reference to your content project in the new dummy project so you can build content with this new solution.
+For this method you will have your normal MonoGame/iOS solution for your game as well as a second solution solely for building iOS-appropriate content. I copied the original MyXNAGame.sln for our game and replaced the actual MyXNAGame.csproj with a new, empty C# project for a library. Add a content reference to your content project in the new dummy project so you can build content with this new solution.
 
 After this is done, open the new, dummy.csproj in a text editor and add a new PropertyGroup with it's Configuration set to "IOS" as well as it's output path. It should look something like this.
 
