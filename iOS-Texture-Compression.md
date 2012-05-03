@@ -40,7 +40,10 @@ When this is finished you should have a Content folder in your bin/IOS/ folder w
 
 Notes:
 ResizePowerOfTwo is not implemented in MGTextureProcessor.
+
 PVRCompressed textures must be square, power of two textures
 If you're using a the stock XNA Model content processor, you'll need to override it's Process to use our Material processor rather than the stock XNA one.
+
 It's safe to build for other platforms using the same modified content project. If you're not building for IOS, it will provide the same functionality that the stock class did before.
+
 Because of how PVR Texture Compression works, you may find that monochrome, or images without a lot of color changes appear corrupted. Your only option is to not compress the texture. You can set a Texture to not compress in IOS by changing it's "CompressionMode" property in it's content processor. This allows you to DXT compress a texture for Windows platforms but leave it uncompressed for IOS.
