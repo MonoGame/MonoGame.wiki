@@ -1,6 +1,6 @@
 Now that MonoGame supports PVR compressed textures for iOS, you may find that your textures are no longer working. There are a couple of extra steps that need to be taken in order to build the appropriate content for the platform.
 
-While this document describes the process for iOS, note that PVR textures are also supported on Android.
+While this document describes the process for iOS, note that PVR textures are also supported on some Android devices. There will be further work to implement PVR compressed texture's for the Android platform in the future.
 
 There are a couple of steps for generating and using compressed textures on iOS
 
