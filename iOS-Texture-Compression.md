@@ -12,6 +12,8 @@ There are a couple of steps for generating and using compressed textures on iOS
 ## Build Appropriate Content Processors:
 Open the MonoGame.ContentPipeline/ContentProcessors/MonoGameContentProcessors.sln file in Visual Studio and build it.
 
+(Note: If you are using an Express version of Visual Studio, you may not be able to open this solution as it has both C# and C++ projects in it. If this is the case, build the projects separately and grab their .dll's for later).
+
 ## Create a project for building iOS Content
 There are other ways to do this, but we found that creating a separate "dummy" project was quickest and easiest. 
 
