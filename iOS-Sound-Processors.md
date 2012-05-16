@@ -34,6 +34,6 @@ Now you need to set up your content project to use these new content processors.
 Close Visual Studio and open up your Content Project in a text editor. You'll want to replace any songs that use XNA's SongProcessor with the new MGTextureProcessor, as well as replace any SoundEffectProcessors with MGSoundEffectProcessor.
 
 ## Build new compressed content:
-Reopen your new "content building" project and make sure that it's build configuration is set to IOS. (Or at the very least, that the current solution's configuration allows the dummy project to build for "IOS"). Do a full rebuild on this project. If you're working with a lot of textures this part may take a little bit.
+Reopen your new "content building" project and make sure that it's build configuration is set to IOS. (Or at the very least, that the current solution's configuration allows the dummy project to build for "IOS"). Do a full rebuild on this project. If you're working with a lot of content this part may take a little bit.
 
-When this is finished you should have a Content folder in your bin/IOS/ folder with PVR compressed textures. Copy these to the appropriate place in your iOS application's package.
+When this is finished you should have a Content folder in your bin/IOS/ folder with your converted sounds. Copy these to the appropriate place in your iOS application's package.
