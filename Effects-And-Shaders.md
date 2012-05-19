@@ -1,3 +1,4 @@
+
 # Stock Effects
 Talk about how the stock effects are implemented.
 
