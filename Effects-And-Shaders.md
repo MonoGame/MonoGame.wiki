@@ -14,6 +14,8 @@ MGFX is MonoGame's own "FX" runtime and file format which has the following core
 * Easy to extend for future platforms and features.
 
 # 2MGFX
+Currently the 2MGFX tool is used to build a MonoGame Effect from an input Microsoft FX or MGFX file.  You can find pre-built binaries in the 'Tools\bin' folder and the source in 'Tools\2MGFX'.
+
 
 **NOTE: At this time 2MGFX only supports FX files as input as the textual format is not yet complete.**
 
@@ -26,12 +28,15 @@ The following stock effects in MonoGame and fully supported on all current platf
 * EnvironmentMapEffect
 * SkinnedEffect
 
-Under the hood these effects use the same tools as one would for any custom Effect.  The source and pre-compiled versions of these effects can be found in the 'MonoGame.Framework\Graphics\Effect\Resources' folder.
+Under the hood these effects use the same system and tools as one would for a custom Effect.  The source and pre-compiled versions of these effects can be found in the 'MonoGame.Framework\Graphics\Effect\Resources' folder.
 
-If your game requires an extra little bit of performance you can easily hand edit the existing shaders to remove unnecessary features or optimize for specific hardware and rebuild them with the MGFX tool.
+If your game requires an extra little bit of performance you can easily hand edit the existing effects to remove unnecessary features or optimize for specific hardware and rebuild them with the MGFX tool.
 
 # Custom Effects
-To use a custom effect with MonoGame you must process your effect with the MGFX tool.
+To use an XNA custom effect with MonoGame you may need to make a few changes to the FX 
+
+To use a custom effect with MonoGame you must process your effect with the 2MGFX tool.  You must use the /XNB option which forces it to generate an XNB wrapper around the effect for inclusion into your project.
+
 
 # Roadmap
 There is still work to be done for better support of custom effects and shaders in MonoGame:
