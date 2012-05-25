@@ -1,6 +1,4 @@
-#
-#
-# Install MonoGame3
+## Install MonoGame3
 ## Install Packages
 **There are currently no installation packages for MonoGame 3.x**
 
