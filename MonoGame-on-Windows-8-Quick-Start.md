@@ -14,7 +14,7 @@ Be sure to do a _git submodule init_ to your local repo to get the 3rd-party lib
 ## Project Templates
 If you used an install package the templates for VisualStudio were added for you.
 
-If working from a git repo go to the _ProjectTemplates\VisualStudio11.MonoGame.2.5\VS11MGWindowsMetroTemplate_ folder and zip the contents of that folder.  It is important that the zip when unzipped only includes the content and not the folder itself.
+If working from a git repo go to the _ProjectTemplates\VisualStudio11.MonoGame.2.5\VS11MGWindowsMetroTemplate_ folder and zip **only the content** of that folder.  It is important that the zip when unzipped only includes the content and not the folder itself or VisualStudio will not see the template.
 
 Copy the zip to your _Documents\Visual Studio 11\Templates\ProjectTemplates\Visual C#_ folder and restart VisualStudio11.
 
