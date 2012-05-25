@@ -9,7 +9,10 @@ If you plan to contribute back to MonoGame you should work from a fork of the _d
 
 You will find the [instructions here](http://help.github.com/fork-a-repo/) on how to fork a repo and clone a local copy.
 
-Be sure to do a _git submodule init_ to your local repo to get the 3rd-party libs.
+Be sure to update the submodules in your local repo to get the 3rd-party libs and samples:
+
+> git submodule init  
+> git submodule update
 
 ## Project Templates
 If you used an install package the templates for VisualStudio were added for you.
