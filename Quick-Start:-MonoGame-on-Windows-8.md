@@ -3,11 +3,13 @@
 **There are currently no installation packages for MonoGame 3.x**
 
 ### Github
-Use git to clone the MonoGame develop3d branch which contains the latest development code.
+If you plan to contribute back to MonoGame you should work from a fork of the _develop3d_ repository:
 
-https://github.com/mono/MonoGame/tree/develop3d
+  https://github.com/mono/MonoGame/tree/develop3d
 
-Be sure to do a _git submodule init_ to get the 3rd-party libs.
+You will find the [instructions here](http://help.github.com/fork-a-repo/) on how to fork a repo and clone a local copy.
+
+Be sure to do a _git submodule init_ to your local repo to get the 3rd-party libs.
 
 ## Add Project Templates
 If you used an install package the templates for VisualStudio were added for you.
