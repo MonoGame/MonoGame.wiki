@@ -18,9 +18,12 @@ If working from a git repo go to the _ProjectTemplates\VisualStudio11.MonoGame.2
 
 Copy the zip to your _Documents\Visual Studio 11\Templates\ProjectTemplates\Visual C#_ folder and restart VisualStudio11.
 
-## Create A New Project
+## New Project
 Open VisualStudio11 and create a new "MonoGame Metro Application For Windows" C# project.
 
 If you're working from a local clone of the MonoGame repository then be sure to add the _MonoGame.Framework/MonoGame.Framework.Windows8.csproj_ to your solution so that it can be built and referenced from your game project.
 
 You should now be able to build and run the new game app.
+
+## Porting A Project
+At this time the process to port an existing XNA project to MonoGame is manual.  We suggest creating a new template project with the same name and either adding the files and settings manually or using a diff tool to merge them.
