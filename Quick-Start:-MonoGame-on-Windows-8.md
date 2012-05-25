@@ -11,7 +11,7 @@ You will find the [instructions here](http://help.github.com/fork-a-repo/) on ho
 
 Be sure to do a _git submodule init_ to your local repo to get the 3rd-party libs.
 
-## Add Project Templates
+## Project Templates
 If you used an install package the templates for VisualStudio were added for you.
 
 If working from a git repo go to the _ProjectTemplates\VisualStudio11.MonoGame.2.5\VS11MGWindowsMetroTemplate_ folder and zip the contents of that folder.  It is important that the zip when unzipped only includes the content and not the folder itself.
