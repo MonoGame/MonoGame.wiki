@@ -1,7 +1,9 @@
 #
+#
 # Install MonoGame3
 ## Install Packages
 **There are currently no installation packages for MonoGame 3.x**
+
 ## Github
 Use git to clone the MonoGame develop3d branch which contains the latest development code.
 
@@ -15,6 +17,6 @@ Install the VS11 template from the ProjectTemplates folder.
 # Create A New Project
 Open VisualStudio11 and create a new "MonoGame Metro Application For Windows" C# project.
 
-If your working from a git repository of MonoGame then be sure to add the _MonoGame.Framework/MonoGame.Framework.Windows8.csproj_ to your solution so that it can be built and referenced from your game project.
+If you're working from a local clone of the MonoGame repository then be sure to add the _MonoGame.Framework/MonoGame.Framework.Windows8.csproj_ to your solution so that it can be built and referenced from your game project.
 
 You should not be able to build and run.
