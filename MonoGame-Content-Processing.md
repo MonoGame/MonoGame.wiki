@@ -40,7 +40,7 @@ Note these processors will fall thru to normal XNA behavior if you're not buildi
 
 ### MonoGame Effect
 
-### MonoGame Sound Effect
+### MonoGame SoundEffect
 
 ### MonoGame Song
 
