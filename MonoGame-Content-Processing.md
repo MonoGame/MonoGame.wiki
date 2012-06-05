@@ -1,7 +1,9 @@
 **NOTE: This is preliminary documentation of a feature in progress!**
 
 ## Introduction
-MonoGame like Microsoft XNA depends game content being processed at build time to an optimal format for runtime use.  Since at this time MonoGame does not have an independent implementation of the XNA content pipeline we depend on Microsoft's implementation on Windows to build content for non-Microsoft platforms.
+MonoGame like Microsoft XNA depends game content being processed at build time to an optimal format for runtime use.  
+
+Since at this time MonoGame does not have an independent implementation of the XNA content pipeline we depend on Microsoft's implementation on Windows to build content for non-Microsoft platforms.  This means **you must** have a Windows system available to run the content pipeline regardless of what platform you're developing for.
 
 The process requires some hand editing of your game project and some simple changes to your content project.
 
