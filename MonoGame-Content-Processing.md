@@ -44,6 +44,9 @@ Note these processors will fall thru to normal XNA behavior if you're not buildi
 
 ### MonoGame Song
 
+## Custom Content Processors
+If you happen to use a custom content processor for your game it may depends on platform specific content like textures or sound effects.  It is just as simple for you to reference the MonoGame content processors to get content optimized for your target platform.  You simply reference the 'MonoGame.ContentPipeline.Processors' assembly from your project and add code like this:
+
 
 
 
