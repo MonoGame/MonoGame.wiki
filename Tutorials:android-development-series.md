@@ -4,4 +4,4 @@
 
 [Part 3 - Controlling your Activity]
 
-[[Tutorials:Android Development Series:Part 4|Part 4 - Playing Videos]]
+[[Part 4 - Playing Videos|Tutorials:Android Development Series:Part 4]]
