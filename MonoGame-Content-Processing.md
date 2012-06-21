@@ -10,10 +10,10 @@ The process requires some hand editing of your game project and some simple chan
 ## Game Project
 In Microsoft XNA the game project controls the execution of content building.  For MonoGame we follow the same rule with some simple workarounds for non-Windows platforms.
 
-### Windows and Windows 8 Metro
-If you're targeting MonoGame for Windows or Windows 8 you can simply add the content project to your existing solution just like you do in any other XNA project.  
+### Windows and VS2010
+If you're targeting MonoGame for Windows you can simply add the content project to your existing solution just like you do in any other XNA project.
 
-Then you then edit your game project to `<Import>` the MonoGame content pipeline target file and include the `<MonoGamePlatform>` property set to either _Windows_ or _Windows8_:
+Then you then edit your game project to `<Import>` the MonoGame content pipeline target file and include the `<MonoGamePlatform>` property set to _Windows_:
 
     <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
        <Import Project="$(MSBuildExtensionsPath)\MonoGame\MonoGame.ContentPipeline.targets" />
@@ -25,6 +25,11 @@ Then you then edit your game project to `<Import>` the MonoGame content pipeline
           <MonoGamePlatform>Windows</MonoGamePlatform>
 
 Note that above we assume that _MonoGame.ContentPipeline.targets_ has been installed to the MSBuild extension path.  If you're using source control you can just as easily have it point to a relative or absolute path  to where MonoGame has been checkout on your system.
+
+### Windows 8 and VS2012
+Microsoft has at this time not shipped the XNA Studio bits for Visual Studio 2012 (they are due around August 2012).  For the moment you must install VS2010 and the Windows Phone 7 SDK on Windows 8 and use a dummy XNA project to execute the content project.
+
+Like for the Windows build instructions above you edit the dummy game project to `<Import>` the MonoGame content pipeline target file and include the `<MonoGamePlatform>` property set to _Windows8_.
 
 ### Non-Windows Platforms
 On these platforms the recommended solution is to use a dummy XNA project which executes the content build process.  You can either make one dummy project per-platform and put the `<MonoGamePlatform>` property to either the main `<PropertyGroup>` or use a single dummy project with a different `<MonoGamePlatform>` property in each configuration `<PropertyGroup>`.
