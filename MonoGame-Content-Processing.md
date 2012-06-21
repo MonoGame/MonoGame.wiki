@@ -31,6 +31,14 @@ Microsoft has at this time not shipped the XNA Studio bits for Visual Studio 201
 
 Like for the Windows build instructions above you edit the dummy game project to `<Import>` the MonoGame content pipeline target file and include the `<MonoGamePlatform>` property set to _Windows8_.
 
+Once you build your content you need to include it in the game project as "Content" and "Copy If Newer".  One way to do this is to use a wildcard:
+
+    <Content Include="Content\**\*.*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+
+You then just need to ensure to copy the right content into the content folder and reload your project file.
+
 ### Non-Windows Platforms
 On these platforms the recommended solution is to use a dummy XNA project which executes the content build process.  You can either make one dummy project per-platform and put the `<MonoGamePlatform>` property to either the main `<PropertyGroup>` or use a single dummy project with a different `<MonoGamePlatform>` property in each configuration `<PropertyGroup>`.
 
