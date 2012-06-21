@@ -1,4 +1,4 @@
-**NOTE: This is preliminary documentation of a feature in progress!**
+**NOTE: This is preliminary documentation of a feature in progress for MonoGame3... it does not apply to 2.5!**
 
 ## Introduction
 MonoGame like Microsoft XNA depends game content being processed at build time to an optimal format for runtime use.  
@@ -24,7 +24,7 @@ Then you then edit your game project to `<Import>` the MonoGame content pipeline
           <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
           <MonoGamePlatform>Windows</MonoGamePlatform>
 
-Note that above we assume that _MonoGame.ContentPipeline.targets_ has been installed to the MSBuild extension path.  If you're using source control you can just as easily have it point to a relative or absolute path  to where MonoGame has been checkout on your system.
+Note that above we assume that _MonoGame.ContentPipeline.targets_ has been installed to the MSBuild extension path.  If you're using source control you can just as easily have it point to a relative or absolute path to where  _MonoGame/MonoGame.ContentPipeline/MonoGame.ContentPipeline.targets_ is checkout on your system.
 
 ### Windows 8 and VS2012
 Microsoft has at this time not shipped the XNA Studio bits for Visual Studio 2012 (they are due around August 2012).  For the moment you must install VS2010 and the Windows Phone 7 SDK on Windows 8 and use a dummy XNA project to execute the content project.
