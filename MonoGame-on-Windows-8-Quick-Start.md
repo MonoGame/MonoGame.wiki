@@ -3,7 +3,7 @@
 **There are currently no installation packages for MonoGame 3.x**
 
 ### Github
-If you plan to contribute back to MonoGame you should work from a fork of the _develop3d_ repository:
+If you plan to contribute back to MonoGame or you want to work with pre-released versions you should work from a fork of the _develop3d_ repository:
 
   https://github.com/mono/MonoGame/tree/develop3d
 
