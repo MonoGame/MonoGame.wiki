@@ -42,6 +42,23 @@ You then just need to ensure to copy the right content into the content folder a
 ### Non-Windows Platforms
 On these platforms the recommended solution is to use a dummy XNA project which executes the content build process.  You can either make one dummy project per-platform and put the `<MonoGamePlatform>` property to either the main `<PropertyGroup>` or use a single dummy project with a different `<MonoGamePlatform>` property in each configuration `<PropertyGroup>`.
 
+These platforms include:
+
+  - `<MonoGamePlatform>iOS</MonoGamePlatform>`
+  - `<MonoGamePlatform>Android</MonoGamePlatform>`
+  - `<MonoGamePlatform>Linux</MonoGamePlatform>`
+  - `<MonoGamePlatform>OSX</MonoGamePlatform>`
+  - `<MonoGamePlatform>PSS</MonoGamePlatform>`
+
+## Building MonoGame.ContentPipeline.Processors
+If working from source code you must build the MonoGame content processors.
+
+Open the _MonoGame.ContentPipeline/ContentProcessors/MonoGameContentProcessors.sln_ with VisualStudio 2010 and build the Release version of the content processors.  This solution contains both C++ and C# projects requiring it to be built with a Professional version of VisualStudio or be built once with C# Express and once with C++ Express.
+
+Once built the final assemblies will be in the _MonoGame.ContentPipeline\ContentProcessors\bin\Release_ folder.  Either reference them directly from that location or copy them to a dependencies folder in your own project.
+
+**Note: Do not confuse this with _MonoGame.Framework.Content.Pipeline_ which is the work in progress for the new cross-platform content pipeline.**
+
 ## Content Project
 You should use a standard Microsoft XNA Content Project for MonoGame content.
 
@@ -50,10 +67,15 @@ In the content project you need to add a reference to the 'MonoGame.ContentPipel
 Note these processors will fall thru to normal XNA behavior if you're not building for MonoGame, so its safe to use them in your Xbox or Windows Phone projects as well. 
 
 ### MonoGame Texture
+This processor serves as a replacement for _Texutre - XNA Framework_ with the same properties.  It will automatically generate iOS compatible PVRTC compressed textures when you use the Texture Format of DxtCompressed and the `<MonoGamePlatform>iOS</MonoGamePlatform>` property.
+
+Note that PVRTC compression is a much longer process than typical DXT compression.  Expect much longer content build times if you have many compressed textures.
 
 ### MonoGame SpriteFont
+This is a replacement for _SpriteFont Description - XNA Framework_ which ensures textures are compressed using the MonoGame Texture processor internally and thus correctly building compressed textures for all platforms.  For example when building for iOS you will get PVRTC compressed font sheet textures.
 
 ### MonoGame Effect
+This replaces the _Effect - XNA Framework_ processor and correctly generates an MGFX Effect for OpenGL or DirectX based on the `<MonoGamePlatform>` property.  Note that some FX files may not compile to MGFX correctly.  Please submit a [bug report](https://github.com/mono/MonoGame/issues) when this occurs.
 
 ### MonoGame SoundEffect
 
