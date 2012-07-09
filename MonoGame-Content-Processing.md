@@ -89,10 +89,22 @@ This is a replacement for _SoundEffect - XNA Framework_ content processors.
 #### iOS
 When targeting iOS the SoundEffect processor will decompress any incoming sound file and generate an uncompressed PCM sound effect at either the original sample rate (Best), 3/4 of the original sample rate (Medium), or 1/2 the original sample rate (Low).
 
-### Other
-When targeting any other platform the SoundEffect processor falls thru to the default XNA behavior for Windows, Windows Phone, or Xbox.
+#### Other
+When targeting any other platform the MonoGame SoundEffect processor falls thru to the default XNA behavior for Windows, Windows Phone, or Xbox.
 
 ### MonoGame Song
+This replaces the _Song - XNA Framework_ content processor for converting music files to the appropriate platform specific format.
+
+On all platforms the processor will first decompress the incoming music file to raw PCM data then recompress to the correct format for that particular platform.  It is recommended to only provide it the raw uncompressed music file to avoid extra compression artifacts.
+
+#### iOS
+For iOS the MonoGame Song processor compress the music data to MP3 at either the 96K sample rate (Low Quality), 128K sample rate (Medium Quality), or 192K sample rate (Best Quality).
+
+#### Linux
+For Linux the MonoGame Song processor will output an uncompressed WAV file at 96K/128K/192K based on the selected compression quality.
+
+#### Other
+When targeting any other platform the MonoGame Song processor falls thru to the default XNA behavior for Windows, Windows Phone, or Xbox.
 
 ## Custom Content Processors
 If you happen to use a custom content processor for your game it may depends on platform specific content like textures or sound effects.  It is just as simple for you to reference the MonoGame content processors to get content optimized for your target platform.
