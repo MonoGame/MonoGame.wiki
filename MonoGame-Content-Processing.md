@@ -67,17 +67,30 @@ In the content project you need to add a reference to the 'MonoGame.ContentPipel
 Note these processors will fall thru to normal XNA behavior if you're not building for MonoGame, so its safe to use them in your Xbox or Windows Phone projects as well. 
 
 ### MonoGame Texture
-This processor serves as a replacement for _Texutre - XNA Framework_ with the same properties.  It will automatically generate iOS compatible PVRTC compressed textures when you use the Texture Format of DxtCompressed and the `<MonoGamePlatform>iOS</MonoGamePlatform>` property.
+This processor serves as a replacement for _Texutre - XNA Framework_ with the same properties.
+#### PVRTC 
+The MonoGame Texture processor will automatically generate iOS compatible PVRTC compressed textures when you use the Texture Format of DxtCompressed and the `<MonoGamePlatform>iOS</MonoGamePlatform>` property.
+
+Because of how PVR Texture Compression works, you may find that monochrome, or images without a lot of color changes appear corrupted. Your only option is to not compress the texture.  You can set a texture to not compress on PVRTC platforms by changing the _CompressionMode_ property in it's content processor.  This allows you to have DXT compression on other platforms, but disabled when building on platforms where PVRTC is used like iOS.
 
 Note that PVRTC compression is a much longer process than typical DXT compression.  Expect much longer content build times if you have many compressed textures.
+
+**At this time the ResizePowerOfTwo option is not yet implemented by the MonoGame Texture processor when building PVRTC textures.**
 
 ### MonoGame SpriteFont
 This is a replacement for _SpriteFont Description - XNA Framework_ which ensures textures are compressed using the MonoGame Texture processor internally and thus correctly building compressed textures for all platforms.  For example when building for iOS you will get PVRTC compressed font sheet textures.
 
 ### MonoGame Effect
-This replaces the _Effect - XNA Framework_ processor and correctly generates an MGFX Effect for OpenGL or DirectX based on the `<MonoGamePlatform>` property.  Note that some FX files may not compile to MGFX correctly.  Please submit a [bug report](https://github.com/mono/MonoGame/issues) when this occurs.
+This replaces the _Effect - XNA Framework_ processor and correctly generates an [MGFX Effect](https://github.com/mono/MonoGame/wiki/Effects-And-Shaders) for OpenGL or DirectX based on the `<MonoGamePlatform>` property.  Note that some FX files may not compile to MGFX correctly.  Please submit a [bug report](https://github.com/mono/MonoGame/issues) when this occurs.
 
 ### MonoGame SoundEffect
+This is a replacement for _SoundEffect - XNA Framework_ content processors.
+
+#### iOS
+When targeting iOS the SoundEffect processor will decompress any incoming sound file and generate an uncompressed PCM sound effect at either the original sample rate (Best), 3/4 of the original sample rate (Medium), or 1/2 the original sample rate (Low).
+
+### Other
+When targeting any other platform the SoundEffect processor falls thru to the default XNA behavior for Windows, Windows Phone, or Xbox.
 
 ### MonoGame Song
 
