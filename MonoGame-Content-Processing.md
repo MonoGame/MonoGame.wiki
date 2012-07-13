@@ -1,11 +1,21 @@
 **NOTE: This is preliminary documentation of a feature in progress for MonoGame3... it does not apply to 2.5!**
 
 ## Introduction
-MonoGame like Microsoft XNA depends game content being processed at build time to an optimal format for runtime use.  
-
-Since at this time MonoGame does not have an independent implementation of the XNA content pipeline we depend on Microsoft's implementation on Windows to build content for non-Microsoft platforms.  This means **you must** have a Windows system available to run the content pipeline regardless of what platform you're developing for.
+MonoGame like Microsoft XNA depends game content being processed at build time to an optimal format for runtime use.
 
 The process requires some hand editing of your game project and some simple changes to your content project.
+
+## Requirements
+The following are the system requirements for building content for all MonoGame target platforms:
+
+  * Windows Vista/7/8
+  * Visual C# 2010 Pro/Express
+  * Windows Phone SDK 7.1.1
+
+### Linux and OSX
+At this time MonoGame does not include an independent implementation of the XNA content pipeline.  We depend on Microsoft's XNA content pipeline implementation and Visual Studio 2010 on Windows to build content for all MonoGame platforms.
+
+This means **you must** have a Windows system or virtual machine available to run the content pipeline regardless of what platform you're developing for.
 
 ## Game Project
 In Microsoft XNA the game project controls the execution of content building.  For MonoGame we follow the same rule with some simple workarounds for non-Windows platforms.
