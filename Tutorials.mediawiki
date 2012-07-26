@@ -23,5 +23,5 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 
 == Android Tutorials ==
 
-=== Handling Multiple Game Resolutions ===
+=== Handling Multiple Screen Resolutions ===
 # [http://infinitespace-studios.co.uk/2012/07/19/handling-multiple-screen-resolutions-in-monogame-for-android-part-1/] 
