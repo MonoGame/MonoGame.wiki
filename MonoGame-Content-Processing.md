@@ -52,6 +52,10 @@ You then just need to ensure to copy the right content into the content folder a
 ### Non-Windows Platforms
 On these platforms the recommended solution is to use a dummy VS2010 XNA project which executes the content build process.  You can either make one dummy project per-platform and put the `<MonoGamePlatform>` property to either the main `<PropertyGroup>` or use a single dummy project with a different `<MonoGamePlatform>` property in each configuration `<PropertyGroup>`.
 
+Here is an image of the dummy project:
+
+![dummy project](http://www.jmawebtechnologies.com/getmedia/4d60b2d4-6596-4f94-aedd-c5d0e2274ed7/dummyIOS.aspx)
+
 These platforms include:
 
   - `<MonoGamePlatform>iOS</MonoGamePlatform>`
