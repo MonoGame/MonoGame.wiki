@@ -50,7 +50,7 @@ Once you build your content you need to include it in the game project as "Conte
 You then just need to ensure to copy the right content into the content folder and reload your project file.
 
 ### Non-Windows Platforms
-On these platforms the recommended solution is to use a dummy XNA project which executes the content build process.  You can either make one dummy project per-platform and put the `<MonoGamePlatform>` property to either the main `<PropertyGroup>` or use a single dummy project with a different `<MonoGamePlatform>` property in each configuration `<PropertyGroup>`.
+On these platforms the recommended solution is to use a dummy VS2010 XNA project which executes the content build process.  You can either make one dummy project per-platform and put the `<MonoGamePlatform>` property to either the main `<PropertyGroup>` or use a single dummy project with a different `<MonoGamePlatform>` property in each configuration `<PropertyGroup>`.
 
 These platforms include:
 
@@ -59,6 +59,8 @@ These platforms include:
   - `<MonoGamePlatform>Linux</MonoGamePlatform>`
   - `<MonoGamePlatform>OSX</MonoGamePlatform>`
   - `<MonoGamePlatform>PSS</MonoGamePlatform>`
+
+Don't forget to add the MonoGame .target file `<Import>` as well.
 
 ## Building MonoGame.ContentPipeline.Processors
 If working from source code you must build the MonoGame content processors.
