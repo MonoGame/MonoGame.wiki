@@ -54,7 +54,7 @@ On these platforms the recommended solution is to use a dummy VS2010 XNA project
 
 Here is an image of the dummy project:
 
-![dummy project](http://www.jmawebtechnologies.com/getmedia/4d60b2d4-6596-4f94-aedd-c5d0e2274ed7/dummyIOS.aspx)
+![dummy project](http://www.jmawebtechnologies.com/getmedia/4d60b2d4-6596-4f94-aedd-c5d0e2274ed7/monoGameProcessors_1.aspx)
 
 These platforms include:
 
@@ -141,4 +141,3 @@ You simply reference the 'MonoGame.ContentPipeline.Processors' assembly from you
 
 
  
-
