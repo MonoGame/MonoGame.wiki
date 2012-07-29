@@ -78,7 +78,7 @@ Note these processors will fall thru to normal XNA behavior if you're not buildi
 
 Here is an image that shows the content processors:
 
-
+![content processors image](http://www.jmawebtechnologies.com/JMAWebTechnologies/media/monogameimages/monoGameProcessors.png)
 
 ### MonoGame Texture
 This processor serves as a replacement for _Texutre - XNA Framework_ with the same properties.
