@@ -76,6 +76,10 @@ In the content project you need to add a reference to the 'MonoGame.ContentPipel
 
 Note these processors will fall thru to normal XNA behavior if you're not building for MonoGame, so its safe to use them in your Xbox or Windows Phone projects as well. 
 
+Here is an image that shows the content processors:
+
+
+
 ### MonoGame Texture
 This processor serves as a replacement for _Texutre - XNA Framework_ with the same properties.
 #### PVRTC 
