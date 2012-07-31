@@ -73,6 +73,10 @@ Open the _MonoGame.ContentPipeline/ContentProcessors/MonoGameContentProcessors.s
 
 Once built the final assemblies will be in the _MonoGame.ContentPipeline\ContentProcessors\bin\Release_ folder.  Either reference them directly from that location or copy them to a dependencies folder in your own project.
 
+Make sure you add a reference to all projects in the solution:
+
+![monogame processors](http://www.jmawebtechnologies.com/getmedia/830b9cb5-502b-46e9-9fcb-207582e4c28e/monogameContentProcessors.aspx)
+
 **Note: Do not confuse this with _MonoGame.Framework.Content.Pipeline_ which is the work in progress for the new cross-platform content pipeline.**
 
 ## Content Project
