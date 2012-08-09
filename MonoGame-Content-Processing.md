@@ -41,15 +41,15 @@ Note that above we assume that _MonoGame.ContentPipeline.targets_ has been insta
 ### Windows 8 and VS2012
 Microsoft has at this time not shipped the XNA Studio bits for Visual Studio 2012 (they are due around August 2012).  For the moment you must install VS2010 and the Windows Phone 7 SDK on Windows 8 and use a dummy XNA project to execute the content project.
 
-Like for the Windows build instructions above you edit the dummy game project to `<Import>` the MonoGame content pipeline target file and include the `<MonoGamePlatform>` property set to _Windows8_.
+As detailed in the Windows build instructions above, edit the dummy game project to `<Import>` the MonoGame content pipeline target file. If running on Windows 8, set the `<MonoGamePlatform>` value to _Windows8_ (or simply _Windows_ if running on Windows 7 or earlier).
 
-Once you build your content you need to include it in the game project as "Content" and "Copy If Newer".  One way to do this is to use a wildcard:
+Build the dummy project to create the `xnb` files that are required by your game. These will typically appear in the bin\debug\x86\Content\** folders.
+
+Once you build your content you need to include it in the game project as "Content" and "Copy If Newer".  One way to do this is to use a wildcard include to include everything within a specified subfolder:
 
     <Content Include="Content\**\*.*">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-
-You then just need to ensure to copy the right content into the content folder and reload your project file.
 
 ### Non-Windows Platforms
 On these platforms the recommended solution is to use a dummy VS2010 XNA project which executes the content build process.  You can either make one dummy project per-platform and put the `<MonoGamePlatform>` property to either the main `<PropertyGroup>` or use a single dummy project with a different `<MonoGamePlatform>` property in each configuration `<PropertyGroup>`.
