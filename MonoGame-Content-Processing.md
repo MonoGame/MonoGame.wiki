@@ -33,6 +33,8 @@ Then you then edit your game project to `<Import>` the MonoGame content pipeline
           <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
           <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
           <MonoGamePlatform>Windows</MonoGamePlatform>
+       </PropertyGroup>
+   
 
 Note that above we assume that _MonoGame.ContentPipeline.targets_ has been installed to the MSBuild extension path.  If you're using source control you can just as easily have it point to a relative or absolute path to where  _MonoGame/MonoGame.ContentPipeline/MonoGame.ContentPipeline.targets_ is checkout on your system.
 
