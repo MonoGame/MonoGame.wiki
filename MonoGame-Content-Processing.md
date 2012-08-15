@@ -92,12 +92,15 @@ Here is an image that shows the content processors:
 
 ![content processors image](http://www.jmawebtechnologies.com/JMAWebTechnologies/media/monogameimages/monoGameProcessors.png)
 
+## Content Processors
+The following is a list of the specialized MonoGame content processors and details on their use.
+ 
 ### MonoGame Texture
 This processor serves as a replacement for _Texutre - XNA Framework_ with the same properties.
 #### PVRTC 
 The MonoGame Texture processor will automatically generate iOS compatible PVRTC compressed textures when you use the Texture Format of DxtCompressed and the `<MonoGamePlatform>iOS</MonoGamePlatform>` property.
 
-Because of how PVR Texture Compression works, you may find that monochrome, or images without a lot of color changes appear corrupted. Your only option is to not compress the texture.  You can set a texture to not compress on PVRTC platforms by changing the _CompressionMode_ property in it's content processor.  This allows you to have DXT compression on other platforms, but disabled when building on platforms where PVRTC is used like iOS.
+Because of how PVR Texture Compression works, you may find that some images do not look good after compression or look very different from the original. Your only option is to not compress the texture.  You can set a texture to not compress on PVRTC platforms by changing the _CompressionMode_ property in it's content processor.  This allows you to have DXT compression on other platforms, but disabled when building on platforms where PVRTC is used like iOS.
 
 Note that PVRTC compression is a much longer process than typical DXT compression.  Expect much longer content build times if you have many compressed textures.
 
