@@ -8,8 +8,8 @@ The process requires some hand editing of your game project and some simple chan
 ## Requirements
 The following are the system requirements for building content for all MonoGame target platforms:
 
-  * Windows Vista/7/8
-  * Visual C# 2010 Pro/Express
+  * Windows XP w/SP2, Windows Vista, Windows 7, Windows 8.
+  * Visual C# 2010 Express or Pro.
   * Windows Phone SDK 7.1.1
 
 ### Linux and OSX
