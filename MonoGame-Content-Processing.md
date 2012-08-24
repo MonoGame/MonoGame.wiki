@@ -23,7 +23,7 @@ In Microsoft XNA the game project controls the execution of content building.  F
 ### Windows and VS2010
 If you're targeting MonoGame for Windows you can simply add the content project to your existing solution just like you do in any other XNA project.
 
-Then you then edit your game project to `<Import>` the MonoGame content pipeline target file and include the `<MonoGamePlatform>` property set to _Windows_:
+Then you then edit your *game* project (not your content project) to `<Import>` the MonoGame content pipeline target file and include the `<MonoGamePlatform>` property set to _Windows_:
 
     <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
        <Import Project="$(MSBuildExtensionsPath)\MonoGame\MonoGame.ContentPipeline.targets" />
@@ -66,7 +66,7 @@ These platforms include:
   - `<MonoGamePlatform>OSX</MonoGamePlatform>`
   - `<MonoGamePlatform>PSS</MonoGamePlatform>`
 
-Don't forget to add the MonoGame .target file `<Import>` as well.
+Don't forget to add the MonoGame .target file `<Import>`, as described in the *Windows and VS2010* section
 
 ## Building MonoGame.ContentPipeline.Processors
 If working from source code you must build the MonoGame content processors.
