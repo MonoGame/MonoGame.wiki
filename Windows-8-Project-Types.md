@@ -64,5 +64,5 @@ Later we will evaluate the usage of the different methods and either find ways t
 There are a few things we still need to do related to these changes:
 
   - Fill out this document a bit more once people have experience is using all three project types.
-  - We need to implement VS2012 templates for all three methods.
+  - We need to implement VS2012 templates for the Silverlight-style method.
   - Need to port some samples to use these techniques.
