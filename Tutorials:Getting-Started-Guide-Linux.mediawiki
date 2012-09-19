@@ -56,7 +56,7 @@ We will be using the Version Control plugin of MonoDevelop as a convenient way t
 
 Creating a MonoGame solution using the current develop3d version works almost the same way as creating one that is using the stable version. The only difference is that we exchange the <tt>.dll</tt> files that are used with those of the develop3d version which we have compiled in the previous step.
 
-# Create a new solution from the ''MonoGame Linux Application'' template [[Getting-Started-Guide-Linux#wiki-Creating_a_MonoGame_Application_stable_version|as shown previously]].
+# Create a new solution from the ''MonoGame Linux Application'' template as [[Tutorials:Getting-Started-Guide-Linux#wiki-Creating_a_MonoGame_Application_stable_version|shown previously]].
 # In order to exchange the <tt>.dll</tt> files, we need to adjust the respective references to these files. To do so, right-click on the ''References'' item in the solution tree and select ''Edit References'', or choose ''Project -> Edit References'' from the drop-down menu.
 # Delete the following items from the list
 #* MonoGame.Framework.Linux
@@ -72,7 +72,7 @@ You can use the Version Control plugin of MonoDevelop to keep up-to-date with th
 
 #Open the <tt>MonoGame.Framework.Linux.sln</tt>
 #Choose ''Version Control -> Update Solution'' from the drop-down menu. Doing so will update the solution to the latest one available from the repository.
-#In order for your own application to use that latest version, build the MonoGame solution again as previously shown. 
+#In order for your own application to use that latest version, build the MonoGame solution once more.
 
 Updating the references in your application is not necessary, as MonoDevelop will find the new <tt>.dll</tt> files in the same place as before.
 
