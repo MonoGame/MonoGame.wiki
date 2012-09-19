@@ -1,0 +1,76 @@
+[[Tutorials|Back to Tutorials Page]]
+== Introduction ==
+
+This page gives an introduction for how to get started with MonoGame on Linux. The following steps are covered:
+
+# Getting the required packages
+# Setting up an application with MonoGame (stable)
+# Downloading an compiling the latest source files for MonoGame (develop3d)
+# Setting up an application with MonoGame (develop3d)
+
+These steps are demonstrated on a Linux Mint 13 machine. While they will be very similar on any other Ubuntu based OS, there may be more significant differences with other distributions of Linux.
+
+== Required Packages ==
+The following packages are needed for setting up a MonoGame application with the current version of MonoGame
+* monodevelop
+* monodevelop-monogame
+In addition, for compiling the latest sources
+* monodevelop-versioncontrol
+is also required.
+
+If you are not using your package manager to download and install MonoGame, note that you will also require OpenTK which can be downloaded directly from the official website at http://www.opentk.com
+
+In order to install the packages
+#Start your Synapctic Package Manager either from the Mint/Ubuntu menu, or by entering "sudo synaptic" into a terminal.
+#Since the standard Ubuntu repositories do not cover the latest MonoDevelop packages, we'll need to add a custom repository that does. Head over to http://badgerports.org/ and follow the instructions (How do I use badgerports?).
+#With the badgerports repository in place, install the three packages listed above. We are now ready to start MonoDevelop and create our first application with MonoGame.
+
+== Creating a MonoGame Application (stable version) ==
+
+Launch MonoDevelop either from your Mint/Ubuntu menu or by typing "monodevelop" into a terminal.
+
+Create a new project, or "solution", by choosing "File -> New -> Solution" from the drop-down menus. If you have used your package manager for installation, you will find that there already is a template available for MonoGame solutions under Linux: C# -> MonoGame -> MonoGame Linux Application.
+
+Select a suitable name and location for your solution, press "Forward", and choose "OK" on the following dialogue.
+
+You now have a working solution already set up with the required references for a MonoGame application to work. In principle you can compile and run the application as is. However, you may want to set "graphics.IsFullScreen = false" while familiarising yourself with MonoGame.
+
+Press F5 or select "Run -> Start Debugging" to launch the application.
+
+== Getting the Latest Sources (develop3d) ==
+
+We will be using the Version Control plugin of MonoDevelop as a convenient way of downloading the latest MonoGame sources.
+
+From the drop-down menu select "Version Control -> Checkout". Enter the path to the MonoGame git repository into the Url field and choose a target directory for the files to be checked out into. Press OK.
+
+Open the MonoGame Linux solution to be compiled by choosing "File -> Open" and selecting the "MonoGame.Framework.Linux.sln" in the target location specified by you during checkout.
+
+Set the "Active Configuration" drop-down box from Debug|x86 to Release|x86 and build the complete solution by hitting F8 or selecting "Build -> Build All".
+
+If there are no errors, you have successfully built the MonoGame .dll files. You can now go on and include them in your project. How this step works is described in the next part. 
+
+== Creating a MonoGame Application (develop3d version) ==
+
+Creating a MonoGame solution using the current develop3d version works almost the same way as creating one that is using the stable version. The only difference is that we exchange the .dll files that are used with those of the develop3d version which we compiled in the previous step.
+
+First create a new solution as previously shown.
+
+In order to exchange the .dll files, we need to adjust the respective references to these files. To do so, right-click on the "References" item in the solution tree, or choose "Project -> Edit References" from the drop-down menu.
+
+Delete the following items from the list
+#MonoGame.Framework.Linux
+#Lidgren.Network
+#Tao.Sdl
+And replace them with the ones we compiled previously by choosing the .Net Assembly tab, browsing into your MonoGame.Framework/bin/Release/ folder and adding the .dll files found therein.
+
+Your solution is now using the .dll files from the develop3d version of MonoGame.
+
+== Keeping the Sources Up-to-date ==
+
+You can use the Version Control plugin of MonoDevelop to keep up-to-date with the latest changes in the develop3d version of MonoGame. Simply open the "MonoGame.Framework.Linux.sln" and choose "Version Control -> Update Solution" from the drop-down menu. Doing so will update the solution to the latest one available from the repository.
+
+Note that in order for your own application to use that latest version, you will have to build the MonoGame solution again as previously shown. Updating the references in your application is not necessary, as MonoDevelop will find the new .dll files in the same place as before.
+
+
+
+[[Tutorials|Back to Tutorials Page]]
