@@ -13,12 +13,6 @@ MGFX is MonoGame's own "FX" runtime and file format which has the following core
 * Be cross-platform and support multiple shader languages and bytecodes.
 * Easy to extend for future platforms and features.
 
-# 2MGFX
-Currently the 2MGFX tool is used to build a MonoGame Effect from an input Microsoft FX or MGFX file.  You can find pre-built binaries in the 'Tools\bin' folder and the source in 'Tools\2MGFX'.
-
-
-**NOTE: At this time 2MGFX only supports FX files as input as the textual format is not yet complete.**
-
 # Stock Effects
 The following stock effects in MonoGame and fully supported on all current platforms:
 
@@ -34,6 +28,12 @@ If your game requires an extra little bit of performance you can easily hand edi
 
 # Custom Effects
 To use a custom effect with MonoGame you must process your effect with the 2MGFX tool and load them like the stock effects or run it thru the [MonoGame Effect content processor](https://github.com/mono/MonoGame/wiki/MonoGame-Content-Processing) for use with the ContentManager.
+
+# 2MGFX
+The 2MGFX tool is used to build a MonoGame Effect from an input Microsoft FX or MGFX file.  Note it does not generate an XNB file for use with the ContentManager (see the MonoGame Effect content processor).  The command line options are:
+```
+2MGFX <srcfile> <dstfile> [/DEBUG] [/DX11]
+```
 
 # Roadmap
 There is still work to be done for better support of custom effects and shaders in MonoGame:
