@@ -27,7 +27,9 @@ Under the hood these effects use the same system and tools as one would for a cu
 If your game requires an extra little bit of performance you can easily hand edit the existing effects to remove unnecessary features or optimize for specific hardware and rebuild them with the MGFX tool.
 
 # Custom Effects
-To use a custom effect with MonoGame you must process your effect with the 2MGFX tool and load them like the stock effects or run it thru the [MonoGame Effect content processor](https://github.com/mono/MonoGame/wiki/MonoGame-Content-Processing) for use with the ContentManager.
+To use a custom effect with MonoGame you must do one of the following (not both):
+* Process your effect file with the 2MGFX tool then load it like the stock effects.
+* Run the effect file thru the [MonoGame Effect content processor](https://github.com/mono/MonoGame/wiki/MonoGame-Content-Processing) for use with the ContentManager.
 
 # 2MGFX
 The 2MGFX tool is used to build a MonoGame Effect from an input Microsoft FX or MGFX file.  Note it does not generate an XNB file for use with the ContentManager (see the MonoGame Effect content processor).  The command line options are:
