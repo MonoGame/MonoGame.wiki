@@ -1,8 +1,8 @@
 ### Welcome to MonoGame Project
 
-MonoGame is a free OpenGL implementation of the XNA 4.0 Framework. It is built upon the excellent range of Mono compilers and is compatible with MonoTouch (iOS), MonoDroid (Android), MonoMac (Mac OS X), Mono for Windows and Mono for Linux.
+MonoGame is a free OpenGL implementation of the XNA 4.0 Framework. It is built upon the excellent range of Mono compilers and is compatible with MonoTouch (iOS), MonoDroid (Android), MonoMac (Mac OS X), Mono for Windows, Mono for Linux, and Play Station Mobile.
 
-Our goal is to allow XNA developers on Windows & Windows Phone 7 to port of their games to the iOS / Android / Mac OS X / Windows / Linux and visa versa, with minimal hassle.
+Our goal is to allow XNA developers on Windows & Windows Phone 7 to port of their games to the iOS / Android / Mac OS X / Windows / Linux and visa versa, with minimal hassle. Furthermore, we are providing a gap platform for Windows 8 whereby you will be able to launch your XNA 4 game, which works on Windows 7, on Windows 8 and Windows 8 RT.
 
 ### Tutorials
 This section provides step-by-step instruction on how to get MonoGame running on various platforms.  If you're new, start here:
