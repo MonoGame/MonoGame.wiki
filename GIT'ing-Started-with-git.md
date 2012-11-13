@@ -6,7 +6,7 @@ On to the fun wisdom. You must first **FORK** your repository. This will be your
 
 From the web site, I suggest you use the "Fork" link while you are at the **mono/MonoGame** home page. It will be quick. 
 
-Next you will see your page change to "**myAccount/MonoGame**". This is your new fork identifier. It's an ACTUAL repository that is a _copy_ of the upstream (**mono/MonoGame**) repository. NOTE that this fork is a zero-day operation, meaning that _any changes to upstream are NOT automatically applied to your fork_. You are now blazing your own trail and nobody can affect your work.
+Next you will see your page change to " **myAccount/MonoGame** ". This is your new fork identifier. It's an ACTUAL repository that is a _copy_ of the upstream ( **mono/MonoGame** ) repository. NOTE that this fork is a zero-day operation, meaning that _any changes to upstream are NOT automatically applied to your fork_. You are now blazing your own trail and nobody can affect your work.
 
 Now that you have a **PRISTINE fork of mono/MonoGame**, you need to branch it. First you make a working branch, which will be a scratch space you use to do dev work, experimental work, etc. This is where you bind your game for production release. You will NEVER, EVER, EVER, do a PR from this branch.
 
