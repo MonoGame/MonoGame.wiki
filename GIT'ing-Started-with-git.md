@@ -1,10 +1,10 @@
-Welcome to the new world of GIT. This revision control technology is a two-stage system where you maintain local copies of your repository, commit to those copies, and then push changes to the "remote" server. In the git world, your **remote **is what we used to consider "The Server" in cvs and svn parlance. 
+Welcome to the new world of GIT. This revision control technology is a two-stage system where you maintain local copies of your repository, commit to those copies, and then push changes to the "remote" server. In the git world, your **remote** is what we used to consider "The Server" in cvs and svn parlance. 
 
-With git, you will need to be familiar with your head revisions, branch names, and the concepts of forking repositories and then branching them. If this is your first time with any revision control system, welcome to the new world order. For you seasoned cvs and svn experts, you will be doing more branching than you likely ever did with cvs and svn. Just know that "cvs -j" is the equivalent of an _upstream merge _in git.
+With git, you will need to be familiar with your head revisions, branch names, and the concepts of forking repositories and then branching them. If this is your first time with any revision control system, welcome to the new world order. For you seasoned cvs and svn experts, you will be doing more branching than you likely ever did with cvs and svn. Just know that "cvs -j" is the equivalent of an _upstream merge_ in git.
 
-On to the fun wisdom. You must first **FORK **your repository. This will be your primary work horse from which you will request PR (pull requests) of the master team (those who can commit to the master head revision). You don't get to push to the master head unless you are annointed with the privilege from repo admin.
+On to the fun wisdom. You must first **FORK** your repository. This will be your primary work horse from which you will request PR (pull requests) of the master team (those who can commit to the master head revision). You don't get to push to the master head unless you are annointed with the privilege from repo admin.
 
-From the web site, I suggest you use the "Fork" link while you are at the **mono/MonoGame **home page. It will be quick. 
+From the web site, I suggest you use the "Fork" link while you are at the **mono/MonoGame** home page. It will be quick. 
 
 Next you will see your page change to "**myAccount/MonoGame**". This is your new fork identifier. It's an ACTUAL repository that is a _copy _of the upstream (**mono/MonoGame**) repository. NOTE that this fork is a zero-day operation, meaning that _any changes to upstream are NOT automatically applied to your fork_. You are now blazing your own trail and nobody can affect your work.
 
