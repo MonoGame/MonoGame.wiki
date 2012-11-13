@@ -12,7 +12,7 @@ Now that you have a **PRISTINE fork of mono/MonoGame**, you need to branch it. F
 
 As you work you may find bugs in the source for MonoGame. When you do, log an issue for it. Then you create a branch from your PRISTINE fork with a name like PR865 referering to the Issue 865 that you just logged. Then from that branch, you make your single, isolated, changes for Issue 865, commit (git commit), and PUSH to the remote (git push).
 
-**NOTE** : You should use the _git shell _for these operations because it is safer, l33t, and will expose more tools for you to more effectively manage the branching and merging ( **git mergetool** ) of your PRs. The GIT client UI is pretty, but if it finds an error, it will just complain and say "no."
+**NOTE** : You should use the _git shell_ for these operations because it is safer, l33t, and will expose more tools for you to more effectively manage the branching and merging ( **git mergetool** ) of your PRs. The GIT client UI is pretty, but if it finds an error, it will just complain and say "no."
 
 Now that you have PUSH'd your PR865, you need to get back on the github web site and issue a PR for your issue. There is a link "Pull Request" at the top of the screen. Click there, select your branch and select the target of your PR. This PR thing is a way for you to ask the admins to (1) review your changes, and (2) integrate them back into master. 
 
