@@ -44,6 +44,8 @@ All done, so you can go back to work on your scratch branch and continue on with
 
 You should use the _git shell_ or _TortoiseGIT_ for these operations because it is safer, l33t, and will expose more tools for you to more effectively manage the branching and merging ( **git mergetool** ) of your PRs. The GIT client UI from github is pretty, but if it finds an error, it will just complain and say "no."
 
+See: [[http://code.google.com/p/tortoisegit/]]
+
 In all likelihood your first commit was probably a full file change set (every line changed). There is a global setting for the _line ending fix up_ . You can use the GIT client UI for managing your repo settings, as that tool is pretty nice for it. Fortunately, since you did your change on an isolated branch, you don't have to worry about this line ending fiasco mucking up the rest of your future work, and your reputation as an experienced developer.
 
 Next : [[GIT'n Some Updates]]
