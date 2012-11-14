@@ -40,6 +40,7 @@ The following link will take to you a page which outlines some of the things you
 * [CartBlanche](https://github.com/CartBlanche) - Current project coordinator
 * [dellis1972](https://github.com/dellis1972)
 * [andreesteve](https://github.com/andreesteve) - Linux port
+* [tomspilman] (https://github.com/tomspilman)
 
 _Note. If you have contributed and are not listed above, please let us know_
 
