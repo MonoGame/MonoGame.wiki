@@ -19,3 +19,5 @@ Now that you have PUSH'd your PR865, you need to get back on the github web site
 Next, you patiently wait for someone to fix your line endings because you probably just committed a full file change set (every line changes). There is a global setting for the _line ending fix up_ . You can use the GIT client UI for managing your repo settings, as that tool is pretty nice for it. Fortunately, since you did your change on an isolated branch, you don't have to worry about this line ending fiasco mucking up the rest of your future work, and your reputation as an experienced developer.
 
 Now you can go back to work on your scratch branch and continue on with your awesome game. Eventually someone will pull your PR, integrate, and grant you 1 minute of fame as a contributor to MonoGame. (high-five)
+
+Next : [[GIT'n Some Updates]]
