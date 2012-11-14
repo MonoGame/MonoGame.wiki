@@ -31,6 +31,15 @@ To use a custom effect with MonoGame you must do one of the following (not both)
 * Process your effect file with the 2MGFX tool then load it like the stock effects.
 * Run the effect file thru the [MonoGame Effect content processor](https://github.com/mono/MonoGame/wiki/MonoGame-Content-Processing) for use with the ContentManager.
 
+### Shader Writing Tips
+These are some tips for converting shaders for use with MonoGame.
+
+* Use the [DX11 feature levels](http://msdn.microsoft.com/en-us/library/windows/desktop/ff476876.aspx) `vs_4_0_level_9_1` or `ps_4_0_level_9_1` when targeting Windows 8 Metro applications and wanting to support all devices.  Higher shader models work, but might not run on all Windows 8 systems.
+* When targeting Windows Phone 8 you can use `vs_4_0_level_9_3` or `ps_4_0_level_9_3`.
+* We currently do not support sampler filter and address modes defined in the FX file.  Set those from your game code instead.
+* We currently do not support setting render states from the FX file.  Set those from your game code instead.
+* 
+
 # 2MGFX
 The 2MGFX tool is used to build a MonoGame Effect from an input Microsoft FX or MGFX file.  Note it does not generate an XNB file for use with the ContentManager (see the MonoGame Effect content processor).  The command line options are:
 ```
