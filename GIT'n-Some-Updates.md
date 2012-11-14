@@ -32,3 +32,8 @@ Words to remember:
 
 Google is a wealth of information for git. There are countless tutorials on how to use git from the shell, and mostly none that show you how to use it from a UI. Use the shell, know the commands, and keep many copies of your source around. In the svn/cvs world, you usually had one copy of code. Those days are gone. You will need at least 3 copies of your repository: 1 - pristine master, 2 - dirty dev branch, 3+ - PR branch for sharing.
 
+By the way. If you did choose to update your master fork with the upstream fork from **mono/MonoGame**, then you would need to use:
+
+`git fetch`
+
+More can be learned at [[http://www.kernel.org/pub/software/scm/git/docs/git-fetch.html]]
