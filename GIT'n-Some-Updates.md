@@ -1,4 +1,4 @@
-Suppose you already reviewed the [[GIT'n Started With Git]] tutorial and have your fork, dev branch, and your many PR branches all happily working together. Now you want to get the latest changes from the upstream **fork** (mono/MonoGame). How do you do that?
+Suppose you already reviewed the [[GIT'ing Started with git]] tutorial and have your fork, dev branch, and your many PR branches all happily working together. Now you want to get the latest changes from the upstream **fork** (mono/MonoGame). How do you do that?
 
 If you followed our advice thus far, then all you need to do is pull a ZIP down of the branch you want from **mono/MonoGame** and extract that zip onto your pristine fork (yourName/MonoGame). Then you commit those changes and push to your remote repo. That puts your fork'd repo in sync with its upstream fork.
 
