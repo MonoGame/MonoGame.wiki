@@ -38,7 +38,7 @@ These are some tips for writing or converting effects for use with MonoGame.
 * When targeting Windows Phone 8 you can use `vs_4_0_level_9_3` or `ps_4_0_level_9_3`.
 * We currently do not support sampler filter and address modes defined in the FX file.  Set those from your game code instead.
 * We currently do not support setting render states from the FX file.  Set those from your game code instead.
-* 
+* When targeting GL platforms we automatically translate FX files to GLSL using a library called [MojoShader](http://icculus.org/mojoshader/).  It will only work with `vs_3_0` or `ps_3_0` or lower shaders.
 
 # 2MGFX
 The 2MGFX tool is used to build a MonoGame Effect from an input Microsoft FX or MGFX file.  Note it does not generate an XNB file for use with the ContentManager (see the MonoGame Effect content processor).  The command line options are:
