@@ -52,24 +52,26 @@ Once you build your content you need to include it in the game project as "Conte
     </Content>
 
 ### Non-Windows Platforms
-On these platforms the recommended solution is to use a dummy VS2010 XNA project which executes the content build process.  You can either make one dummy project per-platform and put the `<MonoGamePlatform>` property to either the main `<PropertyGroup>` or use a single dummy project with a different `<MonoGamePlatform>` property in each configuration `<PropertyGroup>`.
+On non-Windows native platforms, e.g. iOS, Android, the recommended solution is to create an empty XNA 4 project using Visual Studio 2010. The empty game project in that solution will be used to run the content build process that targets the specific MonoGamePlatform you are targeting.  After getting the build for one of the targets working, you may find that multiple MonoGamePlatform target builds in the same solution is more convenient, but not required. 
+
+Note that this is the part of this guide where you **must** hand edit the project file of your empty game project. The project file must contain the <MonoGamePlatform> tag in the root project group (<ProjectGroup>, usually at the top of the project file). You can either make one dummy project per-platform and put the `<MonoGamePlatform>` property to either the main `<PropertyGroup>` or use a single dummy project with a different `<MonoGamePlatform>` property in each configuration `<PropertyGroup>`.
 
 Here is an image of the dummy project:
 
 ![dummy project](http://www.jmawebtechnologies.com/getmedia/4d60b2d4-6596-4f94-aedd-c5d0e2274ed7/monoGameProcessors_1.aspx)
 
-These platforms include:
+The supported platforms include:
 
-  - `<MonoGamePlatform>iOS</MonoGamePlatform>`
-  - `<MonoGamePlatform>Android</MonoGamePlatform>`
-  - `<MonoGamePlatform>Linux</MonoGamePlatform>`
-  - `<MonoGamePlatform>OSX</MonoGamePlatform>`
-  - `<MonoGamePlatform>PSS</MonoGamePlatform>`
+  - `<MonoGamePlatform>iOS</MonoGamePlatform>`  (Apple iPhone/iPod/iPad)
+  - `<MonoGamePlatform>Android</MonoGamePlatform>`  (Google Android devices)
+  - `<MonoGamePlatform>Linux</MonoGamePlatform>` (Linux desktop)
+  - `<MonoGamePlatform>OSX</MonoGamePlatform>`  (MacOS desktop)
+  - `<MonoGamePlatform>PSS</MonoGamePlatform>`  (Play Station Mobile, e.g. Vita)
 
 Don't forget to add the MonoGame .target file `<Import>`, as described in the *Windows and VS2010* section
 
 ## Building MonoGame.ContentPipeline.Processors
-If working from source code you must build the MonoGame content processors.
+Unless you have installed the MonoGame platform (version 3 of this writing), you must build the MonoGame content processors using your Windows desktop machine with Visual Studio installed.
 
 Open the _MonoGame.ContentPipeline/ContentProcessors/MonoGameContentProcessors.sln_ with VisualStudio 2010 and build the Release version of the content processors.  This solution contains both C++ and C# projects requiring it to be built with a Professional version of VisualStudio or be built once with C# Express and once with C++ Express.
 
