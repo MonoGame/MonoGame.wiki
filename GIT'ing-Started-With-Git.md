@@ -2,6 +2,14 @@ Welcome to the new world of GIT. This revision control technology is a two-stage
 
 With git, you will need to be familiar with your head revisions, branch names, and the concepts of forking repositories and then branching them. If this is your first time with any revision control system, welcome to the new world order. For you seasoned cvs and svn experts, you will be doing more branching than you likely ever did with cvs and svn. Just know that "cvs -j" is the equivalent of an _upstream merge_ in git.
 
+### Tools and Nuances
+
+You should use the _git shell_ or _TortoiseGIT_ for these operations because it is safer, l33t, and will expose more tools for you to more effectively manage the branching and merging ( **git mergetool** ) of your PRs. The GIT client UI from github is pretty, but if it finds an error, it will just complain and say "no."
+
+See: [[http://code.google.com/p/tortoisegit/]]
+
+In all likelihood your first commit was probably a full file change set (every line changed). There is a global setting for the _line ending fix up_ . You can use the GIT client UI for managing your repo settings, as that tool is pretty nice for it. Fortunately, since you did your change on an isolated branch, you don't have to worry about this line ending fiasco mucking up the rest of your future work, and your reputation as an experienced developer.
+
 ### Forking Your Repository
 
 You must first **FORK** your repository. This will be your primary work horse from which you will request PR (pull requests) of the master team (those who can commit to the master head revision). You don't get to push to the master head unless you are annointed with the privilege from repo admin.
@@ -39,13 +47,5 @@ See: [[http://www.kernel.org/pub/software/scm/git/docs/git-push.html]]
 After you have PUSH'd your PR865, you need to get back on the github web site and issue a PR for your issue. There is a link "Pull Request" at the top of the screen. Click there, select your branch and select the target of your PR. This PR thing is a way for you to ask the admins to (1) review your changes, and (2) integrate them back into master. 
 
 All done, so you can go back to work on your scratch branch and continue on with your awesome game. Eventually someone will pull your PR, integrate, and grant you 1 minute of fame as a contributor to MonoGame. (high-five)
-
-### Tools and Nuances
-
-You should use the _git shell_ or _TortoiseGIT_ for these operations because it is safer, l33t, and will expose more tools for you to more effectively manage the branching and merging ( **git mergetool** ) of your PRs. The GIT client UI from github is pretty, but if it finds an error, it will just complain and say "no."
-
-See: [[http://code.google.com/p/tortoisegit/]]
-
-In all likelihood your first commit was probably a full file change set (every line changed). There is a global setting for the _line ending fix up_ . You can use the GIT client UI for managing your repo settings, as that tool is pretty nice for it. Fortunately, since you did your change on an isolated branch, you don't have to worry about this line ending fiasco mucking up the rest of your future work, and your reputation as an experienced developer.
 
 Next : [[GIT'n Some Updates]]
