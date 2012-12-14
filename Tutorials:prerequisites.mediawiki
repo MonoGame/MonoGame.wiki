@@ -31,6 +31,7 @@ The next step is to "Clone" MonoGame.  If you've used Subversion before (or Tort
 # Right-click on the folder
 # Select "Git Clone..."
 # Enter the URL from the front page, which should be https://github.com/mono/MonoGame.git
+# Click the check mark next to recursive.
 # Leave every thing else as-is in the "Git clone" dialog that appears
 
 The MonoGame source will begin to download to your computer.
