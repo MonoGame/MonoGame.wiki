@@ -114,3 +114,5 @@ All of the commands that you will likely ever need in your journey to stardom, f
 [[http://stackoverflow.com/questions/1338728/how-to-delete-a-git-commit]]
 
 [[http://cisight.com/tag/github-remove-upstream/]]
+
+[[https://help.github.com/articles/fork-a-repo]]
