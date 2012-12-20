@@ -18,6 +18,14 @@ From the web site, I suggest you use the "Fork" link while you are at the **mono
 
 Next you will see your page change to " **myAccount/MonoGame** ". This is your new fork identifier. It's an ACTUAL repository that is a _copy_ of the upstream ( **mono/MonoGame** ) repository. NOTE that this fork is a zero-day operation, meaning that _any changes to upstream are NOT automatically applied to your fork_. You are now blazing your own trail and nobody can affect your work.
 
+### Adding The Main Remote
+
+If you intend to keep your fork up to date with the fast pace of the main repository, then you need to add a remote. This is done with a single command:
+
+`git remote add upstream https://github.com/mono/MonoGame.git`
+
+The repository URL is case sensitive, so if you mistype it, you will need to edit the ".git/Config" file and correct your syntax error. It will be obvious where your remote is referenced. You can't use Notepad to edit this file, so get a different plain text file editor that understands mixed line endings.
+
 ### Branching Your Repository
 
 Now that you have a **PRISTINE fork of mono/MonoGame**, you need to branch it. First you make a working branch, which will be a scratch space you use to do dev work, experimental work, etc. This is where you bind your game for production release. You will NEVER, EVER, EVER, do a PR from this branch.
@@ -27,6 +35,8 @@ Now that you have a **PRISTINE fork of mono/MonoGame**, you need to branch it. F
 See: [[http://www.kernel.org/pub/software/scm/git/docs/git-checkout.html]]
 
 The checkout command takes **-b** as the branching command. The name you give your branch should be useful to yourself so you know that it is your scratch space for production use.
+
+You can also work on your own main branch, but remember to set the New Branch option when you commit. This is where the Git GUI is nice. Using TortoiseGit you can set the new branch name during your commit and then push your changes back to the origin (your fork at github) with the same branch name.
 
 ### Pull Requests and Issue Fixing
 
@@ -48,4 +58,59 @@ After you have PUSH'd your PR865, you need to get back on the github web site an
 
 All done, so you can go back to work on your scratch branch and continue on with your awesome game. Eventually someone will pull your PR, integrate, and grant you 1 minute of fame as a contributor to MonoGame. (high-five)
 
-Next : [[GIT'n Some Updates]]
+### Updating Your Fork
+
+When you are ready to update your fork with the lastest revision, make sure that you have the remote added, as mentioned above:
+
+`git remote add upstream https://github.com/mono/MonoGame.git`
+
+Next you follow these steps:
+
+`git fetch upstream`
+`git merge upstream/develop3d`
+
+Fix any merge conflicts that are reported. Be mindful of this step because you don't want to commit conflicts into your local HEAD.
+
+`git push origin develop3d`
+
+The final push will set your origin's develop3d branch in sync with the main repository's develop3d branch. Once you are here, make sure that you update your working copies by dumping them in the trash and doing a fresh checkout of your **origin/develop3d** branch.
+
+### In Case Of Emergency
+
+Let's say you didn't follow the directions and you have some dangling commits on your repository that are getting in the way. If you want to remove commits, you must use the reset command:
+
+`git reset --hard HEAD~1`
+
+This will move your head **back** one commit (hence the ~1). If you want to go back 2 commits, then ~2 is the option to use. The pattern continues beyond 2 to as many commits as you want. This only affects your local copy. If you pushed your bad commits up to github (they will show up on github.com), then you need to do the following as well:
+
+`git push origin HEAD --force`
+
+This will flush out the commits on github for your repository and get you back on track to making clean commits and PRs.
+
+### Summary
+
+All of the commands that you will likely ever need in your journey to stardom, fame, and game development bliss, are the following:
+
+ `git remote add upstream https://github.com/mono/MonoGame.git`
+
+ `git fetch upstream`
+
+ `git merge upstream/develop3d`
+
+ `git push origin develop3d`
+
+ `git add [files changed]`
+
+ `git commit -m "some keen and clever message"`
+
+ `git push origin develop3d`
+
+ `git reset --hard HEAD~1`
+
+ `git push origin HEAD --force`
+
+### References
+
+[[http://stackoverflow.com/questions/1338728/how-to-delete-a-git-commit]]
+
+[[http://cisight.com/tag/github-remove-upstream/]]
