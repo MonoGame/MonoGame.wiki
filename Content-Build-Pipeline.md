@@ -8,7 +8,7 @@ All code adheres to the MonoGame [[Coding Guidelines]].
 
 ## Current Progress
 
-The bulk of the public API has been at least stubbed out from the public [XNA 4.0 documentation](http://msdn.microsoft.com/en-us/library/bb200104(v=xnagamestudio.40)).  Some parts of it have been implemented, but there is still a lot to be done to flesh out the full implementation.
+The bulk of the public API has been at least stubbed out from the public [XNA 4.0 documentation](http://msdn.microsoft.com/en-us/library/bb200104(v=xnagamestudio.40\)).  Some parts of it have been implemented, but there is still a lot to be done to flesh out the full implementation.
 
 It is currently for Visual Studio on Windows only.  Mac OS X and Linux project files will need to created.
 
