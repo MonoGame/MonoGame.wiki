@@ -2,7 +2,7 @@ A port of XNA 4.0's Content Build Pipeline is currently in development. This wil
 
 ## Guidelines
 
-Every class, enum, method, property and field has [XML Documentation](http://msdn.microsoft.com/en-us/library/b2s063f7.aspx).  This documentation has currently been populated from the public XNA 4.0 documentation.  All private members should also have XML Documentation to aid MonoGame developers and to keep everything documented.
+Every class, enum, method and property has [XML Documentation](http://msdn.microsoft.com/en-us/library/b2s063f7.aspx).  This documentation has currently been populated from the public XNA 4.0 documentation.  All private members should also have XML Documentation to aid MonoGame developers and to keep everything documented.
 
 All code adheres to the MonoGame [[Coding Guidelines]].
 
