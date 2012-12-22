@@ -18,3 +18,7 @@ Sly
 * Audio importers
 * SongProcessor
 * XNB writing
+
+Tom
+* Build infrastructure.
+* Command-line tool.
