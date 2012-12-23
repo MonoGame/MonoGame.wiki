@@ -22,3 +22,34 @@ Sly
 Tom
 * Build infrastructure.
 * Command-line tool.
+
+## Extensions of the XNB File Format
+
+### Target Platform
+
+The fourth byte denotes the target platform for the XNB file.  Currently this has three options:
+* 'w' for Windows
+* 'm' for Windows Phone 7
+* 'x' for Xbox 360
+
+The plan is to add additional options for the platforms supported by MonoGame.
+
+* 'i' for iOS
+* 'a' for Android
+* 'W' for Windows Store Apps
+* 'M' for Windows Phone 8
+* 'o' for Windows OpenGL
+* 'd' for Windows DirectX 11
+* 'X' for Mac OS X
+* 'l' for Linux
+* 'p' for PlayStation Mobile
+* 'n' for Google Chrome Native Client
+* 'r' for Raspberry Pi
+
+### Content Compression
+
+Version 1 of the content build pipeline will generate uncompressed XNB files only.  Compression options may come afterwards.  XNA's compressed XNB files used LZX compression, denoted by the high bit (0x80) in the sixth byte being set.  The only other used bit in that flags byte is the low bit (0x01) to denote Hi-Def content.  There are six spare bits in the flags byte, so we could use another bit, e.g. 0x40, to denote an alternative compression scheme.  The bit would be unset by default, maintaining compatibility with the existing compression format.  If the bit is set, it could denote a platform-specific compression format (a compression format that works best for that platform).
+
+### Further Changes
+
+Any further changes may require an increment of the XNB format number (fifth byte).  This would allow us to modify any field after that byte, but is something that would have to be discussed and agreed upon before implementing.
