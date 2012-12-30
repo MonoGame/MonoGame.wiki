@@ -67,9 +67,16 @@ When you are ready to update your fork with the lastest revision, make sure that
 Next you follow these steps:
 
 `git fetch upstream`
+
 `git merge upstream/develop3d`
 
-Fix any merge conflicts that are reported. Be mindful of this step because you don't want to commit conflicts into your local HEAD.
+Fix any merge conflicts that are reported. Be mindful of this step because you don't want to commit conflicts into your local HEAD. Note that if you make changes to fix merge conflicts, then you will need to commit your changes to the local repository before you can push:
+
+`git commit -a`
+
+I suggest using "-a" so that all of the changes are pushed. You should again be mindful of this step just in case you want to use different merge notes for your conflict resolutions.
+
+Next you need to push your local changes back to the github repository, called the 'origin'. You do this using the "git push" command, as in the following:
 
 `git push origin develop3d`
 
