@@ -66,7 +66,7 @@ The supported platforms include:
   - `<MonoGamePlatform>Android</MonoGamePlatform>`  (Google Android devices)
   - `<MonoGamePlatform>Linux</MonoGamePlatform>` (Linux desktop)
   - `<MonoGamePlatform>OSX</MonoGamePlatform>`  (MacOS desktop)
-  - `<MonoGamePlatform>PSS</MonoGamePlatform>`  (Play Station Mobile, e.g. Vita)
+  - `<MonoGamePlatform>PSM</MonoGamePlatform>`  (Play Station Mobile, e.g. Vita)
 
 Don't forget to add the MonoGame .target file `<Import>`, as described in the *Windows and VS2010* section
 
