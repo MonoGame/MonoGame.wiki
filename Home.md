@@ -9,10 +9,12 @@ Our goal is to allow XNA developers on Windows, Xbox 360 & Windows Phone 7 to po
 * Windows (OpenGL, a DirectX 11 version is currently in development)
 * Mac OS X
 * Linux
-* Windows Store Apps (for Windows 8 and Windows RT)
-* Windows Phone 8
+* [Windows Store Apps](htpp://dev.windows.com) (for Windows 8 and Windows RT)
+* [Windows Phone 8](http://dev.windowsphone.com)
 * PlayStation Mobile (currently 2D only)
+* [OUYA](http://ouya.tv)
 
+For further information visit the [MonoGame](http://monogame.net) website.
 
 ### Tutorials
 This section provides step-by-step instruction on how to get MonoGame running on various platforms.  If you're new, start here:
@@ -28,9 +30,9 @@ The following link will take to you a page which outlines some of the things you
 ### Current RoadMap
 
 * The MonoGame 2.x series is now in maintenance mode.
-* MonoGame 3.0 is due to be released by the end of 2012 and marks the start of full support for the entire XNA API.
+* MonoGame 3.0 marks the start of full support for the entire XNA API.
 * The Content Build Pipeline is currently under development. This will allow compiling of assets to optimized formats for the MonoGame supported platforms in Visual Studio or MonoDevelop without requiring XNA Game Studio 4.0 installed.
-* Add more platforms. SuperGiant Games have a version working in Google Chrome Native Client which we will merge back into our tree.  Raspberry Pi has been shown to be working, but still needs some work.  A targeted version for OUYA will be looked at when we get some hardware and the OUYA SDK.
+* Add more platforms. SuperGiant Games have a version working in Google Chrome Native Client which we will merge back into our tree.  Raspberry Pi has been shown to be working, but still needs some work.
 
 
 ### Main contributors
