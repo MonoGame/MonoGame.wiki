@@ -28,8 +28,14 @@ If your game requires an extra little bit of performance you can easily hand edi
 
 # Custom Effects
 To use a custom effect with MonoGame you must do one of the following (not both):
-* Process your effect file with the 2MGFX tool then load it like the stock effects.
+* Process your effect file with the 2MGFX tool and then pass it as a byte array to the `Effect` constructor.  This is how the stock effects work.
 * Run the effect file thru the [MonoGame Effect content processor](https://github.com/mono/MonoGame/wiki/MonoGame-Content-Processing) for use with the ContentManager.
+
+# 2MGFX
+The 2MGFX tool is used to build a MonoGame Effect from an input Microsoft FX or MGFX file.  Note it does not generate an XNB file for use with the ContentManager (see the MonoGame Effect content processor).  The command line options are:
+```
+2MGFX <srcfile> <dstfile> [/DEBUG] [/DX11]
+```
 
 ### Effect Writing Tips
 These are some tips for writing or converting effects for use with MonoGame.
@@ -39,17 +45,10 @@ These are some tips for writing or converting effects for use with MonoGame.
 * When targeting GL platforms we automatically translate FX files to GLSL using a library called [MojoShader](http://icculus.org/mojoshader/).  It will only work with `vs_3_0` or `ps_3_0` or lower shaders.
 * If you think you've found a bug porting a shader [please let us know](https://github.com/mono/MonoGame/issues).
 
-# 2MGFX
-The 2MGFX tool is used to build a MonoGame Effect from an input Microsoft FX or MGFX file.  Note it does not generate an XNB file for use with the ContentManager (see the MonoGame Effect content processor).  The command line options are:
-```
-2MGFX <srcfile> <dstfile> [/DEBUG] [/DX11]
-```
-
 # Roadmap
 There is still work to be done for better support of custom effects and shaders in MonoGame:
 
-* Implement textual MGFX format for direct editing of effects.
-* Make automated tests for custom effects.
+* Support GLSL in FX files.
+* Create an automated tests for custom effects.
 * Support PlayStation Suite shaders in MGFX tools and formats.
-* String table all strings stored in MGFX files to save more space.
 * Support pre-compiled GLSL assembly instead of GLSL code.
