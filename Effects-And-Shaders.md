@@ -5,7 +5,7 @@ A core element of Microsoft XNA is the effect system which is used for all rende
 For MonoGame we have the burden of supporting stock and custom effects for desktop GLSL, mobile GLSL, DirectX HLSL, and custom formats like that of the PlayStation Suite.  There currently is no effect system or shader language that supports all the platforms we require forcing us to build a new custom effect system.
 
 # MGFX
-MGFX is MonoGame's own "FX" runtime and file format which has the following core goals:
+MGFX is MonoGame's own "FX" runtime and tools which with the following core goals:
 
 * Support a similar technique, passes, shaders structure as Microsoft FX files.
 * Have a textual format for ease of editing.
