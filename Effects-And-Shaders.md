@@ -28,8 +28,8 @@ If your game requires an extra little bit of performance you can easily hand edi
 
 # Custom Effects
 To use a custom effect with MonoGame you must do one of the following (not both):
-* Process your effect file with the 2MGFX tool and then pass it as a byte array to the `Effect` constructor.  This is how the stock effects work.
-* Run the effect file thru the [MonoGame Effect content processor](https://github.com/mono/MonoGame/wiki/MonoGame-Content-Processing) for use with the ContentManager.
+* Process your effect file with the 2MGFX tool, add the file as a embedded resource, and pass a byte array to the `Effect` constructor.  This is [how stock effects work](https://github.com/mono/MonoGame/blob/develop3d/MonoGame.Framework/Graphics/Effect/BasicEffect.cs#L71).
+* Run the effect file thru the [MonoGame Effect content processor](https://github.com/mono/MonoGame/wiki/MonoGame-Content-Processing) for loading via the `ContentManager`.
 
 # 2MGFX
 The 2MGFX tool is used to build a MonoGame Effect from an input Microsoft FX or MGFX file.  Note it does not generate an XNB file for use with the ContentManager (see the MonoGame Effect content processor).  The command line options are:
