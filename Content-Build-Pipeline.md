@@ -25,8 +25,8 @@ Tom
 * [Command file for MGCB](https://github.com/mono/MonoGame/issues/1211).
 
 Ray
-* Texture importers/processors.
-* Font importers/processors.
+* [Texture importers/processors](https://github.com/mono/MonoGame/issues/1214).
+* [Font importers/processors](https://github.com/mono/MonoGame/issues/1210).
 
 Dean
 * [MonoDevelop Content Addin](https://github.com/mono/MonoGame/issues/1212)
