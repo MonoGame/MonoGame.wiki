@@ -17,11 +17,19 @@ It is currently for Visual Studio on Windows only.  Mac OS X and Linux project f
 Sly
 * Audio importers
 * SongProcessor
-* XNB writing
+* ~~XNB writing~~
 
 Tom
-* Build infrastructure.
-* Command-line tool.
+* ~~Build infrastructure~~
+* ~~Command-line tool~~
+* Command file for MGCB.
+
+Ray
+* Texture importers/processors.
+
+Dean
+* MonoDevelop Content Addin
+
 
 ## Extensions of the XNB File Format
 
