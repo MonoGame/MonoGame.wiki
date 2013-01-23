@@ -34,6 +34,8 @@ Dean
 
 ## Extensions of the XNB File Format
 
+The [XNB file format](http://xbox.create.msdn.com/en-US/sample/xnb_format) has been documented by Microsoft.  We will implement those documented object formats in version 1 of the content pipeline.
+
 ### Target Platform
 
 The fourth byte denotes the target platform for the XNB file.  Currently this has three options:
