@@ -22,13 +22,14 @@ Sly
 Tom
 * ~~Build infrastructure~~
 * ~~Command-line tool~~
-* Command file for MGCB.
+* [Command file for MGCB](https://github.com/mono/MonoGame/issues/1211).
 
 Ray
 * Texture importers/processors.
+* Font importers/processors.
 
 Dean
-* MonoDevelop Content Addin
+* [MonoDevelop Content Addin](https://github.com/mono/MonoGame/issues/1212)
 
 
 ## Extensions of the XNB File Format
