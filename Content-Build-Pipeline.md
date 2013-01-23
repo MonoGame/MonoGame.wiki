@@ -15,8 +15,7 @@ It is currently for Visual Studio on Windows only.  Mac OS X and Linux project f
 ## Who Is Doing What
 
 Sly
-* Audio importers
-* SongProcessor
+* [Audio importers/processors](https://github.com/mono/MonoGame/issues/1216)
 * ~~XNB writing~~
 
 Tom
@@ -31,6 +30,8 @@ Ray
 Dean
 * [MonoDevelop Content Addin](https://github.com/mono/MonoGame/issues/1212)
 
+Dan
+* Built-in content type writers?
 
 ## Extensions of the XNB File Format
 
