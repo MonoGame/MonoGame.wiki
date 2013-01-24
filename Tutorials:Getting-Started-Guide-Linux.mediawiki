@@ -14,7 +14,7 @@ These steps are demonstrated on a Linux Mint 13 machine. While they will be very
 == Required Packages ==
 The following packages are needed for setting up a MonoGame application with the current version of MonoGame
 * monodevelop
-* monogame
+* monogame on Arch Linux AUR (monodevelop-monogame on Mint 13)
 In addition, for compiling the latest sources, we will also be using
 * monodevelop-versioncontrol
 
