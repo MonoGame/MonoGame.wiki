@@ -37,13 +37,13 @@ Dan
 The best way to build and test improvements to the content pipeline at this moment is to use the MonoGame Content Builder command line tool located in `Tools\MGCB`.  From the `MGCB.sln` you can build the pipeline and execute it.
 
 MGCB has the following command line usage:
-
 ```
-MGCB - The MonoGame content builder command-line tool.
-
-Usage: MGCB <ContentProjectFile> <OutputName>
+MGCB <ContentProjectFile> <OutputName>
 ```
+
 The best way to test is to create a simple .contentproj with just the type of content you want to test and pass that to the MGCB along with a `OutputName` which is used to create a folder under the .contentproj 'bin' directory to where the XNBs will be written.
+
+If you need to reference an importers/processors/writers outside of the MonoGame.Framework.Content.Pipeline assembly you should add them to the .contentproj as references.  Be sure your user pipeline assembly is linking against MonoGame.Framework.Content.Pipeline and not MS XNA...  you cannot mix and match XNA implementations like that.
 
 ## Extensions of the XNB File Format
 
