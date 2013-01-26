@@ -125,7 +125,7 @@ This replaces the _Song - XNA Framework_ content processor for converting music 
 On all platforms the processor will first decompress the incoming music file to raw PCM data then recompress to the correct format for that particular platform.  It is recommended to only provide it the raw uncompressed music file to avoid extra compression artifacts.
 
 #### iOS
-For iOS the MonoGame Song processor compress the music data to MP3 at either the 96K sample rate (Low Quality), 128K sample rate (Medium Quality), or 192K sample rate (Best Quality).
+For iOS the MonoGame Song processor compress the music data to MP3 at either the 96K sample rate (Low Quality), 128K sample rate (Medium Quality), or 192K sample rate (Best Quality). Note that while the content builder outputs a small XNB file for the song, the asset you include in your game project is the MP3 file. The extraneous XNB file for the song is not needed.
 
 #### Linux
 For Linux the MonoGame Song processor will output an uncompressed WAV file at 96K/128K/192K based on the selected compression quality.
