@@ -11,13 +11,13 @@ The options are processed "left to right".  When an option is repeated the last 
 ```
 /outputDir:<directory_path>
 ```
-**This is a required parameter.**  It specifies the directory where all content is written.
+**This is a required parameter when building content.**  It specifies the directory where all content is written.
 
 ### Intermediate Directory
 ```
 /intermediateDir:<directory_path>
 ```
-**This is a required parameter.**  It specifies the directory where all intermediate files are written.
+**This is a required parameter when building content.**  It specifies the directory where all intermediate files are written.
 
 ### Rebuild Content
 ```
@@ -35,13 +35,13 @@ An optional parameter which adds an assembly reference which contains importers,
 ```
 /importer:<class_name>
 ```
-An optional parameter which defines the class name of the content importer for reading source content.  If the switch is used without a class name the default content importer for the source type is used.
+An optional parameter which defines the class name of the content importer for reading source content.  If the option is omitted or used without a class name the default content importer for the source type is used.
 
 ### Content Processor Name
 ```
 /processor:<class_name>
 ```
-An optional parameter which defines the class name of the content processor for processing imported content.  If the switch is used without a class name the default content processor for the imported content is used.
+An optional parameter which defines the class name of the content processor for processing imported content.  If the option is omitted used without a class name the default content processor for the imported content is used.
 
 ### Content Processor Parameter
 ```
