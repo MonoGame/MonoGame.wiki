@@ -1,5 +1,3 @@
-**NOTE: This is preliminary documentation of a feature in progress for MonoGame3... it does not apply to 2.5!**
-
 ## Introduction
 MonoGame like Microsoft XNA depends game content being processed at build time to an optimal format for runtime use.
 
