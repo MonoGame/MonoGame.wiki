@@ -13,28 +13,52 @@ The options are processed "left to right".  When an option is repeated the last 
 ```
 **This is a required parameter.**  It specifies the directory where all content is written.
 
-### Intermediate Directory  /intermediateDir:\<directory_path\>
+### Intermediate Directory
+```
+/intermediateDir:<directory_path>
+```
 **This is a required parameter.**  It specifies the directory where all intermediate files are written.
 
-### /rebuild (Rebuild Content)
+### Rebuild Content
+```
+/rebuild 
+```
 An optional parameter which forces a full rebuild of all content.
 
-### /reference:\<assembly_path\> (Assembly Reference)
+### Assembly Reference
+```
+/reference:<assembly_path> 
+```
 An optional parameter which adds an assembly reference which contains importers, processors, or writers needed during content building.
 
-### /importer:\<class_name\> (Content Importer Name)
+### Content Importer Name
+```
+/importer:<class_name>
+```
 An optional parameter which defines the class name of the content importer for reading source content.  If the switch is used without a class name the default content importer for the source type is used.
 
-### /processor:\<class_name\> (Content Processor Name)
+### Content Processor Name
+```
+/processor:<class_name>
+```
 An optional parameter which defines the class name of the content processor for processing imported content.  If the switch is used without a class name the default content processor for the imported content is used.
 
-### /processorParam:\<name\>=\<value\> (Content Processor Parameter)
+### Content Processor Parameter
+```
+/processorParam:<name>=<value>
+```
 An optional parameter which defines a parameter name and value to set on a content processor.
 
-### /build:\<content_filepath\> (Build Content File)
+### Build Content File
+```
+/build:<content_filepath>
+```
 Instructs the content builder to build the specified content file using the previously set switches and options.
 
-### /@:\<response_filepath\> (Response File)
+### Response File
+```
+/@:<response_filepath>
+```
 This defines a text response file (sometimes called a command file) that contains the same options and switches you would normally find on the command line.
 
 Each switch is specified on a new line.  Comment lines are prefixed with #.  You can specify multiple response files or mix normal command line switches with response files.
