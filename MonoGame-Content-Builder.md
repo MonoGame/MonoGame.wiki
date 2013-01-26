@@ -1,8 +1,8 @@
 **NOTE: This is preliminary documentation of a feature in progress.**
 
-The MonoGame Content Builder (MGCB.exe) is a command line tool for building content on Windows, Mac, and Linux desktop systems.
+The MonoGame Content Builder (MGCB.exe) is a command line tool for building XNB content on Windows, Mac, and Linux desktop systems.
 
-Typically it is executed indirectly by VisualStudio or MonoDevelop when building content for MonoGame.  Alternatively you can use it directly from the command line for specialized build pipelines or for debugging content processing.
+Typically it is executed indirectly by VisualStudio or MonoDevelop during the build process of a MonoGame project.  Alternatively you can use it directly from the command line for specialized build pipelines or for debugging content processing.
 
 ## MGCB Options
 The options are processed "left to right".  When an option is repeated the last option is always wins.
