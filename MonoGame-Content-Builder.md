@@ -7,10 +7,10 @@ Typically it is executed indirectly by VisualStudio or MonoDevelop when building
 ## MGCB Options
 The options are processed "left to right".  When an option is repeated the last option is always wins.
 
-### /outputDir  (Output Directory)
+### /outputDir:\<directory_path\>  (Output Directory)
 **This is a required parameter.**  It specifies the directory where all content is written.
 
-### /intermediateDir  (Intermediate Directory)
+### /intermediateDir:\<directory_path\>  (Intermediate Directory)
 **This is a required parameter.**  It specifies the directory where all intermediate files are written.
 
 ### /rebuild (Rebuild Content)
@@ -24,6 +24,12 @@ An optional parameter which defines the class name of the content importer for r
 
 ### /processor:\<class_name\> (Content Processor Name)
 An optional parameter which defines the class name of the content processor for processing imported content.  If the switch is used without a class name the default content processor for the imported content is used.
+
+### /processorParam:\<name\>=\<value\> (Content Processor Parameter)
+An optional parameter which defines a parameter name and value to set on a content processor.
+
+### /build:\<content_filepath\> (Build Content File)
+Instructs the content builder to build the specified content file using the previously set switches and options.
 
 ### /@:\<response_filepath\> (Response File)
 This defines a text command or response file that contains command line switches.
