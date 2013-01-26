@@ -8,7 +8,9 @@ Typically it is executed indirectly by VisualStudio or MonoDevelop when building
 The options are processed "left to right".  When an option is repeated the last option is always wins.
 
 ### Output Directory
-```/outputDir:\<directory_path\>```
+```
+/outputDir:\<directory_path\>
+```
 **This is a required parameter.**  It specifies the directory where all content is written.
 
 ### Intermediate Directory  /intermediateDir:\<directory_path\>
