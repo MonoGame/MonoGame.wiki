@@ -16,16 +16,16 @@ The options are processed "left to right".  When an option is repeated the last 
 ### /rebuild (Rebuild Content)
 An optional parameter which forces a full rebuild of all content.
 
-### /reference:\<assembly path\> (Assembly Reference)
+### /reference:\<assembly_path\> (Assembly Reference)
 An optional parameter which adds an assembly reference which contains importers, processors, or writers needed during content building.
 
-### /importer:\<class name\> (Content Importer Name)
+### /importer:\<class_name\> (Content Importer Name)
 An optional parameter which defines the class name of the content importer for reading source content.  If the switch is used without a class name the default content importer for the source type is used.
 
-### /processor:\<class name\> (Content Processor Name)
+### /processor:\<class_name\> (Content Processor Name)
 An optional parameter which defines the class name of the content processor for processing imported content.  If the switch is used without a class name the default content processor for the imported content is used.
 
-### /@  (Response File)
+### /@:\<response_filepath\> (Response File)
 This defines a text command or response file that contains command line switches.
 
 Each switch is specified on a new line.  Comment lines are prefixed with #.  You can specify multiple response files or mix normal command line switches with response files.
