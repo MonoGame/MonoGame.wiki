@@ -34,7 +34,11 @@ Dan
 * Built-in content type writers?
 
 ## Building And Testing
-The best way to build and test improvements to the content pipeline is to use the [MonoGame Content Builder](MonoGame-Content-Builder) command line tool.  When you open the solution it includes references to the pipeline and framework which makes development of stock content features fairly easy.  For testing you might find it easiest to use a response file which you can edit in notepad.  See the [preliminary documentation](MonoGame-Content-Builder) for details.
+The best way to build and test improvements to the content pipeline is to use the [MonoGame Content Builder](MonoGame-Content-Builder) command line tool.
+
+When you open the solution it includes references to the pipeline and framework which makes development of stock content features fairly easy.  For testing you might find it easiest to use a response file which you can edit in notepad.  
+
+See the [preliminary documentation](MonoGame-Content-Builder) for further details.
 
 ## Extensions of the XNB File Format
 
