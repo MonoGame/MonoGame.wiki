@@ -7,10 +7,10 @@ Typically it is executed indirectly by VisualStudio or MonoDevelop when building
 ## MGCB Options
 The options are processed "left to right".  When an option is repeated the last option is always wins.
 
-### /outputDir:\<directory_path\>  (Output Directory)
+### Output Directory  /outputDir:\<directory_path\>
 **This is a required parameter.**  It specifies the directory where all content is written.
 
-### /intermediateDir:\<directory_path\>  (Intermediate Directory)
+### Intermediate Directory  /intermediateDir:\<directory_path\>
 **This is a required parameter.**  It specifies the directory where all intermediate files are written.
 
 ### /rebuild (Rebuild Content)
