@@ -9,7 +9,7 @@ The options are processed "left to right".  When an option is repeated the last 
 
 ### Output Directory
 ```
-/outputDir:\<directory_path\>
+/outputDir:<directory_path>
 ```
 **This is a required parameter.**  It specifies the directory where all content is written.
 
