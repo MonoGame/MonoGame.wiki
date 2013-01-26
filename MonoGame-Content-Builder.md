@@ -32,12 +32,11 @@ An optional parameter which defines a parameter name and value to set on a conte
 Instructs the content builder to build the specified content file using the previously set switches and options.
 
 ### /@:\<response_filepath\> (Response File)
-This defines a text command or response file that contains command line switches.
+This defines a text response file (sometimes called a command file) that contains the same options and switches you would normally find on the command line.
 
 Each switch is specified on a new line.  Comment lines are prefixed with #.  You can specify multiple response files or mix normal command line switches with response files.
 
 An example response file could look like this:
-
 ```
 # Directories
 /outputDir:bin/foo 
