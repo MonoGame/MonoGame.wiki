@@ -11,13 +11,13 @@ The options are processed "left to right".  When an option is repeated the last 
 ```
 /outputDir:<directory_path>
 ```
-**This is a required parameter when building content.**  It specifies the directory where all content is written.
+It specifies the directory where all content is written.  If this option is omitted the output will be put into the current working directory.
 
 ### Intermediate Directory
 ```
 /intermediateDir:<directory_path>
 ```
-**This is a required parameter when building content.**  It specifies the directory where all intermediate files are written.
+It specifies the directory where all intermediate files are written.  If this option is omitted the intermediate data will be put into the current working directory.
 
 ### Rebuild Content
 ```
