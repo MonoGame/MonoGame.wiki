@@ -71,6 +71,7 @@ If not set it will default to Windows.
 Set the target graphics profile for this build. It must be a member of the GraphicsProfile enum:
 * HiDef
 * Reach
+
 If not set it will default to HiDef.
 
 ### Target Build Configuration
