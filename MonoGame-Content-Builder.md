@@ -25,11 +25,58 @@ It specifies the directory where all intermediate files are written.  If this op
 ```
 An optional parameter which forces a full rebuild of all content.
 
+### Clean Content
+```
+/clean
+```
+Delete all previously built content and intermediate files.
+
+### Incremental Build
+```
+/incremental
+```
+Skip cleaning files not included in the current build.  Useful for custom tools which only require a subset of the game content built.
+
 ### Assembly Reference
 ```
 /reference:<assembly_path> 
 ```
 An optional parameter which adds an assembly reference which contains importers, processors, or writers needed during content building.
+
+### Target Platform
+```
+/platform:<target_Platform> 
+```
+Set the target platform for this build. It must be a member of the TargetPlatform enum:
+* Windows
+* Xbox360
+* WindowsPhone
+* iOS
+* Android
+* Linux
+* MacOSX
+* WindowsStoreApp
+* NativeClient
+* Ouya
+* PlayStationMobile
+* WindowsPhone8
+* RaspberryPi
+If not set it will default to Windows.
+
+### Target Graphics Profile
+```
+/profile:<graphics_Profile> 
+```
+Set the target graphics profile for this build. It must be a member of the GraphicsProfile enum:
+* HiDef
+* Reach
+If not set it will default to HiDef.
+
+### Target Build Configuration
+```
+/config:<build_config> 
+```
+The optional build configuration name from the build system.  This is sometimes used as a hint in content processors.
 
 ### Content Importer Name
 ```
