@@ -12,7 +12,7 @@ In all likelihood your first commit was probably a full file change set (every l
 
 ### Forking Your Repository
 
-You must first **FORK** your repository. This will be your primary work horse from which you will request PR (pull requests) of the master team (those who can commit to the master head revision). You don't get to push to the master head unless you are annointed with the privilege from repo admin.
+You must first **FORK** the mono/MonoGame repository. This will be your primary work horse from which you will request PR (pull requests) of the master team (those who can commit to the master head revision). You don't get to push to the master head unless you are anointed with the privilege from repo admin.
 
 From the web site, I suggest you use the "Fork" link while you are at the **mono/MonoGame** home page. It will be quick. 
 
