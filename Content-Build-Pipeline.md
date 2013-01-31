@@ -16,6 +16,7 @@ It is currently for Visual Studio on Windows only.  Mac OS X and Linux project f
 
 Sly
 * [Audio importers/processors](https://github.com/mono/MonoGame/issues/1216)
+* Built-in System and Math content type writers (90% complete)
 * ~~XNB writing~~
 
 Tom
@@ -29,9 +30,6 @@ Ray
 
 Dean
 * [MonoDevelop Content Addin](https://github.com/mono/MonoGame/issues/1212)
-
-Dan
-* Built-in content type writers?
 
 ## Building And Testing
 The best way to build and test improvements to the content pipeline is to use the [MonoGame Content Builder](MonoGame-Content-Builder) command line tool.
