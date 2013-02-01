@@ -16,7 +16,7 @@ It is currently for Visual Studio on Windows only.  Mac OS X and Linux project f
 
 Sly
 * [Audio importers/processors](https://github.com/mono/MonoGame/issues/1216)
-* Built-in System and Math content type writers (90% complete)
+* ~~Built-in System and Math content type writers~~
 * ~~XNB writing~~
 
 Tom
