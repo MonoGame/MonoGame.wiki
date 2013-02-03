@@ -4,9 +4,10 @@ These are my proposed branch migration steps for MonoGame.  Our goals are:
 
 1. To preserve all change history.
 2. To limit the pain to downstream user forks.
-3. To move all development from 'develop3d' to 'develop'
-4. To make 'master' contain the v3.0 release.
-5. To eventually delete the develop3d branch.
+3. To move all development from `develop3d` to `develop`
+4. To make `master` contain the state of the `v3.0.0.0` release tag.
+5. To eventually delete the `develop3d` branch.
+6. Delete any other old branches.
 
 We decided on a 'merge' base strategy instead of branch renames to honor #2.
 
@@ -48,6 +49,12 @@ git push origin master
 ```
 
 At this point `master` contains the content of the 3.0 release and downstream users will get it on the next update.
+
+## Delete Old Branches
+The GitHub website now makes it easy to delete branches.  We just need one of the core team members to go to the branches page and delete them.  We should delete the following branches which all have not seen activity for a year:
+- Rotation_Ipad2
+- syderis
+- flyingdevchanges
 
 ## Transition Process For Downstream Users
 TODO!
