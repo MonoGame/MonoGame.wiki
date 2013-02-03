@@ -13,6 +13,16 @@ We decided on a 'merge' base strategy instead of branch renames to honor #2.
 
 **NOTE: The following steps assume a new clean clone of MonoGame.**
 
+## Notify Users
+We should put up a news item on the MonoGame.net site as well as tweet about our branch migration. They need to know the following information:
+
+- What changes are we making?
+- Why we are making them?
+- How does it affect them?
+- How do they transition their forks?
+
+We should do this immediately and give everyone at least a week to take notice and be aware.
+
 ## Merge Develop3d Into Develop
 
 We want to make `develop` our new mainline development branch.  To do this the first step is merging develop3d into the develop branch.  This means people downstream simply update and get the latest develop3d.
