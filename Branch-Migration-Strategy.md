@@ -27,7 +27,7 @@ We should do this immediately and give everyone at least a week to take notice a
 
 We want to make `develop` our new mainline development branch.  To do this the first step is merging `develop3d` into the `develop` branch.  This means people downstream simply update and will get the latest development code from `develop3d` instead of the old 2.5 code currently in `develop`.
 
-Whether they want that or not is a separate question all together.
+Whether they really want that or not is a separate question all together.
 
 ```
 git checkout develop
