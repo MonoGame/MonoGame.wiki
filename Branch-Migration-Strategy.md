@@ -30,9 +30,9 @@ git push origin develop
 
 Note the push to `develop3d` which should help those when merging changes in their fork over to `develop`.
 
-We can now leave the old develop3d around for a while, refuse merges to it, and give people a little time to transition to develop.
+We can now leave the old `develop3d` around for a while.  We will refuse all merges to it and give people a little time to transition to the new `develop` branch.
 
-IMO we should delete develop3d in a few weeks... the longer it stays around more trouble it will be for us.
+IMO we should delete `develop3d` a week or two after the migration... the longer it stays around more trouble it will be for us.
 
 ## Merge 3.0 Into Master
 
@@ -50,3 +50,4 @@ git push origin master
 At this point `master` contains the content of the 3.0 release and downstream users will get it on the next update.
 
 ## Transition Process For Downstream Users
+TODO!
