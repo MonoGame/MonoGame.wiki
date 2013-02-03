@@ -66,6 +66,7 @@ The GitHub website now makes it easy to delete branches.  We just need one of th
 - Rotation_Ipad2
 - syderis
 - flyingdevchanges
+IMO we can do this right this second... but maybe letting users know first is better.
 
 ## Transition Process For Downstream Users
 TODO!
