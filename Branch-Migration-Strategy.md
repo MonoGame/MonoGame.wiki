@@ -7,7 +7,7 @@ These are my proposed branch migration steps for MonoGame.  Our goals are:
 3. To move all development from `develop3d` to `develop`.
 4. To make `master` contain the state of the `v3.0.0.0` release tag.
 5. To eventually delete the `develop3d` branch.
-6. Delete all the old branches.
+6. Delete all the old unused branches.
 
 We decided on a 'merge' base strategy instead of branch renames to honor #2.
 
