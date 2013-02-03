@@ -58,7 +58,7 @@ git merge master_v3.0.0.0
 git push origin master
 ```
 
-At this point `master` contains the content of the 3.0 release and downstream users will get it on the next update.
+At this point `master` contains the content of the 3.0 release and downstream users will get it on the next update.  Note the `master_v3.0.0.0` branch is only a temporary local branch and is never pushed to upstream.
 
 ## Delete Old Branches
 The GitHub website now makes it easy to delete branches.  We just need one of the core team members to go to the branches page and delete them.  We should delete the following branches which all have not seen activity for a year:
