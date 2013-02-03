@@ -10,7 +10,7 @@ These are my proposed branch migration steps for MonoGame.  Our goals are:
 
 We decided on a 'merge' base strategy instead of branch renames to honor #2.
 
-**NOTE: The following steps assume a new clean clone of MonoGame. **
+**NOTE: The following steps assume a new clean clone of MonoGame.**
 
 ## Merge Develop3d Into Develop
 
