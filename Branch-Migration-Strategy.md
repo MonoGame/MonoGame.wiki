@@ -71,3 +71,4 @@ IMO we can do this right this second... but maybe letting users know first is be
 
 ## Transition Process For Downstream Users
 TODO!
+Information for changing the branch tracking can be found in this [Stack Overflow](http://stackoverflow.com/a/2286030/1568573) thread.
