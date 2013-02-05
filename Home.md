@@ -31,7 +31,7 @@ The following link will take to you a page which outlines some of the things you
 
 * The MonoGame 2.x series is now in maintenance mode.
 * MonoGame 3.0 marks the start of full support for the entire XNA API.
-* The Content Build Pipeline is currently under development. This will allow compiling of assets to optimized formats for the MonoGame supported platforms in Visual Studio or MonoDevelop without requiring XNA Game Studio 4.0 installed.
+* The [[Content Build Pipeline]] is currently under development. This will allow compiling of assets to optimized formats for the MonoGame supported platforms in Visual Studio or MonoDevelop without requiring XNA Game Studio 4.0 installed.
 * Add more platforms. SuperGiant Games have a version working in Google Chrome Native Client which we will merge back into our tree.  Raspberry Pi has been shown to be working, but still needs some work.
 
 
