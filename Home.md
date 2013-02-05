@@ -9,7 +9,7 @@ Our goal is to allow XNA developers on Windows, Xbox 360 & Windows Phone 7 to po
 * Windows (OpenGL, a DirectX 11 version is currently in development)
 * Mac OS X
 * Linux
-* [Windows Store Apps](htpp://dev.windows.com) (for Windows 8 and Windows RT)
+* [Windows Store Apps](http://dev.windows.com) (for Windows 8 and Windows RT)
 * [Windows Phone 8](http://dev.windowsphone.com)
 * PlayStation Mobile (currently 2D only)
 * [OUYA](http://ouya.tv)
