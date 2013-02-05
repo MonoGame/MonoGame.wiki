@@ -1,4 +1,4 @@
-We are migrating the MonoGame project to use OpenTK-1.0 on iOS and Android.  This also affects OUYA as it is derived from our Android platform.  This change to OpenTK-1.0 brings with it a consistent OpenGL API with the desktop platforms, meaning less conditional code in the MonoGame codebase.
+We are migrating the MonoGame project from OpenTK-0.9.9.3 to OpenTK-1.0 on iOS and Android.  This also affects OUYA as it is derived from our Android platform.  This change to OpenTK-1.0 brings with it a consistent OpenGL API with the desktop platforms, meaning less conditional code in the MonoGame codebase.
 
 As part of the migration, there is a small reference change that needs to be made in your iOS and Android projects.
 
