@@ -22,7 +22,8 @@ Sly
 Tom
 * ~~Build infrastructure~~
 * ~~Command-line tool~~
-* [Command file for MGCB](https://github.com/mono/MonoGame/issues/1211).
+* ~~[Command file for MGCB](https://github.com/mono/MonoGame/issues/1211)~~
+* Visual Studio Integration of MGCB.
 
 Ray
 * [Texture importers/processors](https://github.com/mono/MonoGame/issues/1214).
@@ -30,6 +31,9 @@ Ray
 
 Dean
 * [MonoDevelop Content Addin](https://github.com/mono/MonoGame/issues/1212)
+
+James
+* [FBXImporter](https://github.com/mono/MonoGame/issues/1209)
 
 ## Building And Testing
 The best way to build and test improvements to the content pipeline is to use the [MonoGame Content Builder](MonoGame-Content-Builder) command line tool.
