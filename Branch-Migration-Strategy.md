@@ -70,5 +70,14 @@ The GitHub website now makes it easy to delete branches.  We just need one of th
 IMO we can do this right this second... but maybe letting users know first is better.
 
 ## Transition Process For Downstream Users
-TODO!
-Information for changing the branch tracking can be found in this [Stack Overflow](http://stackoverflow.com/a/2286030/1568573) thread.
+For downstream users their process doesn't really change very much.
+
+Master will now contain the latest stable copy of MonoGame which happens to be the 3.0 release.
+
+If you are working out of 'develop' be aware that your next upstream merge will upgrade that branch to MonoGame 3.0.  If you don't want this to happen do not merge 'upstream/develop'.
+
+If you are working out of the 'develop3d' branch you simply start merging from `upstream/develop` instead of `upstream/develop3d`.  Or if happen to have set `upstream/develop3d` as your remote tracking branch you can change it via:
+```
+git branch -u upstream/develop
+```
+Note that `upstream/develop3d` will stop receiving changes and the upstream branch will eventually be deleted.
