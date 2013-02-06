@@ -76,7 +76,7 @@ For downstream users their process doesn't really change very much.
 
 If you are working out of 'develop' be aware that your next upstream merge will upgrade that branch to MonoGame 3.0.  If you don't want this to happen do not merge 'upstream/develop'.
 
-If you are working out of the 'develop3d' branch you simply start merging from `upstream/develop` instead of `upstream/develop3d`.  Or if happen to have set `upstream/develop3d` as your remote tracking branch you can change it via:
+If you are working out of the 'develop3d' branch you simply start merging from `upstream/develop` instead of `upstream/develop3d`.  Or if you happen to have set `upstream/develop3d` as your remote tracking branch you can change it via:
 ```
 git branch -u upstream/develop
 ```
