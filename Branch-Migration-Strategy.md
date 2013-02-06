@@ -72,7 +72,7 @@ IMO we can do this right this second... but maybe letting users know first is be
 ## Transition Process For Downstream Users
 For downstream users their process doesn't really change very much.
 
-Master will now contain the latest stable copy of MonoGame which happens to be the 3.0 release.
+`master` will now contain the latest stable copy of MonoGame which happens to be the 3.0 release.
 
 If you are working out of 'develop' be aware that your next upstream merge will upgrade that branch to MonoGame 3.0.  If you don't want this to happen do not merge 'upstream/develop'.
 
