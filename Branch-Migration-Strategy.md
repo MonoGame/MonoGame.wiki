@@ -81,3 +81,5 @@ If you are working out of the 'develop3d' branch you simply start merging from `
 git branch -u upstream/develop
 ```
 Note that `upstream/develop3d` will stop receiving changes and the upstream branch will eventually be deleted.
+
+If you have an existing pull request to `develop3d` that has not been merged before the transition you will simply need to close it and re-submit it against `develop`.
