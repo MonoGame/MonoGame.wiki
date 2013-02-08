@@ -2,7 +2,7 @@
 
 When a Pull Request is submitted one of the core developers will need to review it to ensure it meets the requirements of the project. There may be some discussion as to the best way to do a particular fix, don't get discouraged by this though, this kind of review makes the project better and helps to stop minor problems creeping in. Try to keep the number of changes in you PR small, the best way to do this is to create a branch in you fork for that particular features you are working on. 
 
-As part of the process the core team will use the mgbot (MonoGame Build Bot) to test your pull request against the current codebase. This process will merge your changes into a local copy of the main project and build it against all the platforms that we support, this will highlight any build errors that might not be picked up if someone is testing for one particular platform. 
+As part of the process the core team will use the mgbot ([MonoGame Build Bot](https://github.com/mgbot)) to test your pull request against the current codebase. This process will merge your changes into a local copy of the main project and build it against all the platforms that we support, this will highlight any build errors that might not be picked up if someone is testing for one particular platform. 
 
 As some point it will also run unit tests against the code and report any regressions. 
 
@@ -16,7 +16,7 @@ We have an automated build system in place which is based on Jenkins, it has a n
 
 When a new PR is submitted to the project the mgbot will place a comment
 
-**_"can one of the admins verify this patch?"_**
+**_"Can one of the admins verify this patch?"_**
 
 in the PR. This is to notify the core team members that a new PR is available and that it needs testing. 
 One of the core developers will then add a command
