@@ -16,12 +16,12 @@ We have an automated build system in place which is based on Jenkins, it has a n
 
 When a new PR is submitted to the project the mgbot will place a comment
 
-"can one of the admins verify this patch?"
+**_"can one of the admins verify this patch?"_**
 
 in the PR. This is to notify the core team members that a new PR is available and that it needs testing. 
 One of the core developers will then add a command
 
-@mgbot test
+**_@mgbot test_**
 
 This tells the build system to to a test build of that PR, it might take a while to complete, you will see a yellow banner at the top of the github page while this is in progress. If it works and the build is ok this banner will go green, if not it will go grey. If it does fail a link is available for you to see what caused the issue. 
 
@@ -33,18 +33,18 @@ MGBOT also sits in the [#MonoGame IRC channel](https://github.com/mono/MonoGame/
 
 To get help on the mgbot you can use
 
-!mgbot help
+_**!mgbot help**_
 
 This will give you the list of commands available. 
 
 To build the main develop3d job you can issue the command
 
-!mgbot build develop3d
+_**!mgbot build develop3d**_
 
 it will schedule the build and report back the results. 
 
 To build a specific PR you can use
 
-!mgbot build BuildPR sha1=origion/pr/<id>/head
+_**!mgbot build BuildPR sha1=origion/pr/<id>/head**_
 
 where <id> is the number of the pull request. 
