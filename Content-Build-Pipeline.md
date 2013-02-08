@@ -26,8 +26,8 @@ Tom
 * Visual Studio Integration of MGCB.
 
 Ray
-* [Texture importers/processors](https://github.com/mono/MonoGame/issues/1214).
-* [Font importers/processors](https://github.com/mono/MonoGame/issues/1210).
+* ~~[Texture importers/processors](https://github.com/mono/MonoGame/issues/1214)~~.
+* ~~[Font importers/processors](https://github.com/mono/MonoGame/issues/1210)~~.
 
 Dean
 * [MonoDevelop Content Addin](https://github.com/mono/MonoGame/issues/1212)
