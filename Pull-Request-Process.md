@@ -23,7 +23,15 @@ One of the core developers will then add a command
 
 **_@mgbot test_**
 
-This tells the build system to to a test build of that PR, it might take a while to complete, you will see a yellow banner at the top of the github page while this is in progress. If it works and the build is ok this banner will go green, if not it will go grey. If it does fail a link is available for you to see what caused the issue. 
+This tells the build system to a test build of that PR, it might take a while to complete, you will see a yellow banner at the top of the github page while this is in progress. 
+
+![Testing a Pull Request](https://raw.github.com/wiki/mono/MonoGame/Images/PRTesting.png)
+
+If it works and the build is ok this banner will go green like this
+
+![Testing a Pull Request](https://raw.github.com/wiki/mono/MonoGame/Images/PRGood.png)
+
+if not it will go grey. If it does fail a link is available for you to see what caused the issue. 
 
 Once a build is ok and everyone is happy with the PR till will be merged. Sometimes other PR's cause conflicts in other PR's when merged, if this happens you will need to re-sync your fork/branch with the upstream repository and push those changes to your branch (once you fix any issues). This will start the process again. 
 
