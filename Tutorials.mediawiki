@@ -2,6 +2,10 @@
 
 If you're new to MonoGame then you've come to the right place.  This section will give you information about everything you need to know to work with MonoGame.  If you see anything missing, please feel free to help contribute.
 
+== Getting Started ==
+
+# [[Tutorials:GettingStarted|Getting Started]]
+
 == Tutorials ==
 
 # [[Tutorials:Prerequisites|Installing Prerequisites on Windows]]
