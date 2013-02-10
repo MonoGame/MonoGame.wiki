@@ -42,7 +42,7 @@
 
 [Broken Wing PLUS](http://itunes.apple.com/app/broken-wing-plus/id482451028?mt=8)
 
-[MonsterUp](https://itunes.apple.com/us/app/imonsterup/id590200832?mt=8)
+[MonsterUp](http://itunes.apple.com/us/app/imonsterup/id590200832?mt=8)
 
 [Galaxium](http://itunes.apple.com/us/app/galaxium/id542271272?mt=8)
 
