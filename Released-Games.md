@@ -18,15 +18,11 @@
 
 [The Epic Adventure of Milton](http://itunes.apple.com/us/app/the-epic-adventure-of-milton/id436041000?mt=8&ls=1) and [Trailer](http://youtu.be/BPjyl15hsY8)
 
-
 [Flew The Coop](http://itunes.apple.com/us/app/facetroids/id446728410?mt=8)
-
 
 [Facteroids](http://itunes.apple.com/us/app/facetroids/id446728410?mt=8)
 
-
 [starcatcher](http://itunes.apple.com/us/app/starcatcher/id456721813?mt=8)
-
 
 [Chicken Story](http://itunes.apple.com/app/chicken-story/id463085314?mt=8)
 
@@ -46,8 +42,14 @@
 
 [Broken Wing PLUS](http://itunes.apple.com/app/broken-wing-plus/id482451028?mt=8)
 
+[MonsterUp](https://itunes.apple.com/us/app/imonsterup/id590200832?mt=8)
+
+[Galaxium](http://itunes.apple.com/us/app/galaxium/id542271272?mt=8)
+
 ## Android App Store
 
 ## Mac OS App Store
 [Dig It](http://www.i3software.org/DigIt.php)
-## Windows  App Store
+## Windows App Store
+
+[MonsterUp Memory](http://apps.microsoft.com/webpdp/en-US/app/monsterup-memory/85664a91-7eb5-4fad-84db-f85f4ce0118c)
