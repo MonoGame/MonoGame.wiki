@@ -53,6 +53,6 @@ it will schedule the build and report back the results.
 
 To build a specific PR you can use
 
-_**!mgbot build BuildPR sha1=origion/pr/{id}/head**_
+_**!mgbot build BuildPR sha1=origin/pr/{id}/head**_
 
 where {id} is the number of the pull request. 
