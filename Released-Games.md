@@ -46,6 +46,8 @@
 
 [Galaxium](http://itunes.apple.com/us/app/galaxium/id542271272?mt=8)
 
+[Rum Run](https://itunes.apple.com/us/app/rum-run/id575378088?ls=1&mt=8)
+
 ## Android App Store
 
 ## Mac OS App Store
@@ -53,3 +55,5 @@
 ## Windows App Store
 
 [MonsterUp Memory](http://apps.microsoft.com/webpdp/en-US/app/monsterup-memory/85664a91-7eb5-4fad-84db-f85f4ce0118c)
+
+[MonsterUp Memory](http://apps.microsoft.com/webpdp/app/rum-run/4a8e33ec-77ed-42ce-bf64-2810b7c7b92f)
