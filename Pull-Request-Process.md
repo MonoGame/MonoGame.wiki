@@ -12,7 +12,7 @@ As some point it will also run unit tests against the code and report any regres
 
 We have an automated build system in place which is based on Jenkins, it has a number of plugins which allow it to integrate into github and IRC. 
 
-## GitHub Intrgration
+## GitHub Integration
 
 When a new PR is submitted to the project the mgbot will place a comment
 
