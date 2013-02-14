@@ -56,4 +56,4 @@
 
 [MonsterUp Memory](http://apps.microsoft.com/webpdp/en-US/app/monsterup-memory/85664a91-7eb5-4fad-84db-f85f4ce0118c)
 
-[MonsterUp Memory](http://apps.microsoft.com/webpdp/app/rum-run/4a8e33ec-77ed-42ce-bf64-2810b7c7b92f)
+[Rum Run](http://apps.microsoft.com/webpdp/app/rum-run/4a8e33ec-77ed-42ce-bf64-2810b7c7b92f)
