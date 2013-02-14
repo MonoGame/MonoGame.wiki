@@ -44,6 +44,7 @@ These are some tips for writing or converting effects for use with MonoGame.
 * When targeting Windows Phone 8 you can use `vs_4_0_level_9_3` or `ps_4_0_level_9_3`.
 * When targeting GL platforms we automatically translate FX files to GLSL using a library called [MojoShader](http://icculus.org/mojoshader/).  It will only work with `vs_3_0` or `ps_3_0` or lower shaders.
 * Make sure the pixel shaders inputs exactly match the vertex shader outputs so the parameters are passed in the correct registers.
+* Note that on GL platforms default values on Effect parameters do not work.  Either set the parameter from code or use a real constant like a #define.
 * If you think you've found a bug porting a shader [please let us know](https://github.com/mono/MonoGame/issues).
 
 # Roadmap
