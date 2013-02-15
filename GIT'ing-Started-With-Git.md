@@ -68,7 +68,7 @@ Next you follow these steps:
 
 `git fetch upstream`
 
-`git merge upstream/develop3d`
+`git merge upstream/develop`
 
 Fix any merge conflicts that are reported. Be mindful of this step because you don't want to commit conflicts into your local HEAD. Note that if you make changes to fix merge conflicts, then you will need to commit your changes to the local repository before you can push:
 
@@ -78,7 +78,7 @@ I suggest using "-a" so that all of the changes are pushed. You should again be 
 
 Next you need to push your local changes back to the github repository, called the 'origin'. You do this using the "git push" command, as in the following:
 
-`git push origin develop3d`
+`git push origin develop`
 
 The final push will set your origin's develop3d branch in sync with the main repository's develop3d branch. Once you are here, make sure that you update your working copies by dumping them in the trash and doing a fresh checkout of your **origin/develop3d** branch.
 
@@ -102,15 +102,15 @@ All of the commands that you will likely ever need in your journey to stardom, f
 
  `git fetch upstream`
 
- `git merge upstream/develop3d`
+ `git merge upstream/develop`
 
- `git push origin develop3d`
+ `git push origin develop`
 
  `git add [files changed]`
 
  `git commit -m "some keen and clever message"`
 
- `git push origin develop3d`
+ `git push origin develop`
 
  `git reset --hard HEAD~1`
 
