@@ -1,4 +1,4 @@
-[[Tutorials|Back to Tutorials Page]]
+[[Tutorials]]
 ## Introduction
 
 Since the 3.0 release of MonoGame it is allot easier to get started if you don't want to get the source code and mess around with Git. 
