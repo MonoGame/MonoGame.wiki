@@ -11,7 +11,7 @@ First thing we need to do it to get your system setup with the required software
 
 To develop on a Windows box you will need at a minimum
 
-* Visual Studio 2010 Express or Above
+* Visual Studio 2010 Express or Above or MonoDevelop/Xamarin Studio
 * XNA 4.0 Game Studio
 * Windows Phone 7 SDK
 * OpenAL installed.
@@ -28,6 +28,7 @@ There is a requirement for XNA Game studio to allow you to compile content into 
 To develop on a Mac you will need
 
 * MonoDevelop
+* Xamarin Studio
 * MonoMac
 
 If you are targeting Android or iOS you will need 
@@ -42,3 +43,4 @@ For iOS development there is currently a requirement that all .xnb textures be p
 If you are a Linux developer you will be pleased to know that we do support Linux, but at the moment our testing is limited to Ubuntu. If you are using a different distribution then you will need to translate any Ubuntu specific commands into the appropriate ones for your distribution. 
 
 * MonoDevelop
+
