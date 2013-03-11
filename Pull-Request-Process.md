@@ -45,9 +45,9 @@ _**!mgbot help**_
 
 This will give you the list of commands available. 
 
-To build the main develop3d job you can issue the command
+To build the main develop job you can issue the command
 
-_**!mgbot build develop3d**_
+_**!mgbot build develop**_
 
 it will schedule the build and report back the results. 
 
