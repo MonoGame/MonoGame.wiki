@@ -13,7 +13,7 @@ New features that fill in the gaps, or add exceptionally high quality capabiliti
 Major refactors are not encouraged unless there is a long-term feature strategy behind them. The code today has been tested and proven on numerous published game titles. Whatever refactor you are considering, do it wisely and with the intent of making the platform faster, not prettier.
  
 # Team Leads
-* Tom Spilam - DirectX/Windows Desktop (USA)
+* Tom Spilman - DirectX/Windows Desktop (USA)
 * Dominique Louis - MacOS/iOS (UK)
 * Dean Ellis - Android (UK)
 * Steve Williams - OpenGL (AUS)
