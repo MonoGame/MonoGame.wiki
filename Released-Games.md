@@ -1,5 +1,11 @@
 ## Apple iOS App Store
 
+[MayanTiles] (https://itunes.apple.com/us/app/mayan-tiles/id597177610?ls=1&mt=8)
+
+[KinderTiles] (https://itunes.apple.com/us/app/kinder-tiles/id599978671?ls=1&mt=8)
+
+[Santa Shooter] (https://itunes.apple.com/app/santa-shooter-snowballer/id591630733?mt=8)
+
 [Console Wars](http://itunes.apple.com/us/app/console-wars/id377179852?mt=8)
 
 [Think Thought Thunk](http://itunes.apple.com/us/app/think-thought-thunk/id384852794)
@@ -49,6 +55,10 @@
 [Rum Run](https://itunes.apple.com/us/app/rum-run/id575378088?ls=1&mt=8)
 
 ## Android App Store
+
+[Santa Shooter] (https://play.google.com/store/apps/details?id=com.totallyevil.SantaShooter&feature=search_result)
+
+[GetCupid] (https://play.google.com/store/apps/details?id=com.totallyevil.GetCupid&feature=search_result)
 
 ## Mac OS App Store
 [Dig It](http://www.i3software.org/DigIt.php)
