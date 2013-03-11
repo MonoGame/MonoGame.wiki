@@ -15,7 +15,7 @@ https://developer.apple.com/downloads/index.action
 MonoFramework-MDK-2.10.6_1.macos10.xamarin.x86.dmg
 <br/>-This launches installer, leave all default values, keep hitting Continue button then finally Install button, close when done.
 
-4. Install MonoDevelop by double clicking it's .dmg file which right now is MonoDevelop-2.8.2.dmg
+4. Install MonoDevelop by double clicking its .dmg file which right now is MonoDevelop-2.8.2.dmg
 <br/>-Drag MonoDevelop icon into applications. Hit replace if upgrading from an older version. Wait till it's finished processing then close that window.
 
 5. Install the MonoMac plug in, by running MonoDevelop from Applications
