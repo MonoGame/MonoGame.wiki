@@ -1,4 +1,4 @@
-Collaboration has been a core part of MonoGame for much of its existence and is required for it to continue to flourish.
+Collaboration has been a core part of MonoGame for much of its existence and is required for it to continue to flourish. The following contributing guide is a work in progress. As we further refine the processes that govern our project, these guidelines will change and become required. For now, these are just guidelines that we hope that you follow, but we know that some of our tools are not fully functional yet.
 # How To Contribute
 We have some rules to follow when contributing your code changes and features back to the shared repository
 
