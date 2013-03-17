@@ -1,3 +1,5 @@
+> #### NOTE: This coding standard for MonoGame is a work in progress and much of the code does not currently conform to these rules.  This is something that will be addressed by the team in the coming weeks.
+
 # Introduction
 As the MonoGame project gains more traction and becomes more widely used, we are aiming to provide a more professional and consistent look to the large amount of source now in the project.  It was a broadly supported decision by the core development team to follow the Microsoft coding guidelines (the default provided in Visual Studio's C# editor).  These coding guidelines listed below have been based on a [MSDN blog post](http://blogs.msdn.com/b/brada/archive/2005/01/26/361363.aspx) from 2005 by Brad Abrams describing the internal coding guidelines at Microsoft, with some changes to suit our project.
 # Coding Guidelines
