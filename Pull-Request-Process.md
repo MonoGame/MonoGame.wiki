@@ -1,12 +1,8 @@
-## Pull Request Process
-
-When a Pull Request is submitted one of the core developers will need to review it to ensure it meets the requirements of the project. There may be some discussion as to the best way to do a particular fix, don't get discouraged by this though, this kind of review makes the project better and helps to stop minor problems creeping in. Try to keep the number of changes in you PR small, the best way to do this is to create a branch in you fork for that particular features you are working on. 
+When a pull request is submitted one of the core developers will review it to ensure it meets the requirements of the project. There may be some discussion as to the best way to do a particular fix, don't get discouraged by this though, this kind of review makes the project better and helps to stop problems from creeping in.
 
 As part of the process the core team will use the mgbot ([MonoGame Build Bot](https://github.com/mgbot)) to test your pull request against the current codebase. This process will merge your changes into a local copy of the main project and build it against all the platforms that we support, this will highlight any build errors that might not be picked up if someone is testing for one particular platform. 
 
-As some point it will also run unit tests against the code and report any regressions. 
-
-
+Finally before the PR is merged we will look for other developers to build and test your changes.  This process may be more or less rigorous depending on the complexity of the changes or the sensitivity of the code being changed.
 
 ## MGBot
 
