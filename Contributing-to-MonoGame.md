@@ -5,6 +5,7 @@ We have some simple rules to follow when contributing code to the repository:
 
 * Be aware of the [pull request process](Pull-Request-Process).
 * Make your changes conform to the [coding guidelines](Coding-Guidelines).
+* Try to keep your PRs small and focused on a singular issue.
 * PRs that make excessive formatting changes to existing code will be rejected.
 * We cannot accept code that has been disassembled from the XNA Framework.
 * Documentation cannot be copied from the XNA Framework documentation.
