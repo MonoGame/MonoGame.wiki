@@ -12,6 +12,7 @@ The pre-compiled XNB and other content used in testing.  This includes the "Refe
 These are all the MonoGame.Framework tests including unit tests, visual tests, and supporting components and fixtures.  This is where most people will be adding testing code.
 
 ### Runner
+These are the test runner support classes used to execute and verify the tests on each platform.
 
 ### Resources
 These are non-content resource files packaged into the test builds.
