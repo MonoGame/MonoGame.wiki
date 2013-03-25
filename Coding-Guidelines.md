@@ -6,16 +6,15 @@ As the MonoGame project gains more traction and becomes more widely used, we are
 ## Tabs & Indenting
 Tab characters (\0x09) should not be used in code. All indentation should be done with 4 space characters.
 ## Bracing
-Open braces should always be at the beginning of the line after the statement that begins the block. Contents of the brace should be indented by 4 spaces. For example:
+Open braces should always be at the beginning of the line after the statement that begins the block. Contents of the brace should be indented by 4 spaces. Single statements do not have braces. For example:
 ```
 if (someExpression)
 {
    DoSomething();
+   DoAnotherThing();
 }
 else
-{
    DoSomethingElse();
-}
 ```
 
 `case` statements should be indented from the switch statement like this:
@@ -39,20 +38,13 @@ switch (someExpression)
 }
 ```
 
-Braces are only considered optional for single statement blocks immediately following a `for`, `foreach`, `if`, `do`, etc. The single statement block should always be on the following line and indented by four spaces. This increases code readability and maintainability.
-```
-for (int i = 0; i < 100; ++i)
-{
-    DoSomething(i);
-}
-```
-or
+Braces are not used for single statement blocks immediately following a `for`, `foreach`, `if`, `do`, etc. The single statement block should always be on the following line and indented by four spaces. This increases code readability and maintainability.
 ```
 for (int i = 0; i < 100; ++i)
     DoSomething(i);
 ```
 
-## Single line statements
+## Single line property statements
 Single line property statements can have braces that begin and end on the same line. This should only be used for simple property statements.
 ```
 public class Foo
@@ -67,9 +59,20 @@ public class Foo
 }
 ```
 
-It is suggested that all control structures (`if`, `while`, `for`, etc.) use braces, but it is not required.
 ## Commenting
 Comments should be used to describe intention, algorithmic overview, and/or logical flow.  It would be ideal, if from reading the comments alone, someone other than the author could understand a function’s intended behavior and general operation. While there are no minimum comment requirements and certainly some very small routines need no commenting at all, it is hoped that most routines will have comments reflecting the programmer’s intent and approach.
+
+Comments must provide added value or explanation to the code. Simply describing the code is not helpful or useful.
+```
+    // Wrong
+    // Set count to 1
+    count = 1;
+
+    // Right
+    // Set the initial reference count so it isn't cleaned up next frame
+    count = 1;
+```
+
 ### Copyright/License notice
 Each file should start with a copyright notice. To avoid errors in doc comment builds, you don’t want to use triple-slash doc comments. This is a short statement declaring the project name, copyright notice and directing the reader to the license document elsewhere in the project.
 ```
@@ -139,14 +142,14 @@ if (x==y)                       // Wrong
 ## Naming
 Follow all .NET Framework Design Guidelines for both internal and external members. Highlights of these include:
 * Do not use Hungarian notation
-* Do not use a prefix for member variables (`_foo`, `m_foo`, `s_foo`, etc.). If you want to distinguish between local and member variables you should use `this.foo`
-* Do use camelCasing for member variables
+* Do use an underscore prefix for member variables, e.g. `_foo`
+* Do use camelCasing for member variables (first word all lowercase, subsequent words initial uppercase)
 * Do use camelCasing for parameters
 * Do use camelCasing for local variables
-* Do use PascalCasing for function, property, event, and class names
+* Do use PascalCasing for function, property, event, and class names (all words initial uppercase)
 * Do prefix interfaces names with “I”
 * Do not prefix enums, classes, or delegates with any letter
-The reasons to extend the public rules (no Hungarian, no prefix for member variables, etc.) is to produce a consistent source code appearance. In addition a goal is to have clean readable source. Code legibility should be a primary goal.
+The reasons to extend the public rules (no Hungarian, underscore prefix for member variables, etc.) is to produce a consistent source code appearance. In addition a goal is to have clean readable source. Code legibility should be a primary goal.
 
 ## File Organization
 * Source files should contain only one public type, although multiple internal classes are allowed if required
