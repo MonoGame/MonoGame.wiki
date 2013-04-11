@@ -15,6 +15,12 @@ At this time MonoGame does not include an independent implementation of the XNA 
 
 This means **you must** have a Windows system or virtual machine available to run the content pipeline regardless of what platform you're developing for.
 
+## MonoGame Content Project
+
+With the 3.x series of releases there is a new "MonoGame Content Project" template. This template will create a place holder XNA project to build the content, and a Content Project for you to add your content too. The template comes with a bunch of pre set build configurations for all the supported platforms including iOS. 
+
+With this new template building platform specific content should be easy. Simply add the asset to the Content Project as you would a normal XNA project, then select one of the MonoGame flavour content processors (see below for more detail). The next step is to select the appropriate build configuration from the drop down in visual studio. Then Build. Your content will appear in a bin\Release\$Configuration\Content folder, you will be able to link the the resultant .xnb file from that location.
+
 ## Game Project
 In Microsoft XNA the game project controls the execution of content building.  For MonoGame we follow the same rule with some simple workarounds for non-Windows platforms.
 
