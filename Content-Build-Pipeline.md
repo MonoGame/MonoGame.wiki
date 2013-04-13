@@ -115,3 +115,13 @@ In all cases, we allow playback of all formats supported by the platform, and th
 Adding support for passing through a ready made song would be simple. For this, we do not need to worry about encoders or decoders either. It will have to be a format the target platform supports, but that will be trivial to enforce. It also puts the onus for licensing on the developer and keeps us liability free.
 
 The main point here is that we don't prevent the developer from using license-encumbered formats, but at the same time we don't help or promote the developer potentially getting into a sticky licensing situation. MP3 is the only format I know of that has licensing on distribution of encoded files. The other format licensing issues are with us distributing encoders and decoders.
+
+## Texture Compression
+
+### Android
+
+If an Android app uses compressed textures, the developer should add the `<supports-gl-texture>` tag to their AndroidManifest.xml for each compression type used in the app.  This filters the Marketplace so that users do not see apps that use a texture compression format their device does not support.
+
+For more information see the [Android documentation](http://developer.android.com/guide/topics/manifest/supports-gl-texture-element.html).
+
+I don't think there is any way we could automatically do this as part of the build, so we will have to make sure the developer is aware of it.
