@@ -125,3 +125,8 @@ If an Android app uses compressed textures, the developer should add the `<suppo
 For more information see the [Android documentation](http://developer.android.com/guide/topics/manifest/supports-gl-texture-element.html).
 
 I don't think there is any way we could automatically do this as part of the build, so we will have to make sure the developer is aware of it.
+
+### Linux
+
+On Linux platforms, we may come across this issue where S3TC (DXT1,3,5) support requires extra packages to be installed by the user.
+[Psychonauts (and other games) needs GL_EXT_texture_compression_s3tc](https://ask.fedoraproject.org/question/9136/psychonauts-and-other-games-needs-gl_ext_texture_compression_s3tc/)
