@@ -120,11 +120,7 @@ The main point here is that we don't prevent the developer from using license-en
 
 ### Android
 
-If an Android app uses compressed textures, the developer should add the `<supports-gl-texture>` tag to their AndroidManifest.xml for each compression type used in the app.  This filters the Marketplace so that users do not see apps that use a texture compression format their device does not support.
-
-For more information see the [Android documentation](http://developer.android.com/guide/topics/manifest/supports-gl-texture-element.html).
-
-I don't think there is any way we could automatically do this as part of the build, so we will have to make sure the developer is aware of it.
+To generate ATITC textures, we may require the user to supply their own compressed textures or to download the Adreno SDK themselves and provide our content pipeline with the TextureCompressor.lib supplied in the Adreno SDK.  This is due to licensing restrictions on redistribution of parts of the Adreno SDK.  ATITC is subject to a patent and there are no alternative texture compressor tools available.
 
 ### Linux
 
