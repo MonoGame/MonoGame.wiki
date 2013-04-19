@@ -35,6 +35,7 @@ compilation profiles, because these provide backwards compatibility for Shader M
 (a) The "Windows8" build configuration is used internally in the MonoGame content processor code to indicate compilation to target DX11.
 
 Look at the code on line 29 of MGEffectProcessor.cs! 
+
 `options.DX11Profile = platform == MonoGamePlatform.Windows8 ? true : false; `
 
 (again see: [https://monogame.codeplex.com/discussions/432060](https://monogame.codeplex.com/discussions/432060) )
