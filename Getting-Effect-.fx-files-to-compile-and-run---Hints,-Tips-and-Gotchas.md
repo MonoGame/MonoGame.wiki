@@ -80,7 +80,9 @@ If you don't realize this, having just converted all your .fx files to run again
 SM 4.0, when you come to compile them for DX11, you will cryptically be told:  
 "Vertex shader 'SimpleVS' must be SM 3.0 or lower!"  
 
-(And your brain says: "Ein minuten, bitter! I just specifically changed them all to SM 4.0!")
+(And your brain says:   
+"Ein minuten, bitter! I just specifically changed them all to SM 4.0!"
+as per the previous tip.)
 
 (b) The "Windows" build configuration is used for the WindowsGL target.
 
