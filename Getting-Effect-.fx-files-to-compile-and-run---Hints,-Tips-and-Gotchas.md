@@ -48,27 +48,24 @@ Look at the code on line 29 of MGEffectProcessor.cs!
 The **ContentHelper.cs** file in the ContentProcessors project reads 
 the build configuration name you are using then does this:
 
-`                                       I can't seem to get line breaks to work inside code blocks ...`
-
-switch (platform.ToUpper())    
-{     
-case "WINDOWS":     
-     return MonoGamePlatform.Windows;       
-case "WINDOWS8":       
-     return MonoGamePlatform.Windows8;       
-case "IOS":      
-     return MonoGamePlatform.iOS;     
-case "ANDROID":    
-     return MonoGamePlatform.Android;     
-case "LINUX":     
-     return MonoGamePlatform.Linux;     
-case "OSX":     
-     return MonoGamePlatform.OSX;     
-case "PSM":     
-     return MonoGamePlatform.PSM;     
-etc.     
-}      
-`                                   ... so this is just in regular text`
+`switch (platform.ToUpper())`    
+`{`     
+`case "WINDOWS":`     
+`     return MonoGamePlatform.Windows;`       
+`case "WINDOWS8":`       
+`     return MonoGamePlatform.Windows8;`       
+`case "IOS":`      
+`     return MonoGamePlatform.iOS;`     
+`case "ANDROID":`    
+`     return MonoGamePlatform.Android;`     
+`case "LINUX":`     
+`     return MonoGamePlatform.Linux;`     
+`case "OSX":`     
+`     return MonoGamePlatform.OSX;`     
+`case "PSM":`     
+`     return MonoGamePlatform.PSM;`     
+`etc.`     
+`}`      
 
 Which then gets used by MGEffectProcessor.cs (as above)
 `options.DX11Profile = platform == MonoGamePlatform.Windows8 ? true : false; `
