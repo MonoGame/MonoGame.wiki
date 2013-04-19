@@ -39,6 +39,7 @@ Don't necessarily expect great performance from this build.
 
 ## (3) Windows8, DX11 profile, switch POSITION0 to SV_POSITION (in .fx file)
 When compiling for the Windows8, DX11 profile, the POSITION and POSITION0 semantics must be replaced by SV_POSITION.
+
 Otherwise you will get:
 A first chance exception of type 'SharpDX.SharpDXException' occurred in SharpDX.DLL
 Additional information: HRESULT: [0x80070057], Module: [Unknown], ApiCode: [Unknown/Unknown], Message: The parameter is incorrect.
