@@ -1,0 +1,41 @@
+# Summary of some gotchas and work arounds I came across in the process of transferring my effects files across to MonoGame from XNA.
+(a.k.a. things I wish I had known 3 days ago).
+
+## (0) For shader .fx files, the version of the of the content processor you are using to compile your xnb files (ie. **MonoGameContentProcessors.dll**) **must be aligned** with the version of the runtime you are running your game against (ie. **MonoGame.Framework.dll**)
+Otherwise you may get "Wrong MGFX file version!" raised by ReadEffect() in Effect.cs when you do a **content.Load<Effect>**
+[because the version written in to the .xnb file is not a match with the value of MGFXVersion 
+that has been put in the run time].
+So if you have this error, the first thing to check is that your content processor is the same up-to-dateness as the version of the runtime you are running your game against.
+
+
+## (1) Shader model compilation:
+(a) For OpenGL versions of MonoGame (eg. Mac, Linus, WindowsGL) the shader model must be 3.0 or lower
+(b) For DirectX versions of MonoGame (eg. WinRT, Windows8) the shader model must be 4.0 or higher.
+In the DirectX case it is typical for people to use the:
+vs_4_0_level_9_1
+and
+ps_4_0_level_9_1
+compilation profiles, because these provide backwards compatibility for Shader Model 2 shaders.
+(see: [https://monogame.codeplex.com/discussions/432060](https://monogame.codeplex.com/discussions/432060)
+
+
+## (2) 
+(a) The "Windows8" build configuration is used internally in the MonoGame content processor code to indicate compilation to target DX11.
+(again see: [https://monogame.codeplex.com/discussions/432060](https://monogame.codeplex.com/discussions/432060) )
+
+(b) The "Windows" build configuration is used for the WindowsGL target.
+(c) Aside: The WindowsGL version of MonoGame is primarily intended to be a test environment. 
+Don't necessarily expect great performance from this build.
+
+
+## (3) When compiling for the Windows8, DX11 profile, the POSITION and POSITION0 semantics must be replaced by SV_POSITION.
+Otherwise you will get:
+A first chance exception of type 'SharpDX.SharpDXException' occurred in SharpDX.DLL
+Additional information: HRESULT: [0x80070057], Module: [Unknown], ApiCode: [Unknown/Unknown], Message: The parameter is incorrect.
+in
+new SharpDX.Direct3D11.InputLayout
+There may be other similars.
+(see: [https://monogame.codeplex.com/discussions/402753](https://monogame.codeplex.com/discussions/402753) )
+
+
+
