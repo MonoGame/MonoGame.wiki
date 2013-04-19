@@ -12,9 +12,9 @@ So if you have this error, the first thing to check is that your content process
 
 
 ## (1) Shader model compilation:
-(a) For OpenGL versions of MonoGame (eg. Mac, Linus, WindowsGL) the shader model must be **SM 3.0 or lower**
+(a) For **OpenGL** versions of MonoGame (eg. Mac, Linus, WindowsGL) the shader model must be **SM 3.0 or lower**
 
-(b) For DirectX versions of MonoGame (eg. WinRT, Windows8) the shader model must be **SM 4.0 or higher**.
+(b) For **DirectX** versions of MonoGame (eg. WinRT, Windows8) the shader model must be **SM 4.0 or higher**.
 
 In the DirectX case it is typical for people to use the:
 
