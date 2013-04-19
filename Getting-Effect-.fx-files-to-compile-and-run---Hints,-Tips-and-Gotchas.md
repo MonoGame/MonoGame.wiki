@@ -32,6 +32,7 @@ compilation profiles, because these provide backwards compatibility for Shader M
 (again see: [https://monogame.codeplex.com/discussions/432060](https://monogame.codeplex.com/discussions/432060) )
 
 (b) The "Windows" build configuration is used for the WindowsGL target.
+
 (c) Aside: The WindowsGL version of MonoGame is primarily intended to be a test environment. 
 Don't necessarily expect great performance from this build.
 
