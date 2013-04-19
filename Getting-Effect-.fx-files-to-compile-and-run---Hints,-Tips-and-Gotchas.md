@@ -70,6 +70,10 @@ etc.
 }      
 `                                   ... so this is just in regular text`
 
+Which then gets used by MGEffectProcessor.cs (as above)
+`options.DX11Profile = platform == MonoGamePlatform.Windows8 ? true : false; `
+to set the flag specifying DX11.
+
 In other words, in order to compile .xnb files from your .fx files that will be able to
 run against the Windows DirectX version of MonoGame, you **MUST** use build profile that
 is **specifically called "Windows8" !!**  ... 
