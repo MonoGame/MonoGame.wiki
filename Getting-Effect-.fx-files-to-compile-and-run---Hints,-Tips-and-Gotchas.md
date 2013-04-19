@@ -45,6 +45,33 @@ Look at the code on line 29 of MGEffectProcessor.cs!
 
 (again see: [https://monogame.codeplex.com/discussions/432060](https://monogame.codeplex.com/discussions/432060) )
 
+The **ContentHelper.cs** file in the ContentProcessors project reads 
+the build configuration name you are using then does this:
+
+`switch (platform.ToUpper())
+{
+case "WINDOWS":
+     return MonoGamePlatform.Windows;
+case "WINDOWS8":
+     return MonoGamePlatform.Windows8;
+case "IOS":
+     return MonoGamePlatform.iOS;
+case "ANDROID":
+     return MonoGamePlatform.Android;
+case "LINUX":
+     return MonoGamePlatform.Linux;
+case "OSX":
+     return MonoGamePlatform.OSX;
+case "PSM":
+     return MonoGamePlatform.PSM;
+etc.
+}`
+
+In other words, in order to compile .xnb files from your .fx files that will be able to
+run against the Windows DirectX version of MonoGame, you **MUST* use build profile that
+is **specifically called "Windows8" !!**  ... 
+either the on supplied with the project code or one you make yourself.
+
 (b) The "Windows" build configuration is used for the WindowsGL target.
 
 (c) Aside: The WindowsGL version of MonoGame is primarily intended to be a test environment. 
