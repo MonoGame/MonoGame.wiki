@@ -48,12 +48,12 @@ Look at the code on line 29 of MGEffectProcessor.cs!
 The **ContentHelper.cs** file in the ContentProcessors project reads 
 the build configuration name you are using then does this:
 
-`switch (platform.ToUpper()) <br>
+`switch (platform.ToUpper()) 
 {  
-case "WINDOWS":  <br>
-     return MonoGamePlatform.Windows;  <br>
-case "WINDOWS8":  
-     return MonoGamePlatform.Windows8;  
+case "WINDOWS":  
+     return MonoGamePlatform.Windows;    
+case "WINDOWS8":    
+     return MonoGamePlatform.Windows8;    
 case "IOS":  
      return MonoGamePlatform.iOS;  
 case "ANDROID":  
