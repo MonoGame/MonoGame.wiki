@@ -49,6 +49,7 @@ The **ContentHelper.cs** file in the ContentProcessors project reads
 the build configuration name you are using then does this:
 
 `I can't seem to get line breaks to work inside code blocks ...`
+
 switch (platform.ToUpper())    
 {     
 case "WINDOWS":     
