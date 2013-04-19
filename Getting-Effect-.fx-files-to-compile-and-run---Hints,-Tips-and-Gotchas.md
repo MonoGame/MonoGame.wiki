@@ -76,6 +76,11 @@ run against the Windows DirectX version of MonoGame, you **MUST** use build prof
 is **specifically called "Windows8" !!**  ... 
 either the one supplied with the project code or one you make yourself.
 
+At some point (which I haven't tracked down) this getting written into a registry key  
+called "MONOGAME_PLATFORM" (HKEY_CURRENT_USER/Environment/MONOGAME_PLATFORM),
+and then gets read back from that key via:
+`var platform = Environment.GetEnvironmentVariable("MONOGAME_PLATFORM", EnvironmentVariableTarget.User);`
+
 If you don't realize this, having just converted all your .fx files to run against  
 SM 4.0, when you come to compile them for DX11, you will cryptically be told:  
 "Vertex shader 'SimpleVS' must be SM 3.0 or lower!"  
