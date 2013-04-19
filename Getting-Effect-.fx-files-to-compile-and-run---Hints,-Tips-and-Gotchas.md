@@ -20,6 +20,8 @@ So if you have this error, the first thing to check is that your content process
 
 (b) For **DirectX** versions of MonoGame (eg. WinRT, Windows8) the shader model must be **SM 4.0 or higher**.
 
+(see: [https://monogame.codeplex.com/discussions/432060](https://monogame.codeplex.com/discussions/432060) )
+
 In the DirectX case it is typical for people to use the:
 
 `vs_4_0_level_9_1`
@@ -27,7 +29,7 @@ and
 `ps_4_0_level_9_1`
 
 compilation profiles, because these provide backwards compatibility for Shader Model 2 shaders.
-(see: [https://monogame.codeplex.com/discussions/432060](https://monogame.codeplex.com/discussions/432060) )
+
 
 ## (2) "Windows8" configuration == DX11 (inside the content processor)
 (a) The "Windows8" build configuration is used internally in the MonoGame content processor code to indicate compilation to target DX11.
@@ -56,4 +58,3 @@ in
 There may be other similars.
 
 (see: [https://monogame.codeplex.com/discussions/402753](https://monogame.codeplex.com/discussions/402753) )
-
