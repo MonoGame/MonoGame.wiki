@@ -73,7 +73,7 @@ etc.
 In other words, in order to compile .xnb files from your .fx files that will be able to
 run against the Windows DirectX version of MonoGame, you **MUST* use build profile that
 is **specifically called "Windows8" !!**  ... 
-either the on supplied with the project code or one you make yourself.
+either the one supplied with the project code or one you make yourself.
 
 (b) The "Windows" build configuration is used for the WindowsGL target.
 
