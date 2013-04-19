@@ -4,7 +4,7 @@
 ## (0) Aligning your version of the content processor and the runtime
 For shader .fx files, the version of the of the content processor you are using to compile your xnb files (ie. **MonoGameContentProcessors.dll**) **must be aligned** with the version of the runtime you are running your game against (ie. **MonoGame.Framework.dll**)
 
-Otherwise you may get "Wrong MGFX file version!" raised by ReadEffect() in Effect.cs when you do a **content.Load<Effect>**
+Otherwise you may get **"Wrong MGFX file version!"** raised by ReadEffect() in Effect.cs when you do a **content.Load<Effect>**
 [because the version written in to the .xnb file is not a match with the value of MGFXVersion 
 that has been put in the run time].
 
