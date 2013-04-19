@@ -29,7 +29,7 @@ and
 `ps_4_0_level_9_1`
 
 compilation profiles, because these provide backwards compatibility for Shader Model 2 shaders.
-
+(see [https://github.com/mono/MonoGame/wiki/Effects-And-Shaders](https://github.com/mono/MonoGame/wiki/Effects-And-Shaders) )
 
 ## (2) "Windows8" configuration == DX11 (inside the content processor)
 (a) The "Windows8" build configuration is used internally in the MonoGame content processor code to indicate compilation to target DX11.
