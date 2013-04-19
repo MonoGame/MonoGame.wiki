@@ -18,15 +18,18 @@ So if you have this error, the first thing to check is that your content process
 
 In the DirectX case it is typical for people to use the:
 
-vs_4_0_level_9_1
+`vs_4_0_level_9_1`
 and
-ps_4_0_level_9_1
+`ps_4_0_level_9_1`
 
 compilation profiles, because these provide backwards compatibility for Shader Model 2 shaders.
 (see: [https://monogame.codeplex.com/discussions/432060](https://monogame.codeplex.com/discussions/432060) )
 
 ## (2) "Windows8" configuration == DX11 (inside the content processor)
 (a) The "Windows8" build configuration is used internally in the MonoGame content processor code to indicate compilation to target DX11.
+
+Look at the code on line 29 of MGEffectProcessor.cs! 
+`options.DX11Profile = platform == MonoGamePlatform.Windows8 ? true : false; `
 
 (again see: [https://monogame.codeplex.com/discussions/432060](https://monogame.codeplex.com/discussions/432060) )
 
@@ -44,10 +47,9 @@ A first chance exception of type 'SharpDX.SharpDXException' occurred in SharpDX.
 Additional information: HRESULT: [0x80070057], Module: [Unknown], ApiCode: [Unknown/Unknown], Message: The parameter is incorrect.
 
 in
-new SharpDX.Direct3D11.InputLayout
+`new SharpDX.Direct3D11.InputLayout`
 
 There may be other similars.
 
 (see: [https://monogame.codeplex.com/discussions/402753](https://monogame.codeplex.com/discussions/402753) )
-
 
