@@ -75,6 +75,12 @@ run against the Windows DirectX version of MonoGame, you **MUST* use build profi
 is **specifically called "Windows8" !!**  ... 
 either the one supplied with the project code or one you make yourself.
 
+If you don't realize this, having just converted all your .fx files to run against  
+SM 4.0, when you come to compile them for DX11, you will cryptically be told:  
+"Vertex shader 'SimpleVS' must be SM 3.0 or lower!"  
+
+(And your brain says: "Ein minuten, bitter! I just specifically changed them all to SM 4.0!")
+
 (b) The "Windows" build configuration is used for the WindowsGL target.
 
 (c) Aside: The WindowsGL version of MonoGame is primarily intended to be a test environment. 
