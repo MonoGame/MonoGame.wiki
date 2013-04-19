@@ -48,6 +48,7 @@ Look at the code on line 29 of MGEffectProcessor.cs!
 The **ContentHelper.cs** file in the ContentProcessors project reads 
 the build configuration name you are using then does this:
 
+>
 `
 switch (platform.ToUpper())    
 {     
@@ -68,6 +69,7 @@ case "PSM":
 etc.     
 }      
 `
+> 
 
 In other words, in order to compile .xnb files from your .fx files that will be able to
 run against the Windows DirectX version of MonoGame, you **MUST* use build profile that
