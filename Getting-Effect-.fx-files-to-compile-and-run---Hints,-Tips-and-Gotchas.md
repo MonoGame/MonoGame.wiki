@@ -1,9 +1,13 @@
 # Summary of some gotchas and work arounds I came across in the process of transferring my effects files across to MonoGame from XNA.
 (a.k.a. things I wish I had known 3 days ago).
 
-See also these pages:
+If you are just starting look at these pages first:
+
+(0) [https://github.com/mono/MonoGame/wiki/MonoGame-Content-Processing](https://github.com/mono/MonoGame/wiki/MonoGame-Content-Processing)
+
 (1) [https://github.com/mono/MonoGame/wiki/Effects-And-Shaders](https://github.com/mono/MonoGame/wiki/Effects-And-Shaders)
 
+Then come back here for troubleshooting hints and tips.
 
 ## (0) Aligning your version of the content processor and the runtime
 For shader .fx files, the version of the of the content processor you are using to compile your xnb files (ie. **MonoGameContentProcessors.dll**) **must be aligned** with the version of the runtime you are running your game against (ie. **MonoGame.Framework.dll**)
