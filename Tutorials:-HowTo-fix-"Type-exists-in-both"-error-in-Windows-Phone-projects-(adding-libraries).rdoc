@@ -1,7 +1,7 @@
 *The Problem*
 If you manually reference the MonoGame framework from any project and try to use XNA components you will likely run into the following error:
  
-bq.  Error 1:
+  Error 1:
       The type 'Microsoft.Xna.Framework.Vector3' exists in both 
       'c:\Program Files (x86)\MonoGame\v3.0\Assemblies\WindowsPhone\x86\MonoGame.Framework.dll' and 
       'c:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\WindowsPhone\v8.0\Microsoft.Xna.Framework.dll'    
@@ -17,17 +17,18 @@ If you use the MonoGame Windows Phone 8 project template, the fix is automatical
 1: Open the “.csproj” of the project you are adding the MonoGame reference to.
 
 2: Add the following block after the <Imports> section
-<pre><code>
-<Target Name="MonoGame_RemoveXnaAssemblies" AfterTargets="ImplicitlyExpandTargetFramework">
+
+  <Target Name="MonoGame_RemoveXnaAssemblies" AfterTargets="ImplicitlyExpandTargetFramework">
     <Message Text="MonoGame - Removing XNA Assembly references!" Importance="normal" />
     <ItemGroup>
       <ReferencePath Remove="@(ReferencePath)" Condition="'%(Filename)%(Extension)'=='Microsoft.Xna.Framework.dll'" />
       <ReferencePath Remove="@(ReferencePath)" Condition="'%(Filename)%(Extension)'=='Microsoft.Xna.Framework.GamerServices.dll'" />
       <ReferencePath Remove="@(ReferencePath)" Condition="'%(Filename)%(Extension)'=='Microsoft.Xna.Framework.GamerServicesExtensions.dll'" />
       <ReferencePath Remove="@(ReferencePath)" Condition="'%(Filename)%(Extension)'=='Microsoft.Xna.Framework.Input.Touch.dll'" />
-      <ReferencePath Remove="@(ReferencePath)" Condition="'%(Filename)%(Extension)'=='Microsoft.Xna.Framework.MediaLibraryExtensions.dll'" /></ItemGroup></Target>
-
-</code></pre>
+      <ReferencePath Remove="@(ReferencePath)" Condition="'%(Filename)%(Extension)'=='Microsoft.Xna.Framework.MediaLibraryExtensions.dll'" />
+    </ItemGroup>
+  </Target>
+  
 
 All this does (as explained above) is tell the MSBuild task to ignore the Microsoft XNA reference libraries during the build so that only the MonoGame versions exist.
 
@@ -52,9 +53,10 @@ Be aware of this if you decide to go solo (see example below)
 
 *Final Example*
 Just to finish this post off and as a sanity check to ensure you got it right, here’s an example project file with the above section included:
-<pre><code>
-<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+
+
+  <?xml version="1.0" encoding="utf-8"?>
+  <Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
@@ -156,6 +158,4 @@ Just to finish this post off and as a sanity check to ensure you got it right, h
   <Target Name="AfterBuild">
   </Target>
   -->
-</Project>
-
-</code></pre>
+  </Project>
