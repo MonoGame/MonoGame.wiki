@@ -1,4 +1,4 @@
-# The Problem
+**The Problem
 If you manually reference the MonoGame framework from any project and try to use XNA components you will likely run into the following error:
 
 > Error 1:
@@ -11,7 +11,7 @@ The compiler is basically stating there are two versions of the class used (in t
 ***
 
 
-# Solving this
+**Solving this
 If you use the MonoGame Windows Phone 8 project template, the fix is automatically applied for you but if you create your own projects and / or create libraries / components to your project that require the “MonoGame.Framework” referenced assembly then you will need to apply the fix manually, read on.
 
 1: Open the “.csproj” of the project you are adding the MonoGame reference to.
@@ -37,7 +37,7 @@ Ensure you do this for any project in your solution that references the MonoGame
 ***
 
 
-# One other thing
+**One other thing
 Another thing to note if you build your game project manually instead of using the MonoGame Windows Phone 8 template (some people just like it that way) is that there is some other additional configuration included you should be aware of, this revolves round the target platform used for builds.
 
 * If you are targeting the emulator, then the “x86” versions of the assemblies are used to build the project.
@@ -50,7 +50,7 @@ Be aware of this if you decide to go solo (see example below)
 ***
 
 
-# Final Example
+**Final Example
 Just to finish this post off and as a sanity check to ensure you got it right, here’s an example project file with the above section included:
 <pre><code>
 <?xml version="1.0" encoding="utf-8"?>
