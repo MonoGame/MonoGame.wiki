@@ -80,7 +80,7 @@ Next you need to push your local changes back to the github repository, called t
 
 `git push origin develop`
 
-The final push will set your origin's develop3d branch in sync with the main repository's develop3d branch. Once you are here, make sure that you update your working copies by dumping them in the trash and doing a fresh checkout of your **origin/develop3d** branch.
+The final push will set your origin's develop branch in sync with the main repository's develop branch. Once you are here, make sure that you update your working copies by dumping them in the trash and doing a fresh checkout of your **origin/develop** branch.
 
 ### In Case Of Emergency
 
