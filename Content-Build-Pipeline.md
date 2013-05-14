@@ -102,11 +102,11 @@ WMA (for Windows 8, Windows Phone 8 and Windows DirectX11) should not be an issu
 We should support creation of the following music formats in our content build pipeline:
 
 * iOS: Support creation of AAC via host-provided APIs.
-* Android: Support creation of AAC via host-provided APIs and OGG (via a .NET wrapper of the OGG encoder API?).
+* Android: Support creation of AAC via host-provided APIs and OGG.
 * Windows (8, Phone 8, DirectX 11): Support creation of WMA via host-provided APIs.
 * Mac OS X: Support creation of AAC via host-provided APIs.
-* Linux: Support creation of OGG (via a .NET wrapper of the OGG encoder API?).
-* PSM: Is music supported yet?
+* Linux: Support creation of OGG.
+* PSM: According to the PSM site, the PSM runtime supports MP3 playback (1 or 2 ch, 44100 or 48000 Hz, 128-320- kbps).
 
 We can still import WAV (Windows/OS X/Linux), MP3 (Windows/OS X) and WMA (Windows) using OS-provided APIs as the OS provides the decoders.  Linux gets the short end of the straw as the OS provides no encoders or decoders, so import and export options are quite limited, most likely down to MonoGame providing a WAV decoder.
 
@@ -115,6 +115,17 @@ In all cases, we allow playback of all formats supported by the platform, and th
 Adding support for passing through a ready made song would be simple. For this, we do not need to worry about encoders or decoders either. It will have to be a format the target platform supports, but that will be trivial to enforce. It also puts the onus for licensing on the developer and keeps us liability free.
 
 The main point here is that we don't prevent the developer from using license-encumbered formats, but at the same time we don't help or promote the developer potentially getting into a sticky licensing situation. MP3 is the only format I know of that has licensing on distribution of encoded files. The other format licensing issues are with us distributing encoders and decoders.
+
+## Sound Effects
+
+According to the PSM dev portal, PSM supports playback of sound effects with the following parameters:
+
+* Num Channels : 1 / 2
+* Sampling Rate : 22050 / 44100 Hz
+* Sampling Bit Depth : 16bit only
+* Linear PCM only
+
+The SoundEffectProcessor should enforce these restrictions when building content for PSM.
 
 ## Texture Compression
 
