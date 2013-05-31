@@ -7,15 +7,15 @@ https://developer.apple.com/downloads/index.action
 
 2. Go to http://monodevelop.com/
 <br/>-From main page click on Download button->Choose MacOSX
-<br/>-At the time of this writing the lastest stable version is MonoDevelop 2.8.2 so download that package (.dmg file) and if you see any other required packages, which as of right now is Mono 2.10.5 + GTK#, click on the download link, you will be taken to a new page.
+<br/>-At the time of this writing the lastest stable version is MonoDevelop 4.0.8 so download that package (.dmg file) and if you see any other required packages, which as of right now is Mono 2.10.11 + GTK#, click on the download link, you will be taken to a new page.
 <br/>-"Select Platform:" MacOSX
 <br/>-"Download Mono for MacOSX:" Click on the SDK link and download that .dmg file
 
 3. Install the MonoFramework by double clicking on the .dmg file which right now is 
-MonoFramework-MDK-2.10.6_1.macos10.xamarin.x86.dmg
+MonoFramework-MDK-2.10.11.macos10.xamarin.x86.dmg
 <br/>-This launches installer, leave all default values, keep hitting Continue button then finally Install button, close when done.
 
-4. Install MonoDevelop by double clicking its .dmg file which right now is MonoDevelop-2.8.2.dmg
+4. Install MonoDevelop by double clicking its .dmg file which right now is XamarinStudio-4.0.8.dmg
 <br/>-Drag MonoDevelop icon into applications. Hit replace if upgrading from an older version. Wait till it's finished processing then close that window.
 
 5. Install the MonoMac plug in, by running MonoDevelop from Applications
