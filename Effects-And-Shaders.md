@@ -2,7 +2,7 @@
 
 A core element of Microsoft XNA is the effect system which is used for all rendering.
 
-For MonoGame we have the burden of supporting stock and custom effects for desktop GLSL, mobile GLSL, DirectX HLSL, and custom formats like that of the PlayStation Suite.  There currently is no effect system or shader language that supports all the platforms we require forcing us to build a new custom effect system.
+For MonoGame we have the burden of supporting stock and custom effects for desktop GLSL, mobile GLSL, DirectX HLSL, and custom formats like that of the PlayStation Mobile.  There currently is no effect system or shader language that supports all the platforms we require forcing us to build a new custom effect system.
 
 # MGFX
 MGFX is MonoGame's own "FX" runtime and tools which with the following core goals:
@@ -13,8 +13,12 @@ MGFX is MonoGame's own "FX" runtime and tools which with the following core goal
 * Be cross-platform and support multiple shader languages and bytecodes.
 * Easy to extend for future platforms and features.
 
+
+### PlayStation Mobile
+The PSM platform uses neither GLSL or HLSL and instead has a custom shader system of its own which MGFX does not support at this time. For this reason custom effects require PSM specific coding to function.  The stock effects in PSM are limited in functionality and still in development.
+
 # Stock Effects
-The following stock effects in MonoGame and fully supported on all current platforms:
+The following stock effects in MonoGame and fully supported on current platforms:
 
 * BasicEffect
 * AlphaTestEffect
