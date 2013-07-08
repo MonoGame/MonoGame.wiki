@@ -45,7 +45,7 @@ for (int i = 0; i < 100; ++i)
 ```
 
 ## Single line property statements
-Single line property statements can have braces that begin and end on the same line. This should only be used for simple property statements.
+Single line property statements can have braces that begin and end on the same line. This should only be used for simple property statements.  Add a single space before and after the braces.
 ```
 public class Foo
 {
@@ -108,6 +108,7 @@ The // (two slashes) style of comment tags should be used in most situations. Wh
 
 ## Spacing
 Spaces improve readability by decreasing code density. Here are some guidelines for the use of space characters within code:
+
 Do use a single space after a comma between function arguments.
 ```
 Console.In.Read(myChar, 0, 1);  // Right
@@ -133,10 +134,20 @@ Do use a single space before flow control statements
 while (x == y)                  // Right
 while(x==y)                     // Wrong
 ```
-Do use a single space before and after comparison operators
+Do use a single space before and after binary operators
 ```
 if (x == y)                     // Right
 if (x==y)                       // Wrong
+```
+Do not use a space between a unary operator and the operand
+```
+++i;                            // Right
+++ i;                           // Wrong
+```
+Do not use a space before a semi-colon. Do use a space after a semi-colon if there is more on the same line
+```
+for (int i = 0; i < 100; ++i)   // Right
+for (int i=0 ; i<100 ; ++i)     // Wrong
 ```
 
 ## Naming
@@ -152,8 +163,8 @@ Follow all .NET Framework Design Guidelines for both internal and external membe
 The reasons to extend the public rules (no Hungarian, underscore prefix for member variables, etc.) is to produce a consistent source code appearance. In addition a goal is to have clean readable source. Code legibility should be a primary goal.
 
 ## File Organization
-* Source files should contain only one public type, although multiple internal classes are allowed if required
-* Source files should be given the name of the public class in the file
+* Source files should contain only one public type, although multiple internal types are permitted if required
+* Source files should be given the name of the public type in the file
 * Directory names should follow the namespace for the class after `Framework`. For example, I would expect to find the public class `Microsoft.Xna.Framework.Graphics.GraphicsDevice` in **MonoGame.Framework\Graphics\GraphicsDevice.cs**
 * Class members should be grouped logically, and encapsulated into regions (Fields, Constructors, Properties, Events, Methods, Private interface implementations, Nested types)
 * Using statements should be before the namespace declaration.
