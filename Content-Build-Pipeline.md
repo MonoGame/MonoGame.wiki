@@ -23,7 +23,8 @@ Tom
 * ~~Build infrastructure~~
 * ~~Command-line tool~~
 * ~~[Command file for MGCB](https://github.com/mono/MonoGame/issues/1211)~~
-* Visual Studio Integration of MGCB.
+* ~~Visual Studio Integration of MGCB.~~
+* Effect Importer/Processor/Writer.
 
 Ray
 * ~~[Texture importers/processors](https://github.com/mono/MonoGame/issues/1214)~~.
