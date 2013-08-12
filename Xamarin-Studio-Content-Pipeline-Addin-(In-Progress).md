@@ -23,7 +23,20 @@ For other content you will need to use XNA. In addition the ability to add a Con
 
 In order to target a specific platform you will need to change the MonoGame Build options. You can do this by Right Clicking on the Content project and selecting Options. You will see the MonoGame Build tab in the list of available tabs. 
 
-The MonoGame Platform drop down contains all the platforms that are available, you will need to select the platform you are working on for the pipeline to generate the correctly formatted content. For example for iOS textures are compressed using PVRTC rather than DXT, this allows those textures to be loaded directly into the GPU, this saves on load time and GPU memory. The following grid will give you an idea of what formats are used.
+The MonoGame Platform drop down contains all the platforms that are available, you will need to select the platform you are working on for the pipeline to generate the correctly formatted content. For example for iOS textures are compressed using PVRTC rather than DXT, this allows those textures to be loaded directly into the GPU, this saves on load time and GPU memory. 
+
+The platform selection is "per configuration" so you can add multiple configs for each platform. That said allot of platforms share the same formats so its possible to double up and reuse assets between platforms that match.
+
+### Texture Support
+
+The following Image formats are supported on all platforms
+
+* png
+* bmp
+
+When compiling a texture the there are a few properties that you can set to change on the TextureProcessor. The most important one is the TextureFormat, this has 3 possible values Color, DXTCompressed, Compressed. The default is Compressed. When this option is set the pipeline will automatically attempt to compress the texture using a format specific to the platform you are compiling for. As mentioned earlier in the case of iOS this format is PVRTC, however there are some restrictions on its use. In the case of PVRTC textures MUST be power of 2 and square (i.e width == height). If the pipeline cannot compress the texture it will fall back to Color. 
+
+Another property is ForcePowerOfTwo, if this is set to true your texture will be automatically resized to be a power of 2. The following grid will give you an idea of which compression formats are used on each platform. 
 
 <table>
     <tr>
@@ -39,7 +52,25 @@ The MonoGame Platform drop down contains all the platforms that are available, y
       <td>yes</td>
    </td>
    <tr>
-      <td>Windows</td>
+      <td>Windows 8</td>
+      <td>DXT</td>
+      <td>yes</td>
+      <td>no</td>
+   </td>
+   <tr>
+      <td>Windows Phone 8</td>
+      <td>DXT</td>
+      <td>yes</td>
+      <td>no</td>
+   </td>
+   <tr>
+      <td>Windows (DirectX)</td>
+      <td>DXT</td>
+      <td>yes</td>
+      <td>no</td>
+   </td>
+   <tr>
+      <td>Windows (OpenGL)</td>
       <td>DXT</td>
       <td>yes</td>
       <td>no</td>
@@ -63,13 +94,4 @@ The MonoGame Platform drop down contains all the platforms that are available, y
       <td>no</td>
    </td>
 </table>
-
-The platform selection is "per configuration" so you can add multiple configs for each platform. As you can see from the grid allot of platforms shared the same compression so its possible to double up and reuse assets between platforms that match.
-
-### Texture Support
-
-The following Image formats are supported on all platforms
-
-* png
-* bmp
 
