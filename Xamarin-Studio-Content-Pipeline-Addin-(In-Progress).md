@@ -43,7 +43,7 @@ Another property is ForcePowerOfTwo, if this is set to true your texture will be
         <th>Platform</th>
         <th>Texture Compression</th>
         <th>Power of 2 required</th>
-        <th>Must be square</th>
+        <th>width == height</th>
     </tr>
    <tr>
       <td>iOS</td>
