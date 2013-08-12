@@ -36,7 +36,7 @@ The following Image formats are supported on all platforms
 
 When compiling a texture the there are a few properties that you can set to change on the TextureProcessor. The most important one is the TextureFormat, this has 3 possible values Color, DXTCompressed, Compressed. The default is Compressed. When this option is set the pipeline will automatically attempt to compress the texture using a format specific to the platform you are compiling for. As mentioned earlier in the case of iOS this format is PVRTC, however there are some restrictions on its use. In the case of PVRTC textures MUST be power of 2 and square (i.e width == height). If the pipeline cannot compress the texture it will fall back to Color. 
 
-Another property is ForcePowerOfTwo, if this is set to true your texture will be automatically resized to be a power of 2. The following grid will give you an idea of which compression formats are used on each platform. 
+Another property is ResizeToPowerOfTwo, if this is set to true your texture will be automatically resized to be a power of 2. The following grid will give you an idea of which compression formats are used on each platform. 
 
 <table>
     <tr>
@@ -94,4 +94,13 @@ Another property is ForcePowerOfTwo, if this is set to true your texture will be
       <td>no</td>
    </td>
 </table>
+
+## SpriteFont Support
+
+Font support works slightly differently than is does on XNA. Firstly and most importantly the font does not need to be installed on the target system. However the font DOES need to exist in the same directory as the .spritefont file. Supported font formats are as follows
+
+* .ttf
+* .otf
+
+In fact any font type supported by FreeType should work, however the Addin is limited to only picking up known working font types. 
 
