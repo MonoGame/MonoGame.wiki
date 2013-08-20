@@ -1,5 +1,5 @@
 ## Introduction
-MonoGame like Microsoft XNA depends game content being processed at build time to an optimal format for runtime use.
+MonoGame like Microsoft XNA depends on game content being processed at build time into an optimal format for runtime use.
 
 The process requires some hand editing of your game project and some simple changes to your content project.
 
