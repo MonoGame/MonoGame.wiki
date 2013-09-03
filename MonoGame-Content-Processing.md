@@ -8,6 +8,7 @@ The following are the system requirements for building content for all MonoGame 
 
   * Windows XP w/SP2, Windows Vista, Windows 7, Windows 8.
   * Visual C# 2010 Express or Pro.
+  * [Windows Phone SDK 7.1](http://go.microsoft.com/fwlink/?LinkID=226694) (NOTE: Ensure that you install the Windows Phone SDK 7.1.1 Update shown below.)
   * [Windows Phone SDK 7.1.1](http://www.microsoft.com/en-us/download/details.aspx?id=29233) (**older XNA versions do not work!**)
 
 ### Linux and OSX
