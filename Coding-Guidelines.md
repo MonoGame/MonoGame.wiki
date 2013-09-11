@@ -160,6 +160,7 @@ Follow all .NET Framework Design Guidelines for both internal and external membe
 * Do use PascalCasing for function, property, event, and class names (all words initial uppercase)
 * Do prefix interfaces names with “I”
 * Do not prefix enums, classes, or delegates with any letter
+
 The reasons to extend the public rules (no Hungarian, underscore prefix for member variables, etc.) is to produce a consistent source code appearance. In addition a goal is to have clean readable source. Code legibility should be a primary goal.
 
 ## File Organization
