@@ -18,8 +18,10 @@ At the moment the Addin only compiles the following content
 
 * Textures
 * SpriteFonts
+* SoundEffect
+* Song
 
-For other content you will need to use XNA. In addition the ability to add a Content project to a MonoGame project is not yet supported. So for now the best way to work is to link to the .xnb files produced by the Content Project. 
+For other content you will need to use XNA. In addition the ability to add a Content project to a MonoGame project is **NOT** yet supported. So for now the best way to work is to **link** to the .xnb files produced by the Content Project. 
 
 In order to target a specific platform you will need to change the MonoGame Build options. You can do this by Right Clicking on the Content project and selecting Options. You will see the MonoGame Build tab in the list of available tabs. 
 
@@ -34,7 +36,7 @@ The following Image formats are supported on all platforms
 * png
 * bmp
 
-When compiling a texture the there are a few properties that you can set to change on the TextureProcessor. The most important one is the TextureFormat, this has 3 possible values Color, DXTCompressed, Compressed. The default is Compressed. When this option is set the pipeline will automatically attempt to compress the texture using a format specific to the platform you are compiling for. As mentioned earlier in the case of iOS this format is PVRTC, however there are some restrictions on its use. In the case of PVRTC textures MUST be power of 2 and square (i.e width == height). If the pipeline cannot compress the texture it will fall back to Color. 
+When compiling a texture the there are a few properties that you can set to change on the TextureProcessor. The most important one is the TextureFormat, this has 3 possible values Color, DXTCompressed, Compressed. The default is Compressed. When this option is set the pipeline will automatically attempt to compress the texture using a format specific to the platform you are compiling for. As mentioned earlier in the case of iOS this format is PVRTC, however there are some restrictions on its use. In the case of PVRTC textures **MUST** be power of 2 and square (i.e width == height). If the pipeline cannot compress the texture it will fall back to Color. 
 
 Another property is ResizeToPowerOfTwo, if this is set to true your texture will be automatically resized to be a power of 2. The following grid will give you an idea of which compression formats are used on each platform. 
 
@@ -97,10 +99,11 @@ Another property is ResizeToPowerOfTwo, if this is set to true your texture will
 
 ## SpriteFont Support
 
-Font support works slightly differently than is does on XNA. Firstly and most importantly the font does not need to be installed on the target system. However the font DOES need to exist in the same directory as the .spritefont file. Supported font formats are as follows
+Font support works in a similar way to XNA on Windows, in that it will take the FontName from the file and look that font up in the System Fonts, to use this functionality you will need to install the font. However this will probably not work on a Mac. So we have also included a fallback, you can place the font file in the same directory as the .spritefont and the processor will attempt to locate that font from the FontName in the the .spritefont file. So if you are using Arial, the processor will look for an Arial.ttf in the same directory as the .spritefont and use that. If you want to use this functionality you will need to use the Font filename without the extension rather than its 'display' name. A good example of this is 'Arial Bold' who's font filename is arailb.ttf, to use Arial Bold on a mac you would need to use 'arialb' as the FontName in the .spritefont and place the matching .ttf file in the same directory as the .spritefont (or in /Library/Fonts).
+
+Supported font formats are as follows
 
 * .ttf
 * .otf
 
-In fact any font type supported by FreeType should work, however the Addin is limited to only picking up known working font types. 
-
+In fact any font type supported by FreeType should work, however the Addin is limited to only picking up known working font types. The font processor will pack the gyphs into the smalest possible area just a XNA does, so no space is wasted.
