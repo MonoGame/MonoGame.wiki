@@ -21,8 +21,6 @@ At the moment the Addin only compiles the following content
 
 * Textures
 * SpriteFonts
-* SoundEffect
-* Song
 
 For other content you will need to use XNA. In addition the ability to add a Content project to a MonoGame project is **NOT** yet supported. So for now the best way to work is to **link** to the .xnb files produced by the Content Project. 
 
