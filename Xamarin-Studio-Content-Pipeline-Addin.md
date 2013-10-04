@@ -15,6 +15,8 @@ Make sure you are running the latest stable Xamarin Studio.
 3. On the first page click the "Install from File" button and select the .mpack you downloaded in step 1.
 4. Close the Dialog and Restart Xamarin Studio
 
+Now you should see a "MonoGame Content" project is available. Just create a new project  :)
+
 ## Using the Content Pipeline
 
 At the moment the Addin only compiles the following content
