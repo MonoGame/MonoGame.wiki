@@ -109,4 +109,4 @@ Supported font formats are as follows
 * .ttf
 * .otf
 
-In fact any font type supported by FreeType should work, however the Addin is limited to only picking up known working font types. The font processor will pack the gyphs into the smalest possible area just a XNA does, so no space is wasted.
+In fact any font type supported by FreeType should work, however the Addin is limited to only picking up known working font types. The font processor will pack the glyphs into the smallest possible area just a XNA does, so no space is wasted.
