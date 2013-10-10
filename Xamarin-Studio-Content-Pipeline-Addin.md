@@ -1,20 +1,23 @@
-For those of you not working on a Windows machine, or not those not wanting to install XNA Game Studio. There is now an Addin for Xamarin Studio which will allow you to build certain content types on Windows and Mac. 
+For those of you not working on a Windows machine, or not those not wanting to install XNA Game Studio. There is now an Addin for Xamarin Studio/MonoDevelop which will allow you to build certain content types on Windows and Mac. 
+
+NOTE: You will need to latest MononDevelop 4.x for this to work on linux. Older versions are not supported because we rely on some of the newer features of MonoDevelop.
 
 ## Installing the Addin
 
-Make sure you are running the latest stable Xamarin Studio.
+Make sure you are running the latest stable Xamarin Studio (or MonoDevelop from Git)
 
 1. Download the appropriate Addin for your operating system 
     * Mac - [MonoDevelop.MonoGameContent_3.0.0.mpack](http://build.monogame.net/job/develop-mac/lastSuccessfulBuild/artifact/IDE/MonoDevelop/MonoDevelop.MonoGameContent_3.0.0.mpack)
     * Windows - [MonoDevelop.MonoGameContent_3.0.0.mpack](http://build.monogame.net/job/develop-win/lastSuccessfulBuild/artifact/IDE/MonoDevelop/Windows/MonoDevelop.MonoGameContent_3.0.0.mpack)
     * Linux - [MonoDevelop.MonoGameContent_3.0.0.mpack](http://build.monogame.net/job/develop-win/lastSuccessfulBuild/artifact/IDE/MonoDevelop/Linux/MonoDevelop.MonoGameContent_3.0.0.mpack)
 
-2. In Xamarin Studio 
+2. In Xamarin Studio/MonoDevelop
    * On Mac, click Xamarin Studio->Add-in Manager
    * On Windows click Tools->Add-in Manager
+   * On Linux click Tools->Add-in Manager
 
 3. On the first page click the "Install from File" button and select the .mpack you downloaded in step 1.
-4. Close the Dialog and Restart Xamarin Studio
+4. Close the Dialog and Restart Xamarin Studio/MonoDevelop
 
 Now you should see a "MonoGame Content" project is available. Just create a new project  :)
 
