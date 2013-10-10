@@ -6,7 +6,8 @@ Make sure you are running the latest stable Xamarin Studio.
 
 1. Download the appropriate Addin for your operating system 
     * Mac - [MonoDevelop.MonoGameContent_3.0.0.mpack](http://build.monogame.net/job/develop-mac/lastSuccessfulBuild/artifact/IDE/MonoDevelop/MonoDevelop.MonoGameContent_3.0.0.mpack)
-    * Windows - [MonoDevelop.MonoGameContent_3.0.0.mpack](http://build.monogame.net/job/develop-win/lastSuccessfulBuild/artifact/IDE/MonoDevelop/MonoDevelop.MonoGameContent_3.0.0.mpack)
+    * Windows - [MonoDevelop.MonoGameContent_3.0.0.mpack](http://build.monogame.net/job/develop-win/lastSuccessfulBuild/artifact/IDE/MonoDevelop/Windows/MonoDevelop.MonoGameContent_3.0.0.mpack)
+    * Linux - [MonoDevelop.MonoGameContent_3.0.0.mpack](http://build.monogame.net/job/develop-win/lastSuccessfulBuild/artifact/IDE/MonoDevelop/Linux/MonoDevelop.MonoGameContent_3.0.0.mpack)
 
 2. In Xamarin Studio 
    * On Mac, click Xamarin Studio->Add-in Manager
