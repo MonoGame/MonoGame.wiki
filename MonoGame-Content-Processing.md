@@ -93,7 +93,8 @@ You should use a standard Microsoft XNA Content Project for MonoGame content.
 
 In the content project you need to add a reference to the 'MonoGame.ContentPipeline.Processors' assembly which contains all the platform specific content processors. (This will be in C:\Program Files (x86)\MSBuild\MonoGame\v3.0\MonoGameContentProcessors.dll if you installed the binary) You then select the correct MonoGame version of the XNA content processors you're already using.
 
-Note these processors will fall thru to normal XNA behavior if you're not building for MonoGame, so its safe to use them in your Xbox or Windows Phone projects as well. 
+Note these processors will fall thru to normal XNA behavior if you're not building for MonoGame, so its safe to use them in your Xbox or Windows Phone projects as well. However also note that if you are using the content project from different c# projects at the same time you need to 'Rebuild' when you switch otherwise the content project will not regenerate all the files when it needs to.
+
 
 ## Content Processors
 The following is a list of the specialized MonoGame content processors and details on their use.
