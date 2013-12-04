@@ -19,7 +19,7 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 # [[GIT'ing Started with git]]
 
 == External Tutorials ==
-
+# [http://jaquadro.com/2013/09/monogame-hello-world-on-mac-os-x-and-xamarin-studio/ Installing MonoGame on MacOS with Xamarin Studio]
 # [http://blogs.msdn.com/b/tarawalker MonoGame and Windows 8 (3 Parts)]
 # [http://ertayshashko.wordpress.com/2012/12/18/developing-2d-games-for-windows-8-using-monogame-part-onepreparation MonoGame for Windows 8]
 # [http://blog.roboblob.com/2013/07/27/solving-resolution-independent-rendering-and-2d-camera-using-monogame/ Solving Resolution Independent Rendering and 2D Camera using Monogame]
