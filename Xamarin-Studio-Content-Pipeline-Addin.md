@@ -1,6 +1,6 @@
 For those of you not working on a Windows machine, or not those not wanting to install XNA Game Studio. There is now an Addin for Xamarin Studio/MonoDevelop which will allow you to build certain content types on Windows and Mac. 
 
-NOTE: You will need to latest MononDevelop 4.x for this to work on linux. Older versions are not supported because we rely on some of the newer features of MonoDevelop.
+NOTE: You will need to latest MonoDevelop 4.x for this to work on linux. Older versions are not supported because we rely on some of the newer features of MonoDevelop.
 
 ## Installing the Addin
 
