@@ -128,6 +128,24 @@ According to the PSM dev portal, PSM supports playback of sound effects with the
 
 The SoundEffectProcessor should enforce these restrictions when building content for PSM.
 
+Song and sound effect importing and processing on Linux and to a lesser extent on Mac OS X will require the use of the [SoX](http://sox.sourceforge.net/) tool.
+
+### Install instructions for SoX
+
+#### Ubuntu
+
+From a terminal, enter the following command:
+`sudo apt-get install sox`
+
+#### Mac OS X
+
+If you haven't already got MacPorts, install it from the [MacPorts](http://www.digitaledgesw.com/node/31) home page.
+
+From a terminal, enter the following command:
+`sudo port install sox`
+
+There may need to be something done to set the Path environment variable so the pipeline can see it.  See [Mac OS X Global Environment Variables](http://www.digitaledgesw.com/node/31).
+
 ## Texture Compression
 
 ### Android
@@ -137,4 +155,4 @@ To generate ATITC textures, we may require the user to supply their own compress
 ### Linux
 
 On Linux platforms, we may come across this issue where S3TC (DXT1,3,5) support requires extra packages to be installed by the user.
-[Psychonauts (and other games) needs GL_EXT_texture_compression_s3tc](https://ask.fedoraproject.org/question/9136/psychonauts-and-other-games-needs-gl_ext_texture_compression_s3tc/)
+See [Psychonauts (and other games) need GL_EXT_texture_compression_s3tc](https://ask.fedoraproject.org/question/9136/psychonauts-and-other-games-needs-gl_ext_texture_compression_s3tc/)
