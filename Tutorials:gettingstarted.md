@@ -21,7 +21,7 @@ If you want to target Windows RT or Windows Phone 8 you will need
 * Visual Studio 2012 for Windows 8 or Better
 * Windows Phone 8 SDK
 
-There is a requirement for XNA Game studio to allow you to compile content into .xnb format, this can be done using the Windows Phone SDK's but if you are using or plan to use custom shaders you will need the XNA tool chain as the Windows Phone SDK's do not support shaders. 
+There is a requirement for XNA Game Studio to allow you to compile content into .xnb format. This can be done using the Windows Phone SDKs, but if you are using or plan to use custom shaders you will need the XNA tool chain as the Windows Phone SDKs do not support shaders.
 
 ### Mac OS
 
