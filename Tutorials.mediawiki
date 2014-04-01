@@ -2,27 +2,27 @@
 
 If you're new to MonoGame then you've come to the right place.  This section will give you information about everything you need to know to work with MonoGame.  If you see anything missing, please feel free to help contribute.
 
-== Getting Started ==
-
-# [[Tutorials:GettingStarted|Getting Started]]
-
 == Tutorials ==
 
-# [[Tutorials:Prerequisites|Installing Prerequisites on Windows]]
-# [[Tutorials:Installing Prerequisites on MacOS for MonoMac Project|Installing Prerequisites on MacOS for MonoMac Project]]
-# [[Tutorials:Installing Prerequisites on Linux|Installing Prerequisites on Linux]]
-# [[Tutorials:Getting Started Guide Linux|Getting Started Guide Linux]]
-# [[Tutorials:Creating a Game class|Creating a Game class]]
-# [[Tutorials:Full guide to porting Windows XNA game to MacOS|Full guide to porting Windows XNA game to MacOS]]
-# [[Tutorials:Making use of the new Gamepad functionality on Windows Linux OSX|Making use of the new Gamepad functionality on Windows/Linux/OSX]]
-# [[Tutorials:Android Development Series|Android Development Series]]
-# [[GIT'ing Started with git]]
+# [[Tutorials: Getting Started|Getting Started]]
+# [[Tutorials: Getting Started Guide Linux|Getting Started Guide Linux]]
+# [[Tutorials: Installing Prerequisites on Windows|Installing Prerequisites on Windows]]
+# [[Tutorials: Installing Prerequisites on MacOS for MonoMac Project|Installing Prerequisites on MacOS for MonoMac Project]]
+# [[Tutorials: Installing Prerequisites on Linux|Installing Prerequisites on Linux]]
+# [[Tutorials: Creating a Game Class|Creating a Game Class]]
+# [[Tutorials: Making Use of the New Gamepad Functionality on Windows Linux OSX|Making Use of the New Gamepad Functionality on Windows/Linux/OSX]]
+# [[Tutorials: GIT'ing Started With Git|GIT'ing Started With Git]]
 
 == External Tutorials ==
-# Getting Started: [http://jaquadro.com/2013/09/monogame-hello-world-on-mac-os-x-and-xamarin-studio/ Installing MonoGame on MacOS with Xamarin Studio]
+# [http://jaquadro.com/2013/09/monogame-hello-world-on-mac-os-x-and-xamarin-studio/ Installing MonoGame on MacOS with Xamarin Studio]
 # [http://blogs.msdn.com/b/tarawalker MonoGame and Windows 8 (3 Parts)]
 # [http://ertayshashko.wordpress.com/2012/12/18/developing-2d-games-for-windows-8-using-monogame-part-onepreparation MonoGame for Windows 8]
 # [http://blog.roboblob.com/2013/07/27/solving-resolution-independent-rendering-and-2d-camera-using-monogame/ Solving Resolution Independent Rendering and 2D Camera using Monogame]
+# [http://www.facepuncher.com/blogs/10parameters/?p=32 Porting Windows XNA Game to MacOS]
+
+== Android Development Series ==
+# [http://www.youtube.com/watch?v=hF0sm5KGPPM Converting a Windows Phone 7 XNA Sample]
+# [http://www.youtube.com/watch?v=Er49EFxIAb8 Setting up a Hardware Accelerated Emulator]
 
 === JMA Web Technologies Tutorials ===
 # [http://www.jmawebtechnologies.com/company-blog/april-2012/porting-an-xna-windows-phone-game-to-android XNA to Android]
