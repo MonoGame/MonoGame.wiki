@@ -14,15 +14,11 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 # [[Tutorials: GIT'ing Started With Git|GIT'ing Started With Git]]
 
 == External Tutorials ==
-# [http://jaquadro.com/2013/09/monogame-hello-world-on-mac-os-x-and-xamarin-studio/ Installing MonoGame on MacOS with Xamarin Studio]
-# [http://blogs.msdn.com/b/tarawalker MonoGame and Windows 8 (3 Parts)]
-# [http://ertayshashko.wordpress.com/2012/12/18/developing-2d-games-for-windows-8-using-monogame-part-onepreparation MonoGame for Windows 8]
-# [http://blog.roboblob.com/2013/07/27/solving-resolution-independent-rendering-and-2d-camera-using-monogame/ Solving Resolution Independent Rendering and 2D Camera using Monogame]
-# [http://www.facepuncher.com/blogs/10parameters/?p=32 Porting Windows XNA Game to MacOS]
-
-== Android Development Series ==
-# [http://www.youtube.com/watch?v=hF0sm5KGPPM Converting a Windows Phone 7 XNA Sample]
-# [http://www.youtube.com/watch?v=Er49EFxIAb8 Setting up a Hardware Accelerated Emulator]
+# [http://jaquadro.com/2013/09/monogame-hello-world-on-mac-os-x-and-xamarin-studio/ MonoGame "Hello World" on Mac OS X and Xamarin Studio]
+# [http://blogs.msdn.com/b/tarawalker/archive/2012/12/04/windows-8-game-development-using-c-xna-and-monogame-3-0-building-a-shooter-game-walkthrough-part-1-overview-installation-monogame-3-0-project-creation.aspx Windows 8 Shooter Game Series (part 1 of 6)]
+# [http://ertayshashko.wordpress.com/2012/12/18/developing-2d-games-for-windows-8-using-monogame-part-onepreparation Windows 8 2D Game Series (part 1 of 4)]
+# [http://blog.roboblob.com/2013/07/27/solving-resolution-independent-rendering-and-2d-camera-using-monogame/ Solving Resolution Independent Rendering and 2D Camera Using Monogame]
+# [http://www.facepuncher.com/blogs/10parameters/?p=32 Porting Your Windows XNA Game to MacOS Series (part 1 of 4)]
 
 === JMA Web Technologies Tutorials ===
 # [http://www.jmawebtechnologies.com/company-blog/april-2012/porting-an-xna-windows-phone-game-to-android XNA to Android]
@@ -31,7 +27,8 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 # [http://www.jmawebtechnologies.com/company-blog/april-2012/in-app-purchase-monogame-ios iOS In App Purchase]
 # [http://www.jmawebtechnologies.com/company-blog/june-2012/monogame-ios-social-networking iOS Social Networking]
 
-== Android Tutorials ==
+=== Android Tutorials ===
 
-=== Handling Multiple Screen Resolutions ===
-# [http://infinitespace-studios.co.uk/2012/07/19/handling-multiple-screen-resolutions-in-monogame-for-android-part-1/] 
+# [http://www.youtube.com/watch?v=hF0sm5KGPPM Converting a Windows Phone 7 XNA Sample]
+# [http://www.youtube.com/watch?v=Er49EFxIAb8 Setting up a Hardware Accelerated Emulator]
+# [http://infinitespace-studios.co.uk/2012/07/19/handling-multiple-screen-resolutions-in-monogame-for-android-part-1/ Handling Multiple Screen Resolutions Series (part 1 of ?)] 
