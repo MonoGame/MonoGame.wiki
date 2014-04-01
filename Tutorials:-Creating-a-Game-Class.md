@@ -16,7 +16,7 @@ namespace MyGame
         GraphicsDeviceManager graphics;
         SpriteBatch spriteBatch;
 
-        public Game1()
+        public MyGame()
         {
             graphics = new GraphicsDeviceManager(this);
             Content.RootDirectory = "Content";
@@ -131,12 +131,12 @@ namespace Microsoft.Xna.Samples.Draw2D
     [Register("AppDelegate")]
     class Program : UIApplicationDelegate 
     {
-        private Game1 game;
+        private MyGame game;
 
         public override void FinishedLaunching(UIApplication app)
         {
             // Fun begins..
-            game = new Game1();
+            game = new MyGame();
             game.Run();
         }
 
@@ -167,8 +167,8 @@ namespace Microsoft.Xna.Samples.Draw2D
         {
             base.OnCreate(bundle);
             
-            Game1.Activity = this;
-            var g = new Game1();
+            MyGame.Activity = this;
+            var g = new MyGame();
             SetContentView(g.Window);
             g.Run();
         }
@@ -204,11 +204,11 @@ namespace Microsoft.Xna.Samples.Draw2D
 
     class AppDelegate : NSApplicationDelegate
     {
-        private Game1 game;
+        private MyGame game;
 
         public override void FinishedLaunching(MonoMac.Foundation.NSObject notification)
         {
-            game = new Game1();
+            game = new MyGame();
             game.Run();
         }
 
