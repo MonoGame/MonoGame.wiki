@@ -3,9 +3,7 @@
 
 Since the 3.0 release of MonoGame it is a lot easier to get started if you don't want to get the source code and mess around with Git. 
 
-## Getting Setup
-
-First thing we need to do it to get your system setup with the required software, this totally depends on the operating system you are using, so we'll go though the required software for each development OS we support.
+The required software depends on the operating system you are using, so we'll go though the required software for each development OS we support.
 
 ### Windows
 
