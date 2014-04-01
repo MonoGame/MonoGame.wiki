@@ -1,4 +1,4 @@
-[Back to Tutorials Page](https://github.com/mono/MonoGame/wiki/Tutorials)
+[[Back to Tutorials Page|Tutorials]]
 
 Here is how you make use of the new gamepad functionality:
 
@@ -9,4 +9,4 @@ Here is how you make use of the new gamepad functionality:
 
 Running GamepadConfig.exe will let you map the axis/buttons/povhats of any joystick to an XNA Gamepad input.
 
-[Back to Tutorials Page](https://github.com/mono/MonoGame/wiki/Tutorials)
+[[Back to Tutorials Page|Tutorials]]
