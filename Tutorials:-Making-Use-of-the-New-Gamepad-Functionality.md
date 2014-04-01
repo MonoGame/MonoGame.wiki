@@ -1,3 +1,5 @@
+[[Tutorials|Back to Tutorials Page]]
+
 Here is how you make use of the new gamepad functionality:
 
 1. Set up your game exactly like you normally would.
@@ -6,3 +8,5 @@ Here is how you make use of the new gamepad functionality:
 4. profit!
 
 Running GamepadConfig.exe will let you map the axis/buttons/povhats of any joystick to an XNA Gamepad input.
+
+[[Tutorials|Back to Tutorials Page]]
