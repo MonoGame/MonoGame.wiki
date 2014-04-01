@@ -11,17 +11,18 @@ First thing we need to do it to get your system setup with the required software
 
 To develop on a Windows box you will need at a minimum
 
-* Visual Studio 2010 Express or Above or MonoDevelop/Xamarin Studio
-* XNA 4.0 Game Studio
-* Windows Phone 7 SDK
-* OpenAL installed.
+* Visual Studio 2010 Express or better or MonoDevelop/Xamarin Studio
+* MonoGame 3.0.1
+* OpenAL
+
+If your version of Visual Studio supports the NuGet package manager and you don't want to install MonoGame and OpenAL, you can add them to your project as packages instead.
+
+As of version 3.0.1, MonoGame has not fully implemented the XNA content pipeline. So, if you want to compile content into .xnb format or you want to use custom shaders, you will need to install XNA 4.0 Game Studio. You can compile content into .xnb format using the Windows Phone SDKs instead of XNA, but the Windows Phone SDKs do not support custom shaders.
 
 If you want to target Windows RT or Windows Phone 8 you will need
 
 * Visual Studio 2012 for Windows 8 or Better
 * Windows Phone 8 SDK
-
-There is a requirement for XNA Game Studio to allow you to compile content into .xnb format. This can be done using the Windows Phone SDKs, but if you are using or plan to use custom shaders you will need the XNA tool chain as the Windows Phone SDKs do not support shaders.
 
 ### Mac OS
 
