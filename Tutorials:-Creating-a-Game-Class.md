@@ -1,4 +1,4 @@
-[[Tutorials|Back to Tutorials Page]]
+[[Back to Tutorials Page|Tutorials]]
 
 ## Creating a Game Class
 
@@ -222,4 +222,4 @@ namespace Microsoft.Xna.Samples.Draw2D
 }
 ```
 
-[[Tutorials|Back to Tutorials Page]]
+[[Back to Tutorials Page|Tutorials]]
