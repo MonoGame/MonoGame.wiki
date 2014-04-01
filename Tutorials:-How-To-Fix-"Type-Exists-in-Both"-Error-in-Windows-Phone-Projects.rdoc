@@ -1,3 +1,5 @@
+[[Back to Tutorials Page|Tutorials]]
+
 *The Problem*
 If you manually reference the MonoGame framework from any project and try to use XNA components you will likely run into the following error:
  
@@ -159,3 +161,5 @@ Just to finish this post off and as a sanity check to ensure you got it right, h
   </Target>
   -->
   </Project>
+
+[[Back to Tutorials Page|Tutorials]]
