@@ -21,11 +21,11 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 # [http://www.facepuncher.com/blogs/10parameters/?p=32 Porting Your Windows XNA Game to MacOS Series (part 1 of 4)]
 
 === JMA Web Technologies Tutorials ===
-# [http://www.jmawebtechnologies.com/company-blog/april-2012/porting-an-xna-windows-phone-game-to-android XNA to Android]
-# [http://www.jmawebtechnologies.com/company-blog/april-2012/porting-an-xna-game-to-ios-(iphone,-ipad) XNA to iOS]
-# [http://www.jmawebtechnologies.com/company-blog/april-2012/gamecenter-integration-leaderboards-and-achievemen iOS Game Center Leaderboard and Achievement Integration]
-# [http://www.jmawebtechnologies.com/company-blog/april-2012/in-app-purchase-monogame-ios iOS In App Purchase]
-# [http://www.jmawebtechnologies.com/company-blog/june-2012/monogame-ios-social-networking iOS Social Networking]
+# [http://www.jmawebtechnologies.com/company-blog/april-2012/porting-an-xna-windows-phone-game-to-android Porting an XNA Windows Phone Game to Android]
+# [http://www.jmawebtechnologies.com/company-blog/april-2012/porting-an-xna-game-to-ios-(iphone,-ipad) XNA Game to iOS (iPhone, iPad)]
+# [http://www.jmawebtechnologies.com/company-blog/april-2012/gamecenter-integration-leaderboards-and-achievemen GameCenter Integration Leaderboards and Achievements]
+# [http://www.jmawebtechnologies.com/company-blog/april-2012/in-app-purchase-monogame-ios In App Purchase MonoGame iOS]
+# [http://www.jmawebtechnologies.com/company-blog/june-2012/monogame-ios-social-networking MonoGame iOS Social Networking]
 
 === Android Tutorials ===
 
