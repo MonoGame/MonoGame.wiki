@@ -12,6 +12,7 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 # [[Tutorials: Creating a Game Class|Creating a Game Class]]
 # [[Tutorials: Making Use of the New Gamepad Functionality|Making Use of the New Gamepad Functionality]]
 # [[Tutorials: GIT'ing Started With Git|GIT'ing Started With Git]]
+# [[Tutorials: How To Fix "Type Exists in Both" Error in Windows Phone Projects|How To Fix "Type Exists in Both" Error in Windows Phone Projects]]
 
 == External Tutorials ==
 # [http://jaquadro.com/2013/09/monogame-hello-world-on-mac-os-x-and-xamarin-studio/ MonoGame "Hello World" on Mac OS X and Xamarin Studio]
