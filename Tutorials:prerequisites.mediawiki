@@ -1,7 +1,9 @@
 [[Tutorials|Back to Tutorials Page]]
 == Introduction ==
 
-This page lists the requirements for creating a MonoGame project from source. If you want to quickly create a project without downloading and compiling the MonoGame source, see [Getting Started](https://github.com/mono/MonoGame/wiki/Tutorials%3Agettingstarted#windows). These steps were created while installing on a Windows 7 machine so they may differ if you are using a different OS.
+This page lists the requirements for creating a MonoGame project from source. If you want to quickly create a project without downloading and compiling the MonoGame source, see [https://github.com/mono/MonoGame/wiki/Tutorials%3Agettingstarted#windows].
+
+These steps were created while installing on a Windows 7 machine so they may differ if you are using a different OS.
 
 == Download and install ==
 
