@@ -37,9 +37,10 @@ If you are targeting Android or iOS you will need
 
 For iOS development there is currently a requirement that all .xnb textures be put through our content processor so you will need a Windows Box to do that. The Team is working on a cross platform content pipeline but it is not ready for release yet.
 
-### Ubuntu 
+### Linux
 
 If you are a Linux developer you will be pleased to know that we do support Linux, but at the moment our testing is limited to Ubuntu. If you are using a different distribution then you will need to translate any Ubuntu specific commands into the appropriate ones for your distribution. 
 
 * MonoDevelop
 
+For more information, see [[Tutorials: Getting Started on Linux|Getting Started on Linux]].
