@@ -43,4 +43,4 @@ If you are a Linux developer you will be pleased to know that we do support Linu
 
 * MonoDevelop
 
-For more information, see [[Tutorials: Getting Started on Linux|Getting Started on Linux]].
+For more information, see [[Getting Started on Linux|Tutorials: Getting Started on Linux]].
