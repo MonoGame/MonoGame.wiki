@@ -1,4 +1,5 @@
-[[Tutorials]]
+[[Back to Tutorials Page|Tutorials]]
+
 ## Introduction
 
 Since the 3.0 release of MonoGame it is a lot easier to get started if you don't want to get the source code and mess around with Git. 
@@ -44,3 +45,5 @@ If you are a Linux developer you will be pleased to know that we do support Linu
 * MonoDevelop
 
 For more information, see [[Getting Started on Linux|Tutorials: Getting Started on Linux]].
+
+[[Back to Tutorials Page|Tutorials]]
