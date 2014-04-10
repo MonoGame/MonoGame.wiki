@@ -68,7 +68,7 @@ e.g. use
 >  {
 >      Texture = (Texture);
 
-* The HLSL shader compiler (which is used even for OpenGL) is aggressive about removing unused parameters. In XNA unused parameters would still show up in your Effect.Parameters collection. Under Mono.Game they will not. Examine your shader to make sure they really are unused.
+* The HLSL shader compiler (which is used even for OpenGL) is aggressive about removing unused parameters. In XNA unused parameters would still show up in your Effect.Parameters collection. Under MonoGame they will not. Examine your shader to make sure they really are unused.
 
 # Roadmap
 There is still work to be done for better support of custom effects and shaders in MonoGame:
