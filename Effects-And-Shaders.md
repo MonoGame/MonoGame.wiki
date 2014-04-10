@@ -38,7 +38,7 @@ To use a custom effect with MonoGame you must do one of the following (not both)
 # 2MGFX
 The 2MGFX tool is used to build a MonoGame Effect from an input Microsoft FX or MGFX file.  Note it does not generate an XNB file for use with the ContentManager (see the MonoGame Effect content processor).  The command line options are:
 ```
-2MGFX <srcfile> <dstfile> [/DEBUG] [/DX11]
+2MGFX <SourceFile> <OutputFile> [/Debug] [/Profile:<DirextX_11,OpenGL,PlayStation4>]
 ```
 
 ### Effect Writing Tips
