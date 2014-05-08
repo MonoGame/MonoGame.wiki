@@ -29,7 +29,7 @@ An optional parameter which forces a full rebuild of all content.
 ```
 /clean
 ```
-Delete all previously built content and intermediate files.
+Delete all previously built content and intermediate files.  Only the `/intermediateDir:<directory_path>` and `/outputDir:<directory_path>` need to be defined for clean to do its job.
 
 ### Incremental Build
 ```
