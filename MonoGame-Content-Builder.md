@@ -92,11 +92,15 @@ An optional parameter which defines the class name of the content importer for r
 ```
 An optional parameter which defines the class name of the content processor for processing imported content.  If the option is omitted used without a class name the default content processor for the imported content is used.
 
+Note that when you change the processor all previously defined `/processorParam` are cleared.
+
 ### Content Processor Parameter
 ```
 /processorParam:<name>=<value>
 ```
 An optional parameter which defines a parameter name and value to set on a content processor.
+
+Note all defined processor parameters are cleared when the `/processor:` is set.
 
 ### Build Content File
 ```
