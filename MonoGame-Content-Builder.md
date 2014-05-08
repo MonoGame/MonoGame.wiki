@@ -100,7 +100,7 @@ Note that when you change the processor all previously defined `/processorParam`
 ```
 An optional parameter which defines a parameter name and value to set on a content processor.
 
-Note all defined processor parameters are cleared when the `/processor:` is set.
+Note all defined processor parameters are cleared when the `/processor` is set.
 
 ### Build Content File
 ```
