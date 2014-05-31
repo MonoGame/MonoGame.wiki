@@ -34,13 +34,12 @@ For more detailed and visual information, go [http://msdn.microsoft.com/en-us/li
 # In the URL of Git repo, write the url of your forked repository in your Github account. Or you can get the URL from the front page, which should be https://github.com/mono/MonoGame.git
 # Select clone. The MonoGame source will begin to download to your computer.
 # When the clone is done you can see that when you open the git repo from Team Explorer, and you click on changes (in Home of Team Explorer), there are "Dependencies" and "Kickstart" included as changes. Don't worry.
-# In Team Explorer - Connect to team explorer, right click on the repo and open Command Prompt.
-  Note: you will have to install command prompt tools as described http://msdn.microsoft.com/en-us/library/dd286572.aspx
-# In command prompt do: git submodule update --init --recursive
-  This will include the submodules in your git repo ("Dependencies" and "Kickstart").
+# In Team Explorer - Connect to team explorer, right click on the repo and open Command Prompt. Note: you will have to install command prompt tools as described http://msdn.microsoft.com/en-us/library/dd286572.aspx
+# In command prompt do: "git submodule update --init --recursive". This will include the submodules in your git repo ("Dependencies" and "Kickstart").
 # Now once it is done you can see that "Dependencies" and "Kickstart" are removed as changes. (i.e. your local repo is unchanged.)
 
 == Building ==
 
 Now that you have cloned MonoGame, run Protobuild.exe in the root of your repo. Now you can open the MonoGame.Framework.Windows.sln in Visual Studio and build.
+
 [[Tutorials|Back to Tutorials Page]]
