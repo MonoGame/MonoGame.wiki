@@ -9,7 +9,7 @@ These steps were created while installing on a Windows 8 machine so they may dif
 
 == Download and install ==
 
-# Install Mono: [http://www.mono-project.com/Main_Page http://www.mono-project.com/Main_Page]
+# Install Mono: [http://www.mono-project.com/Main_Page http://www.mono-project.com/Main_Page].
 ## Click the "Download" link
 ## Select your operating system under "Long-term Supported Version"
 ## Select the specific download.  On Windows, select "Mono for Windows, Gtk#, and XSP"
@@ -19,13 +19,13 @@ These steps were created while installing on a Windows 8 machine so they may dif
 == Prepare Visual Studio ==
 
 If you have installed Visual Studio 2013, you can ignore this section.
-Otherwise get [http://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb980c Visual Studio Tools for Git]
-For detailed tutorial of how to use github with Visual Studio, you can go [http://msdn.microsoft.com/en-us/library/hh850437.aspx here]
+Otherwise get [http://visualstudiogallery.msdn.microsoft.com/abafc7d6-dcaa-40f4-8a5e-d6724bdb980c Visual Studio Tools for Git].
+For detailed tutorial of how to use github with Visual Studio, you can go [http://msdn.microsoft.com/en-us/library/hh850437.aspx here].
 
 == Cloning MonoGame ==
 
 The next step is to "Clone" MonoGame.  You can fork MonoGame to your Github account.
-For more detailed and visual information, go [http://msdn.microsoft.com/en-us/library/hh850445.aspx here]
+For more detailed and visual information, go [http://msdn.microsoft.com/en-us/library/hh850445.aspx here].
 # Open Visual Studio.
 # Open Team Explorer Window (Ctrl + \, Ctrl + M).
 # Go to Connect to Team Projects.
