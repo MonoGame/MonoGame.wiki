@@ -6,6 +6,7 @@ If you're new to MonoGame then you've come to the right place.  This section wil
 
 # [[Tutorials: Getting Started|Getting Started]]
 # [[Tutorials: Getting Started on Linux|Getting Started on Linux]]
+# [[Tutorials: Getting Started on Windows with Visual Studio|Getting Started on Windows with Visual Studio]]
 # [[Tutorials: Installing Prerequisites on Windows|Installing Prerequisites on Windows]]
 # [[Tutorials: Installing Prerequisites on MacOS for MonoMac Project|Installing Prerequisites on MacOS for MonoMac Project]]
 # [[Tutorials: Installing Prerequisites on Linux|Installing Prerequisites on Linux]]
