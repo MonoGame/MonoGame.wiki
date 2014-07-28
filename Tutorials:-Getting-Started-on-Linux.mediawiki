@@ -48,6 +48,8 @@ We will be using the Version Control plugin of MonoDevelop as a convenient way t
 
 #From the drop-down menu select ''Version Control -> Checkout''.
 #Enter the path to the MonoGame git repository into the ''Url'' field (<tt>git://github.com/mono/MonoGame.git</tt>) and choose a target directory for the files to be checked out into. Press ''OK''.
+#Open a terminal and cd to the directory where you've cloned the MonoGame repository.
+#To genereate the MonoDevelop project/solution simply type <tt>mono Protobuild.exe</tt>.
 #Open the MonoGame Linux solution of MonoGame by choosing ''File -> Open'' and selecting the <tt>MonoGame.Framework.Linux.sln</tt> in the target location specified by you during checkout.
 #Set the ''Active Configuration'' drop-down box from <tt>Debug|x86</tt> to <tt>Release|x86</tt> and build the complete solution by hitting ''F8'' or selecting ''Build -> Build All''.
 #If there are no errors, you have successfully built the MonoGame <tt>.dll</tt> files. You can now go on and include them in your project. How this step works is described in the next part. 
