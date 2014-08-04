@@ -1,6 +1,6 @@
 Welcome to the new world of Git. This revision control technology is a two-stage system where you maintain local copies of your repository, commit to those copies, and then push changes to a remote server. In the Git world, your remote is what we used to consider the server in CVS and SVN parlance. 
 
-With Git, you will need to be familiar with your head revisions, branch names, and the concepts of forking repositories and then branching them. If this is your first time with any revision control system, welcome to the new world order. For you seasoned cvs and svn experts, you will be doing more branching than you likely ever did with CVS and SVN. Just know that `cvs -j` is the equivalent of an upstream merge in git.
+With Git, you will need to be familiar with your head revisions, branch names, and the concepts of forking repositories and then branching them. If this is your first time with any revision control system, welcome to the new world order. For you seasoned CVS and SVN experts, you will be doing more branching than you likely ever did with CVS and SVN. Just know that `cvs -j` is the equivalent of an upstream merge in Git.
 
 ### Tools and Nuances
 
