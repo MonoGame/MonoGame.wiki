@@ -1,3 +1,5 @@
+**NOTICE:  This wiki contains stale information from older releases of MonoGame.  We recommend you first check the [website documentation](http://www.monogame.net/documentation/) before delving into these pages!**
+
 ## Introduction
 MonoGame like Microsoft XNA depends on game content being processed at build time into an optimal format for runtime use.
 
