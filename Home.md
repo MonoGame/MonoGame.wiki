@@ -1,3 +1,5 @@
+**NOTICE:  This wiki contains a lot of possibly stale information.  We recommend you first check [the website documentation](http://www.monogame.net/documentation/) before delving into here!**
+
 ### Welcome to the MonoGame Project
 
 MonoGame is a free implementation of the XNA 4.0 Framework. It can be used with all Mono compilers and with Visual Studio.
