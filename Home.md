@@ -1,4 +1,4 @@
-**NOTICE:  This wiki contains possibly stale information from older releases of MonoGame.  We recommend you first check [the website documentation](http://www.monogame.net/documentation/) before delving into these pages!**
+**NOTICE:  This wiki contains possibly stale information from older releases of MonoGame.  We recommend you first check the [website documentation](http://www.monogame.net/documentation/) before delving into these pages!**
 
 ### Welcome to the MonoGame Project
 
