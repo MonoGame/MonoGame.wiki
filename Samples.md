@@ -1,9 +1,9 @@
 This is a list of the samples which are available and on which platforms they are working.
 Samples are included as a submodule in git. To get them you can use
 
-git submoulde update --init Samples
+`git submodule update --init Samples`
 
-This will download all the samples. Be warned there is allot of data here.
+This will download all the samples. Be warned there is a lot of data here.
 
 
 | Sample  | Android  | iOS | MacOS | OUYA  | PSM | Windows GL | Windows DX  | Windows 8 |
