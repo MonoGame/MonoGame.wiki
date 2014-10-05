@@ -8,9 +8,9 @@ Install the following packages using your pkg manager:
 # MonoDevelop
 # git
 # Cola Git GUI
-# mesa-common-dev (OpenTk needs this to create a window)
+# mesa-common-dev (OpenTK needs this to create a window)
 
-Get OpenTk http://www.opentk.com/
+Get OpenTK http://www.opentk.com/
 
 == Cloning MonoGame ==
 
