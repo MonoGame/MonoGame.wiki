@@ -20,10 +20,9 @@ In addition, for compiling the latest sources, we will also be using
 
 The easiest way to install these packages is by using your package manager. This will also ensure that any required dependencies are installed along with them. If you are not using your package manager to download and install MonoGame, note that you will also require OpenTK which can be downloaded directly from the official website at http://www.opentk.com
 
-In order to install the packages with the package manager
-#Start your Synapctic Package Manager either from the Mint/Ubuntu menu, or by entering <tt>sudo synaptic</tt> into a terminal.
-#Since the standard Ubuntu repositories do not cover the latest MonoDevelop packages, we'll need to add a custom repository that does. Head over to http://badgerports.org/ and follow the instructions for adding their repository (How do I use badgerports?).
-#With the badgerports repository in place, mark the three packages listed above for installation and press ''Apply''. 
+In order to install the required packages:
+
+    sudo apt-get install libmonogame-cil-dev monodevelop-monogame
 
 We are now ready to start MonoDevelop and create our first application with MonoGame.
 
