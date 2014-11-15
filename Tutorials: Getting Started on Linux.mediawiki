@@ -22,11 +22,11 @@ The easiest way to install these packages is by using your package manager. This
 
 In order to install the required packages:
 
--- Ubuntu --
+* Ubuntu
 
     sudo apt-get install libmonogame-cil-dev monodevelop-monogame
 
--- Debian --
+* Debian
 
     sudo aptitude install libmonogame-cil-dev monodevelop-monogame
 
