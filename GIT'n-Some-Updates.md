@@ -2,7 +2,7 @@ Suppose you already reviewed the [[GIT'ing Started with git]] tutorial and have 
 
 If you followed our advice thus far, then all you need to do is pull a ZIP down of the branch you want from **mono/MonoGame** and extract that zip onto your pristine fork (yourName/MonoGame). Then you commit those changes and push to your remote repo. That puts your fork'd repo in sync with its upstream fork.
 
-Next, you go to your branches and do a git merge with upstram/MonoGame. Huh?
+Next, you go to your branches and do a git merge with upstream/MonoGame. Huh?
 
 `git merge upstream/MonoGame`
 
