@@ -1,3 +1,6 @@
+# Note: This Page is Out of Date!
+Use [these instructions](this Linux getting-started wiki page) instead.
+
 [[Tutorials|Back to Tutorials Page]]
 == Introduction ==
 
