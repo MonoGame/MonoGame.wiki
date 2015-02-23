@@ -1,5 +1,5 @@
 == Note: This Page is Out of Date! ==
-Use [these instructions](this Linux getting-started wiki page) instead.
+Use [[these instructions|http://www.monogame.net/documentation/?page=Introduction]] instead.
 
 [[Tutorials|Back to Tutorials Page]]
 == Introduction ==
