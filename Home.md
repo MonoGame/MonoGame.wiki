@@ -6,7 +6,7 @@
 <br/>
 </p>
 
-MonoGame does not use this GitHub wiki any longer.  Any pages other than this one are likely inaccurate or out of date and are in the process of being removed.
+MonoGame does not use this wiki any longer.  Note that pages other than this one are likely inaccurate or out of date and are in the process of being removed.
 
 We now include the [documentation](https://github.com/mono/MonoGame/tree/develop/Documentation) directly in the repo and use [GitHub Flow](https://guides.github.com/introduction/flow/index.html) for documentation.
 
