@@ -82,7 +82,7 @@ Each file should start with a copyright notice. To avoid errors in doc comment b
 ```
 
 ### Documentation Comments
-All methods should use XML doc comments. For internal dev comments, the <devdoc> tag should be used.
+All methods should use XML doc comments. For internal dev comments, the `<devdoc>` tag should be used.
 ```
 public class Foo 
 {
