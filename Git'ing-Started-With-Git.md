@@ -44,7 +44,7 @@ As you work you may find bugs or missing features in the source for MonoGame. Wh
 
 `git checkout -b PR865`
 
-Then from that branch, make your single, isolated, changes for issue 865, commit (git commit), and push to the remote (`git push`).
+Then from that branch, make your single, isolated, changes for issue 865, commit (git commit), and push to the remote (`git push`). Try to make your commit message descriptive if you can, it makes it easier for others to understand your change.
 
 `git commit -m 'look what I did mom'`
 
@@ -57,6 +57,51 @@ See: [[http://www.kernel.org/pub/software/scm/git/docs/git-push.html]]
 After you have push'd your PR865, you need to get back on the github web site and issue a PR for your issue. There is a link "Pull Request" at the top of the screen. Click there, select your branch and select the target of your PR. This PR thing is a way for you to ask the admins to (1) review your changes, and (2) integrate them back into master. 
 
 All done, so you can go back to work on your scratch branch and continue on with your awesome game. Eventually someone will pull your PR, integrate, and grant you 1 minute of fame as a contributor to MonoGame (high-five!).
+
+### Changing your commit history
+
+When tackling larger bugs you might make a number of commits to fix a particular problem. Some times it is desirable to "squash" those into one commit before submitting the PR. A more common occurrence is you get some feedback on your PR from the reviewer and you need to make some changes, which will add a new commit and you want to just have the single commit.
+
+You can do this by using the "rebase -i" which is an interactive rebase. 
+
+See: [[http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html]]
+
+For example say you have 3 commits that you have done in your branch to fix an issue and you want to have just one commit for the whole thing. We'll say you are working on the 'PR865' example from the previous section. 
+
+`git rebase -i HEAD~3`
+
+First we do an interactive rebase using the '-i'. The 'HEAD~3' tells git that you want to deal with the last 3 commits including the HEAD. This command will put up a screen like this in the editor git is setup to use
+
+```
+pick 01d1124 look what I did mom
+pick 6340aaa hacked it
+pick ebfd367 initial commit
+
+# Rebase 60709da..30e0ccb onto 60709da
+#
+# Commands:
+#  p, pick = use commit
+#  e, edit = use commit, but stop for amending
+#  s, squash = use commit, but meld into previous commit
+#
+# If you remove a line here THAT COMMIT WILL BE LOST.
+# However, if you remove everything, the rebase will be aborted.
+#
+```
+
+Reading the info you put 'squash' or 's' next to the commit you want to squash. Usually you leave the first one as pick and squash the rest. See the file and close it. Git will then as you to edit the commit message, it will concatenate all the commit messages into one and allow you to edit it. Once you are done save the file again and git will now rebase.
+
+If all goes well a 'git log' will show your single commit at the top of the commit list.
+
+Next step is to push your changes to your remote fork. If you have NOT pushed before you can use 
+
+`git push origin PR865`
+
+but if you did you will need to '--force' the push as git will need to rewrite the log history in the remote repo. You can you that with.
+
+`git push --force origin PR865 `
+
+Once that is done you can proceed with the PR as normal. If you already have a PR open that will be automatically updated.
 
 ### Updating Your Fork
 
