@@ -1,3 +1,5 @@
+**NOTICE:  This wiki contains stale information from older releases of MonoGame.  We recommend you first check the [website documentation](http://www.monogame.net/documentation/) before delving into these pages!**
+
 ## OpenGL ES 2.0 Support
 
 MonoGame uses OpenGL ES 2.0.  Google requires the following be added to AndroidManifest.xml in order for the Market to hide the game from devices that do not have support for OpenGL ES 2.0.
