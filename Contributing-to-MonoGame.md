@@ -1,3 +1,5 @@
+see https://github.com/mono/MonoGame/blob/develop/Documentation/README.md
+
 Collaboration has been a core part of MonoGame for much of its existence and is required for it to continue to flourish.
 
 # How To Contribute
