@@ -113,7 +113,7 @@ Next, follow these steps:
 
 `git fetch upstream`
 
-`git merge upstream/develop`
+`git rebase upstream/develop`
 
 Fix any merge conflicts reported. Be mindful of this step because you don't want to commit conflicts into your local `HEAD`. Note that if you make changes to fix merge conflicts, then you will need to commit your changes to the local repository before you can push:
 
@@ -147,7 +147,7 @@ All of the commands that you will likely ever need in your journey to stardom, f
 
  `git fetch upstream`
 
- `git merge upstream/develop`
+ `git rebase upstream/develop`
 
  `git push origin develop`
 
